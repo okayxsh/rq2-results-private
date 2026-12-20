@@ -1,0 +1,3216 @@
+{
+ "schema": "rq2-analysis-report-v1",
+ "banner": null,
+ "designation": "experimental",
+ "analysis_config_sha256": "49fb5368724f3ee37cbfb6d631ce99b73b315a50ca26cd15485d7ea586a231c7",
+ "methodology_status": "APPROVED",
+ "validation": {
+  "errors": [],
+  "warnings": [],
+  "not_committed": [],
+  "plans": [
+   "ep-27c20d919f0ecbf8",
+   "ep-2b545b48ccc4b1fa"
+  ],
+  "rows": 1288,
+  "planned_units": 1288
+ },
+ "inference_scope": "conditional on the floorplans in the pool; no generalisation to unseen floorplans",
+ "contrasts": {
+  "FULL-EMPTY:V": {
+   "contrast": "FULL-EMPTY:V",
+   "pool": "valuation",
+   "a": "FULL",
+   "b": "EMPTY",
+   "weighting": "task",
+   "excluded_families": [],
+   "excluded_floorplans": [],
+   "primary": {
+    "estimate": 0.022388059701492536,
+    "se": 0.03428228595837453,
+    "df": 110,
+    "ci": [
+     -0.045551384402948175,
+     0.09032750380593324
+    ],
+    "half_width": 0.06793944410444071,
+    "clusters": 111,
+    "tasks": 134,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 1.0006170953401674,
+    "effective_tasks": 133.91736022104004
+   },
+   "classification": "inconclusive at achieved precision (half-width 0.068)",
+   "tasks_complete": 134,
+   "tasks_dropped_incomplete": 0,
+   "templates": 111,
+   "floorplans": [
+    "FloorPlan1",
+    "FloorPlan11",
+    "FloorPlan12",
+    "FloorPlan13",
+    "FloorPlan14",
+    "FloorPlan15",
+    "FloorPlan16",
+    "FloorPlan17",
+    "FloorPlan18",
+    "FloorPlan19",
+    "FloorPlan2",
+    "FloorPlan20",
+    "FloorPlan201",
+    "FloorPlan203",
+    "FloorPlan204",
+    "FloorPlan205",
+    "FloorPlan207",
+    "FloorPlan21",
+    "FloorPlan213",
+    "FloorPlan216",
+    "FloorPlan22",
+    "FloorPlan222",
+    "FloorPlan224",
+    "FloorPlan227",
+    "FloorPlan229",
+    "FloorPlan23",
+    "FloorPlan230",
+    "FloorPlan24",
+    "FloorPlan25",
+    "FloorPlan26",
+    "FloorPlan27",
+    "FloorPlan28",
+    "FloorPlan3",
+    "FloorPlan301",
+    "FloorPlan302",
+    "FloorPlan303",
+    "FloorPlan304",
+    "FloorPlan305",
+    "FloorPlan311",
+    "FloorPlan313",
+    "FloorPlan314",
+    "FloorPlan318",
+    "FloorPlan320",
+    "FloorPlan323",
+    "FloorPlan324",
+    "FloorPlan327",
+    "FloorPlan328",
+    "FloorPlan329",
+    "FloorPlan330",
+    "FloorPlan4",
+    "FloorPlan401",
+    "FloorPlan402",
+    "FloorPlan403",
+    "FloorPlan405",
+    "FloorPlan406",
+    "FloorPlan407",
+    "FloorPlan408",
+    "FloorPlan409",
+    "FloorPlan410",
+    "FloorPlan413",
+    "FloorPlan414",
+    "FloorPlan415",
+    "FloorPlan417",
+    "FloorPlan418",
+    "FloorPlan419",
+    "FloorPlan423",
+    "FloorPlan426",
+    "FloorPlan428",
+    "FloorPlan429",
+    "FloorPlan5",
+    "FloorPlan6",
+    "FloorPlan7",
+    "FloorPlan8"
+   ],
+   "replicates": null,
+   "draws_per_replicate": null,
+   "discordant_tasks": {
+    "a_better": 12,
+    "b_better": 9,
+    "tied": 113
+   },
+   "mcnemar_secondary": {
+    "b": 12,
+    "c": 9,
+    "p": 0.6636238098144531,
+    "note": "task-level, s=1 only; ignores template clustering (secondary)"
+   },
+   "sign_flip": {
+    "p": 0.6631033689663104,
+    "method": "monte-carlo",
+    "n_mc": 100000,
+    "clusters": 111,
+    "nonzero_clusters": 21
+   },
+   "sign_flip_assumptions": {
+    "pairs_with_order": 134,
+    "a_first": 57,
+    "b_first": 77,
+    "mean_diff_a_first": 0.0,
+    "mean_diff_b_first": 0.03896103896103896,
+    "min_attainable_p": 9.5367431640625e-07,
+    "null": "sharp/symmetric null exact; weak (mean-zero) null only asymptotically",
+    "flags": [],
+    "assumptions_supported": true
+   },
+   "completion_rates": {
+    "FULL": {
+     "estimate": 0.39552238805970147,
+     "se": 0.046937202580330205,
+     "df": 110,
+     "ci": [
+      0.30250386954558917,
+      0.48854090657381377
+     ],
+     "half_width": 0.09301851851411232,
+     "clusters": 111,
+     "tasks": 134,
+     "estimator": "CR1",
+     "flags": [],
+     "design_effect": 1.225560497012306,
+     "effective_tasks": 109.33772777979354
+    },
+    "EMPTY": {
+     "estimate": 0.3731343283582089,
+     "se": 0.04442016687530625,
+     "df": 110,
+     "ci": [
+      0.2851039838182007,
+      0.46116467289821717
+     ],
+     "half_width": 0.08803034454000827,
+     "clusters": 111,
+     "tasks": 134,
+     "estimator": "CR1",
+     "flags": [],
+     "design_effect": 1.1219469410073104,
+     "effective_tasks": 119.43523806900497
+    }
+   },
+   "missing_bounds": {
+    "worst": 0.022388059701492536,
+    "best": 0.022388059701492536
+   }
+  },
+  "FULL-BLANKED:V": {
+   "contrast": "FULL-BLANKED:V",
+   "pool": "valuation",
+   "a": "FULL",
+   "b": "BLANKED",
+   "weighting": "task",
+   "excluded_families": [],
+   "excluded_floorplans": [],
+   "primary": {
+    "estimate": 0.0,
+    "se": 0.028049451056496075,
+    "df": 110,
+    "ci": [
+     -0.055587428286635064,
+     0.055587428286635064
+    ],
+    "half_width": 0.055587428286635064,
+    "clusters": 111,
+    "tasks": 134,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 0.8763653324287652,
+    "effective_tasks": 152.90426839299022
+   },
+   "classification": "inconclusive at achieved precision (half-width 0.056)",
+   "tasks_complete": 134,
+   "tasks_dropped_incomplete": 0,
+   "templates": 111,
+   "floorplans": [
+    "FloorPlan1",
+    "FloorPlan11",
+    "FloorPlan12",
+    "FloorPlan13",
+    "FloorPlan14",
+    "FloorPlan15",
+    "FloorPlan16",
+    "FloorPlan17",
+    "FloorPlan18",
+    "FloorPlan19",
+    "FloorPlan2",
+    "FloorPlan20",
+    "FloorPlan201",
+    "FloorPlan203",
+    "FloorPlan204",
+    "FloorPlan205",
+    "FloorPlan207",
+    "FloorPlan21",
+    "FloorPlan213",
+    "FloorPlan216",
+    "FloorPlan22",
+    "FloorPlan222",
+    "FloorPlan224",
+    "FloorPlan227",
+    "FloorPlan229",
+    "FloorPlan23",
+    "FloorPlan230",
+    "FloorPlan24",
+    "FloorPlan25",
+    "FloorPlan26",
+    "FloorPlan27",
+    "FloorPlan28",
+    "FloorPlan3",
+    "FloorPlan301",
+    "FloorPlan302",
+    "FloorPlan303",
+    "FloorPlan304",
+    "FloorPlan305",
+    "FloorPlan311",
+    "FloorPlan313",
+    "FloorPlan314",
+    "FloorPlan318",
+    "FloorPlan320",
+    "FloorPlan323",
+    "FloorPlan324",
+    "FloorPlan327",
+    "FloorPlan328",
+    "FloorPlan329",
+    "FloorPlan330",
+    "FloorPlan4",
+    "FloorPlan401",
+    "FloorPlan402",
+    "FloorPlan403",
+    "FloorPlan405",
+    "FloorPlan406",
+    "FloorPlan407",
+    "FloorPlan408",
+    "FloorPlan409",
+    "FloorPlan410",
+    "FloorPlan413",
+    "FloorPlan414",
+    "FloorPlan415",
+    "FloorPlan417",
+    "FloorPlan418",
+    "FloorPlan419",
+    "FloorPlan423",
+    "FloorPlan426",
+    "FloorPlan428",
+    "FloorPlan429",
+    "FloorPlan5",
+    "FloorPlan6",
+    "FloorPlan7",
+    "FloorPlan8"
+   ],
+   "replicates": null,
+   "draws_per_replicate": null,
+   "discordant_tasks": {
+    "a_better": 8,
+    "b_better": 8,
+    "tied": 118
+   },
+   "mcnemar_secondary": {
+    "b": 8,
+    "c": 8,
+    "p": 1.0,
+    "note": "task-level, s=1 only; ignores template clustering (secondary)"
+   },
+   "sign_flip": {
+    "p": 1.0,
+    "method": "exact",
+    "clusters": 111,
+    "nonzero_clusters": 14
+   },
+   "sign_flip_assumptions": {
+    "pairs_with_order": 134,
+    "a_first": 61,
+    "b_first": 73,
+    "mean_diff_a_first": 0.0,
+    "mean_diff_b_first": 0.0,
+    "min_attainable_p": 0.0001220703125,
+    "null": "sharp/symmetric null exact; weak (mean-zero) null only asymptotically",
+    "flags": [],
+    "assumptions_supported": true
+   },
+   "completion_rates": {
+    "FULL": {
+     "estimate": 0.39552238805970147,
+     "se": 0.046937202580330205,
+     "df": 110,
+     "ci": [
+      0.30250386954558917,
+      0.48854090657381377
+     ],
+     "half_width": 0.09301851851411232,
+     "clusters": 111,
+     "tasks": 134,
+     "estimator": "CR1",
+     "flags": [],
+     "design_effect": 1.225560497012306,
+     "effective_tasks": 109.33772777979354
+    },
+    "BLANKED": {
+     "estimate": 0.39552238805970147,
+     "se": 0.046461229734384935,
+     "df": 110,
+     "ci": [
+      0.3034471360069212,
+      0.48759764011248174
+     ],
+     "half_width": 0.09207525205278025,
+     "clusters": 111,
+     "tasks": 134,
+     "estimator": "CR1",
+     "flags": [],
+     "design_effect": 1.2008306110883902,
+     "effective_tasks": 111.58942715371583
+    }
+   },
+   "missing_bounds": {
+    "worst": 0.0,
+    "best": 0.0
+   }
+  },
+  "BLANKED-EMPTY:V": {
+   "contrast": "BLANKED-EMPTY:V",
+   "pool": "valuation",
+   "a": "BLANKED",
+   "b": "EMPTY",
+   "weighting": "task",
+   "excluded_families": [],
+   "excluded_floorplans": [],
+   "primary": {
+    "estimate": 0.022388059701492536,
+    "se": 0.03256321306816329,
+    "df": 110,
+    "ci": [
+     -0.042144585431672585,
+     0.08692070483465765
+    ],
+    "half_width": 0.06453264513316512,
+    "clusters": 111,
+    "tasks": 134,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 0.9981487616600224,
+    "effective_tasks": 134.24852601845083
+   },
+   "classification": "inconclusive at achieved precision (half-width 0.065)",
+   "tasks_complete": 134,
+   "tasks_dropped_incomplete": 0,
+   "templates": 111,
+   "floorplans": [
+    "FloorPlan1",
+    "FloorPlan11",
+    "FloorPlan12",
+    "FloorPlan13",
+    "FloorPlan14",
+    "FloorPlan15",
+    "FloorPlan16",
+    "FloorPlan17",
+    "FloorPlan18",
+    "FloorPlan19",
+    "FloorPlan2",
+    "FloorPlan20",
+    "FloorPlan201",
+    "FloorPlan203",
+    "FloorPlan204",
+    "FloorPlan205",
+    "FloorPlan207",
+    "FloorPlan21",
+    "FloorPlan213",
+    "FloorPlan216",
+    "FloorPlan22",
+    "FloorPlan222",
+    "FloorPlan224",
+    "FloorPlan227",
+    "FloorPlan229",
+    "FloorPlan23",
+    "FloorPlan230",
+    "FloorPlan24",
+    "FloorPlan25",
+    "FloorPlan26",
+    "FloorPlan27",
+    "FloorPlan28",
+    "FloorPlan3",
+    "FloorPlan301",
+    "FloorPlan302",
+    "FloorPlan303",
+    "FloorPlan304",
+    "FloorPlan305",
+    "FloorPlan311",
+    "FloorPlan313",
+    "FloorPlan314",
+    "FloorPlan318",
+    "FloorPlan320",
+    "FloorPlan323",
+    "FloorPlan324",
+    "FloorPlan327",
+    "FloorPlan328",
+    "FloorPlan329",
+    "FloorPlan330",
+    "FloorPlan4",
+    "FloorPlan401",
+    "FloorPlan402",
+    "FloorPlan403",
+    "FloorPlan405",
+    "FloorPlan406",
+    "FloorPlan407",
+    "FloorPlan408",
+    "FloorPlan409",
+    "FloorPlan410",
+    "FloorPlan413",
+    "FloorPlan414",
+    "FloorPlan415",
+    "FloorPlan417",
+    "FloorPlan418",
+    "FloorPlan419",
+    "FloorPlan423",
+    "FloorPlan426",
+    "FloorPlan428",
+    "FloorPlan429",
+    "FloorPlan5",
+    "FloorPlan6",
+    "FloorPlan7",
+    "FloorPlan8"
+   ],
+   "replicates": null,
+   "draws_per_replicate": null,
+   "discordant_tasks": {
+    "a_better": 11,
+    "b_better": 8,
+    "tied": 115
+   },
+   "mcnemar_secondary": {
+    "b": 11,
+    "c": 8,
+    "p": 0.6476058959960938,
+    "note": "task-level, s=1 only; ignores template clustering (secondary)"
+   },
+   "sign_flip": {
+    "p": 0.6463835361646384,
+    "method": "monte-carlo",
+    "n_mc": 100000,
+    "clusters": 111,
+    "nonzero_clusters": 19
+   },
+   "sign_flip_assumptions": {
+    "pairs_with_order": 134,
+    "a_first": 72,
+    "b_first": 62,
+    "mean_diff_a_first": 0.027777777777777776,
+    "mean_diff_b_first": 0.016129032258064516,
+    "min_attainable_p": 3.814697265625e-06,
+    "null": "sharp/symmetric null exact; weak (mean-zero) null only asymptotically",
+    "flags": [],
+    "assumptions_supported": true
+   },
+   "completion_rates": {
+    "BLANKED": {
+     "estimate": 0.39552238805970147,
+     "se": 0.046461229734384935,
+     "df": 110,
+     "ci": [
+      0.3034471360069212,
+      0.48759764011248174
+     ],
+     "half_width": 0.09207525205278025,
+     "clusters": 111,
+     "tasks": 134,
+     "estimator": "CR1",
+     "flags": [],
+     "design_effect": 1.2008306110883902,
+     "effective_tasks": 111.58942715371583
+    },
+    "EMPTY": {
+     "estimate": 0.3731343283582089,
+     "se": 0.04442016687530625,
+     "df": 110,
+     "ci": [
+      0.2851039838182007,
+      0.46116467289821717
+     ],
+     "half_width": 0.08803034454000827,
+     "clusters": 111,
+     "tasks": 134,
+     "estimator": "CR1",
+     "flags": [],
+     "design_effect": 1.1219469410073104,
+     "effective_tasks": 119.43523806900497
+    }
+   },
+   "missing_bounds": {
+    "worst": 0.022388059701492536,
+    "best": 0.022388059701492536
+   }
+  },
+  "FULL-FAMILY_REMOVED:V": {
+   "contrast": "FULL-FAMILY_REMOVED:V",
+   "pool": "valuation",
+   "a": "FULL",
+   "b": "FAMILY_REMOVED",
+   "weighting": "task",
+   "excluded_families": [],
+   "excluded_floorplans": [],
+   "primary": {
+    "estimate": 0.022388059701492536,
+    "se": 0.0358490552304276,
+    "df": 110,
+    "ci": [
+     -0.04865635335141476,
+     0.09343247275439982
+    ],
+    "half_width": 0.07104441305290729,
+    "clusters": 111,
+    "tasks": 134,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 0.9987438242654866,
+    "effective_tasks": 134.16853926335776
+   },
+   "classification": "inconclusive at achieved precision (half-width 0.071)",
+   "tasks_complete": 134,
+   "tasks_dropped_incomplete": 0,
+   "templates": 111,
+   "floorplans": [
+    "FloorPlan1",
+    "FloorPlan11",
+    "FloorPlan12",
+    "FloorPlan13",
+    "FloorPlan14",
+    "FloorPlan15",
+    "FloorPlan16",
+    "FloorPlan17",
+    "FloorPlan18",
+    "FloorPlan19",
+    "FloorPlan2",
+    "FloorPlan20",
+    "FloorPlan201",
+    "FloorPlan203",
+    "FloorPlan204",
+    "FloorPlan205",
+    "FloorPlan207",
+    "FloorPlan21",
+    "FloorPlan213",
+    "FloorPlan216",
+    "FloorPlan22",
+    "FloorPlan222",
+    "FloorPlan224",
+    "FloorPlan227",
+    "FloorPlan229",
+    "FloorPlan23",
+    "FloorPlan230",
+    "FloorPlan24",
+    "FloorPlan25",
+    "FloorPlan26",
+    "FloorPlan27",
+    "FloorPlan28",
+    "FloorPlan3",
+    "FloorPlan301",
+    "FloorPlan302",
+    "FloorPlan303",
+    "FloorPlan304",
+    "FloorPlan305",
+    "FloorPlan311",
+    "FloorPlan313",
+    "FloorPlan314",
+    "FloorPlan318",
+    "FloorPlan320",
+    "FloorPlan323",
+    "FloorPlan324",
+    "FloorPlan327",
+    "FloorPlan328",
+    "FloorPlan329",
+    "FloorPlan330",
+    "FloorPlan4",
+    "FloorPlan401",
+    "FloorPlan402",
+    "FloorPlan403",
+    "FloorPlan405",
+    "FloorPlan406",
+    "FloorPlan407",
+    "FloorPlan408",
+    "FloorPlan409",
+    "FloorPlan410",
+    "FloorPlan413",
+    "FloorPlan414",
+    "FloorPlan415",
+    "FloorPlan417",
+    "FloorPlan418",
+    "FloorPlan419",
+    "FloorPlan423",
+    "FloorPlan426",
+    "FloorPlan428",
+    "FloorPlan429",
+    "FloorPlan5",
+    "FloorPlan6",
+    "FloorPlan7",
+    "FloorPlan8"
+   ],
+   "replicates": null,
+   "draws_per_replicate": null,
+   "discordant_tasks": {
+    "a_better": 13,
+    "b_better": 10,
+    "tied": 111
+   },
+   "mcnemar_secondary": {
+    "b": 13,
+    "c": 10,
+    "p": 0.6776394844055176,
+    "note": "task-level, s=1 only; ignores template clustering (secondary)"
+   },
+   "sign_flip": {
+    "p": 0.6796332036679633,
+    "method": "monte-carlo",
+    "n_mc": 100000,
+    "clusters": 111,
+    "nonzero_clusters": 23
+   },
+   "sign_flip_assumptions": {
+    "pairs_with_order": 134,
+    "a_first": 62,
+    "b_first": 72,
+    "mean_diff_a_first": -0.08064516129032258,
+    "mean_diff_b_first": 0.1111111111111111,
+    "min_attainable_p": 2.384185791015625e-07,
+    "null": "sharp/symmetric null exact; weak (mean-zero) null only asymptotically",
+    "flags": [],
+    "assumptions_supported": true
+   },
+   "completion_rates": {
+    "FULL": {
+     "estimate": 0.39552238805970147,
+     "se": 0.046937202580330205,
+     "df": 110,
+     "ci": [
+      0.30250386954558917,
+      0.48854090657381377
+     ],
+     "half_width": 0.09301851851411232,
+     "clusters": 111,
+     "tasks": 134,
+     "estimator": "CR1",
+     "flags": [],
+     "design_effect": 1.225560497012306,
+     "effective_tasks": 109.33772777979354
+    },
+    "FAMILY_REMOVED": {
+     "estimate": 0.3731343283582089,
+     "se": 0.04612467857067625,
+     "df": 110,
+     "ci": [
+      0.2817260417173278,
+      0.46454261499909005
+     ],
+     "half_width": 0.09140828664088113,
+     "clusters": 111,
+     "tasks": 134,
+     "estimator": "CR1",
+     "flags": [],
+     "design_effect": 1.2097027076287485,
+     "effective_tasks": 110.77101766818885
+    }
+   },
+   "missing_bounds": {
+    "worst": 0.022388059701492536,
+    "best": 0.022388059701492536
+   }
+  },
+  "FAMILY_REMOVED-EMPTY:V": {
+   "contrast": "FAMILY_REMOVED-EMPTY:V",
+   "pool": "valuation",
+   "a": "FAMILY_REMOVED",
+   "b": "EMPTY",
+   "weighting": "task",
+   "excluded_families": [],
+   "excluded_floorplans": [],
+   "primary": {
+    "estimate": 0.0,
+    "se": 0.03352550637884894,
+    "df": 110,
+    "ci": [
+     -0.06643968460751017,
+     0.06643968460751017
+    ],
+    "half_width": 0.06643968460751017,
+    "clusters": 111,
+    "tasks": 134,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 1.1128448665762098,
+    "effective_tasks": 120.41211135947978
+   },
+   "classification": "inconclusive at achieved precision (half-width 0.066)",
+   "tasks_complete": 134,
+   "tasks_dropped_incomplete": 0,
+   "templates": 111,
+   "floorplans": [
+    "FloorPlan1",
+    "FloorPlan11",
+    "FloorPlan12",
+    "FloorPlan13",
+    "FloorPlan14",
+    "FloorPlan15",
+    "FloorPlan16",
+    "FloorPlan17",
+    "FloorPlan18",
+    "FloorPlan19",
+    "FloorPlan2",
+    "FloorPlan20",
+    "FloorPlan201",
+    "FloorPlan203",
+    "FloorPlan204",
+    "FloorPlan205",
+    "FloorPlan207",
+    "FloorPlan21",
+    "FloorPlan213",
+    "FloorPlan216",
+    "FloorPlan22",
+    "FloorPlan222",
+    "FloorPlan224",
+    "FloorPlan227",
+    "FloorPlan229",
+    "FloorPlan23",
+    "FloorPlan230",
+    "FloorPlan24",
+    "FloorPlan25",
+    "FloorPlan26",
+    "FloorPlan27",
+    "FloorPlan28",
+    "FloorPlan3",
+    "FloorPlan301",
+    "FloorPlan302",
+    "FloorPlan303",
+    "FloorPlan304",
+    "FloorPlan305",
+    "FloorPlan311",
+    "FloorPlan313",
+    "FloorPlan314",
+    "FloorPlan318",
+    "FloorPlan320",
+    "FloorPlan323",
+    "FloorPlan324",
+    "FloorPlan327",
+    "FloorPlan328",
+    "FloorPlan329",
+    "FloorPlan330",
+    "FloorPlan4",
+    "FloorPlan401",
+    "FloorPlan402",
+    "FloorPlan403",
+    "FloorPlan405",
+    "FloorPlan406",
+    "FloorPlan407",
+    "FloorPlan408",
+    "FloorPlan409",
+    "FloorPlan410",
+    "FloorPlan413",
+    "FloorPlan414",
+    "FloorPlan415",
+    "FloorPlan417",
+    "FloorPlan418",
+    "FloorPlan419",
+    "FloorPlan423",
+    "FloorPlan426",
+    "FloorPlan428",
+    "FloorPlan429",
+    "FloorPlan5",
+    "FloorPlan6",
+    "FloorPlan7",
+    "FloorPlan8"
+   ],
+   "replicates": null,
+   "draws_per_replicate": null,
+   "discordant_tasks": {
+    "a_better": 9,
+    "b_better": 9,
+    "tied": 116
+   },
+   "mcnemar_secondary": {
+    "b": 9,
+    "c": 9,
+    "p": 1.0,
+    "note": "task-level, s=1 only; ignores template clustering (secondary)"
+   },
+   "sign_flip": {
+    "p": 1.0,
+    "method": "monte-carlo",
+    "n_mc": 100000,
+    "clusters": 111,
+    "nonzero_clusters": 17
+   },
+   "sign_flip_assumptions": {
+    "pairs_with_order": 134,
+    "a_first": 64,
+    "b_first": 70,
+    "mean_diff_a_first": -0.015625,
+    "mean_diff_b_first": 0.014285714285714285,
+    "min_attainable_p": 1.52587890625e-05,
+    "null": "sharp/symmetric null exact; weak (mean-zero) null only asymptotically",
+    "flags": [],
+    "assumptions_supported": true
+   },
+   "completion_rates": {
+    "FAMILY_REMOVED": {
+     "estimate": 0.3731343283582089,
+     "se": 0.04612467857067625,
+     "df": 110,
+     "ci": [
+      0.2817260417173278,
+      0.46454261499909005
+     ],
+     "half_width": 0.09140828664088113,
+     "clusters": 111,
+     "tasks": 134,
+     "estimator": "CR1",
+     "flags": [],
+     "design_effect": 1.2097027076287485,
+     "effective_tasks": 110.77101766818885
+    },
+    "EMPTY": {
+     "estimate": 0.3731343283582089,
+     "se": 0.04442016687530625,
+     "df": 110,
+     "ci": [
+      0.2851039838182007,
+      0.46116467289821717
+     ],
+     "half_width": 0.08803034454000827,
+     "clusters": 111,
+     "tasks": 134,
+     "estimator": "CR1",
+     "flags": [],
+     "design_effect": 1.1219469410073104,
+     "effective_tasks": 119.43523806900497
+    }
+   },
+   "missing_bounds": {
+    "worst": 0.0,
+    "best": 0.0
+   }
+  },
+  "FULL-EMPTY:H": {
+   "contrast": "FULL-EMPTY:H",
+   "pool": "heldout",
+   "a": "FULL",
+   "b": "EMPTY",
+   "weighting": "task",
+   "excluded_families": [],
+   "excluded_floorplans": [],
+   "primary": {
+    "estimate": -0.0425531914893617,
+    "se": 0.04281082204317878,
+    "df": 38,
+    "ci": [
+     -0.1292191697858466,
+     0.044112786807123196
+    ],
+    "half_width": 0.0866659782964849,
+    "clusters": 39,
+    "tasks": 94,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 0.8986110934990967,
+    "effective_tasks": 104.60587531139184
+   },
+   "classification": "inconclusive at achieved precision (half-width 0.087)",
+   "tasks_complete": 94,
+   "tasks_dropped_incomplete": 0,
+   "templates": 39,
+   "floorplans": [
+    "FloorPlan10",
+    "FloorPlan219",
+    "FloorPlan308",
+    "FloorPlan424"
+   ],
+   "replicates": null,
+   "draws_per_replicate": null,
+   "discordant_tasks": {
+    "a_better": 7,
+    "b_better": 11,
+    "tied": 76
+   },
+   "mcnemar_secondary": {
+    "b": 7,
+    "c": 11,
+    "p": 0.480682373046875,
+    "note": "task-level, s=1 only; ignores template clustering (secondary)"
+   },
+   "sign_flip": {
+    "p": 0.460205078125,
+    "method": "exact",
+    "clusters": 39,
+    "nonzero_clusters": 13
+   },
+   "sign_flip_assumptions": {
+    "pairs_with_order": 94,
+    "a_first": 50,
+    "b_first": 44,
+    "mean_diff_a_first": -0.06,
+    "mean_diff_b_first": -0.022727272727272728,
+    "min_attainable_p": 0.000244140625,
+    "null": "sharp/symmetric null exact; weak (mean-zero) null only asymptotically",
+    "flags": [],
+    "assumptions_supported": true
+   },
+   "completion_rates": {
+    "FULL": {
+     "estimate": 0.425531914893617,
+     "se": 0.06650496968588021,
+     "df": 38,
+     "ci": [
+      0.29089964239037885,
+      0.5601641873968553
+     ],
+     "half_width": 0.13463227250323817,
+     "clusters": 39,
+     "tasks": 94,
+     "estimator": "CR1",
+     "flags": [],
+     "design_effect": 1.6826473438008787,
+     "effective_tasks": 55.86434991640399
+    },
+    "EMPTY": {
+     "estimate": 0.46808510638297873,
+     "se": 0.06006057875142933,
+     "df": 38,
+     "ci": [
+      0.3464988212774101,
+      0.5896713914885473
+     ],
+     "half_width": 0.12158628510556861,
+     "clusters": 39,
+     "tasks": 94,
+     "estimator": "CR1",
+     "flags": [],
+     "design_effect": 1.3473952144446057,
+     "effective_tasks": 69.76423768786107
+    }
+   },
+   "missing_bounds": {
+    "worst": -0.0425531914893617,
+    "best": -0.0425531914893617
+   }
+  },
+  "NATIVE-FULL:H": {
+   "contrast": "NATIVE-FULL:H",
+   "pool": "heldout",
+   "a": "NATIVE",
+   "b": "FULL",
+   "weighting": "task",
+   "excluded_families": [],
+   "excluded_floorplans": [],
+   "primary": {
+    "estimate": 0.07092198581560283,
+    "se": 0.04723808115048226,
+    "df": 38,
+    "ci": [
+     -0.02470650997983334,
+     0.166550481611039
+    ],
+    "half_width": 0.09562849579543617,
+    "clusters": 39,
+    "tasks": 94,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 1.3126873154306589,
+    "effective_tasks": 71.60882785643511
+   },
+   "classification": "inconclusive at achieved precision (half-width 0.096)",
+   "tasks_complete": 94,
+   "tasks_dropped_incomplete": 0,
+   "templates": 39,
+   "floorplans": [
+    "FloorPlan10",
+    "FloorPlan219",
+    "FloorPlan308",
+    "FloorPlan424"
+   ],
+   "replicates": [
+    0,
+    1,
+    2
+   ],
+   "draws_per_replicate": null,
+   "discordant_tasks": {
+    "a_better": 26,
+    "b_better": 12,
+    "tied": 56
+   },
+   "sign_flip": {
+    "p": 0.15674843251567486,
+    "method": "monte-carlo",
+    "n_mc": 100000,
+    "clusters": 39,
+    "nonzero_clusters": 26
+   },
+   "sign_flip_assumptions": {
+    "pairs_with_order": 94,
+    "a_first": 71,
+    "b_first": 23,
+    "mean_diff_a_first": 0.03755868544600939,
+    "mean_diff_b_first": 0.17391304347826086,
+    "min_attainable_p": 2.9802322387695312e-08,
+    "null": "sharp/symmetric null exact; weak (mean-zero) null only asymptotically",
+    "flags": [],
+    "assumptions_supported": true
+   },
+   "completion_rates": {
+    "NATIVE": {
+     "estimate": 0.49645390070921985,
+     "se": 0.062445285312389125,
+     "df": 38,
+     "ci": [
+      0.37004002955900167,
+      0.622867771859438
+     ],
+     "half_width": 0.12641387115021818,
+     "clusters": 39,
+     "tasks": 94,
+     "estimator": "CR1",
+     "flags": [],
+     "design_effect": 2.0252119641732294,
+     "effective_tasks": 46.41489466924736
+    },
+    "FULL": {
+     "estimate": 0.425531914893617,
+     "se": 0.06650496968588021,
+     "df": 38,
+     "ci": [
+      0.29089964239037885,
+      0.5601641873968553
+     ],
+     "half_width": 0.13463227250323817,
+     "clusters": 39,
+     "tasks": 94,
+     "estimator": "CR1",
+     "flags": [],
+     "design_effect": 1.6826473438008787,
+     "effective_tasks": 55.86434991640399
+    }
+   },
+   "missing_bounds": {
+    "worst": 0.07092198581560283,
+    "best": 0.07092198581560283
+   }
+  },
+  "NATIVE-RANDOM_K:H": {
+   "contrast": "NATIVE-RANDOM_K:H",
+   "pool": "heldout",
+   "a": "NATIVE",
+   "b": "RANDOM_K",
+   "weighting": "task",
+   "excluded_families": [],
+   "excluded_floorplans": [],
+   "primary": {
+    "estimate": 0.031914893617021274,
+    "se": 0.03325498842303149,
+    "df": 38,
+    "ci": [
+     -0.035406310867523695,
+     0.09923609810156625
+    ],
+    "half_width": 0.06732120448454497,
+    "clusters": 39,
+    "tasks": 94,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 1.2769551179449936,
+    "effective_tasks": 73.61261071671366
+   },
+   "classification": "inconclusive at achieved precision (half-width 0.067)",
+   "tasks_complete": 94,
+   "tasks_dropped_incomplete": 0,
+   "templates": 39,
+   "floorplans": [
+    "FloorPlan10",
+    "FloorPlan219",
+    "FloorPlan308",
+    "FloorPlan424"
+   ],
+   "replicates": [
+    0,
+    1,
+    2
+   ],
+   "draws_per_replicate": {
+    "1": 1,
+    "0": 1,
+    "2": 1
+   },
+   "discordant_tasks": {
+    "a_better": 21,
+    "b_better": 16,
+    "tied": 57
+   },
+   "sign_flip": {
+    "p": 0.40409595904040957,
+    "method": "monte-carlo",
+    "n_mc": 100000,
+    "clusters": 39,
+    "nonzero_clusters": 25
+   },
+   "sign_flip_assumptions": {
+    "pairs_with_order": 94,
+    "a_first": 46,
+    "b_first": 48,
+    "mean_diff_a_first": -0.007246376811594202,
+    "mean_diff_b_first": 0.06944444444444443,
+    "min_attainable_p": 5.960464477539063e-08,
+    "null": "sharp/symmetric null exact; weak (mean-zero) null only asymptotically",
+    "flags": [],
+    "assumptions_supported": true
+   },
+   "completion_rates": {
+    "NATIVE": {
+     "estimate": 0.49645390070921985,
+     "se": 0.062445285312389125,
+     "df": 38,
+     "ci": [
+      0.37004002955900167,
+      0.622867771859438
+     ],
+     "half_width": 0.12641387115021818,
+     "clusters": 39,
+     "tasks": 94,
+     "estimator": "CR1",
+     "flags": [],
+     "design_effect": 2.0252119641732294,
+     "effective_tasks": 46.41489466924736
+    },
+    "RANDOM_K": {
+     "estimate": 0.4645390070921986,
+     "se": 0.059844557736131995,
+     "df": 38,
+     "ci": [
+      0.3433900336692802,
+      0.585687980515117
+     ],
+     "half_width": 0.12114897342291835,
+     "clusters": 39,
+     "tasks": 94,
+     "estimator": "CR1",
+     "flags": [],
+     "design_effect": 1.7784771892077569,
+     "effective_tasks": 52.854206154802235
+    }
+   },
+   "missing_bounds": {
+    "worst": 0.031914893617021274,
+    "best": 0.031914893617021274
+   }
+  },
+  "RANDOM_K-FULL:H": {
+   "contrast": "RANDOM_K-FULL:H",
+   "pool": "heldout",
+   "a": "RANDOM_K",
+   "b": "FULL",
+   "weighting": "task",
+   "excluded_families": [],
+   "excluded_floorplans": [],
+   "primary": {
+    "estimate": 0.03900709219858156,
+    "se": 0.03997120060014502,
+    "df": 38,
+    "ci": [
+     -0.04191037302090653,
+     0.11992455741806965
+    ],
+    "half_width": 0.08091746521948809,
+    "clusters": 39,
+    "tasks": 94,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 1.1252393031723869,
+    "effective_tasks": 83.53778590472785
+   },
+   "classification": "inconclusive at achieved precision (half-width 0.081)",
+   "tasks_complete": 94,
+   "tasks_dropped_incomplete": 0,
+   "templates": 39,
+   "floorplans": [
+    "FloorPlan10",
+    "FloorPlan219",
+    "FloorPlan308",
+    "FloorPlan424"
+   ],
+   "replicates": [
+    0,
+    1,
+    2
+   ],
+   "draws_per_replicate": {
+    "1": 1,
+    "0": 1,
+    "2": 1
+   },
+   "discordant_tasks": {
+    "a_better": 21,
+    "b_better": 12,
+    "tied": 61
+   },
+   "sign_flip": {
+    "p": 0.38331616683833164,
+    "method": "monte-carlo",
+    "n_mc": 100000,
+    "clusters": 39,
+    "nonzero_clusters": 25
+   },
+   "sign_flip_assumptions": {
+    "pairs_with_order": 94,
+    "a_first": 71,
+    "b_first": 23,
+    "mean_diff_a_first": 0.03286384976525821,
+    "mean_diff_b_first": 0.05797101449275362,
+    "min_attainable_p": 5.960464477539063e-08,
+    "null": "sharp/symmetric null exact; weak (mean-zero) null only asymptotically",
+    "flags": [],
+    "assumptions_supported": true
+   },
+   "completion_rates": {
+    "RANDOM_K": {
+     "estimate": 0.4645390070921986,
+     "se": 0.059844557736131995,
+     "df": 38,
+     "ci": [
+      0.3433900336692802,
+      0.585687980515117
+     ],
+     "half_width": 0.12114897342291835,
+     "clusters": 39,
+     "tasks": 94,
+     "estimator": "CR1",
+     "flags": [],
+     "design_effect": 1.7784771892077569,
+     "effective_tasks": 52.854206154802235
+    },
+    "FULL": {
+     "estimate": 0.425531914893617,
+     "se": 0.06650496968588021,
+     "df": 38,
+     "ci": [
+      0.29089964239037885,
+      0.5601641873968553
+     ],
+     "half_width": 0.13463227250323817,
+     "clusters": 39,
+     "tasks": 94,
+     "estimator": "CR1",
+     "flags": [],
+     "design_effect": 1.6826473438008787,
+     "effective_tasks": 55.86434991640399
+    }
+   },
+   "missing_bounds": {
+    "worst": 0.03900709219858156,
+    "best": 0.03900709219858156
+   }
+  }
+ },
+ "sensitivity": {
+  "FULL-EMPTY:V": {
+   "exclude_families:pick_two_and_place": {
+    "estimate": 0.018018018018018018,
+    "se": 0.03625482784378824,
+    "df": 89,
+    "ci": [
+     -0.054019552661856,
+     0.09005558869789203
+    ],
+    "half_width": 0.07203757067987401,
+    "clusters": 90,
+    "tasks": 111,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 1.0053253173107244,
+    "effective_tasks": 110.41202095350422
+   },
+   "equal_family_excluding:pick_two_and_place": {
+    "estimate": -0.019947209653092005,
+    "se": 0.038142631970828865,
+    "df": 89,
+    "ci": [
+     -0.09573580692223577,
+     0.05584138761605176
+    ],
+    "half_width": 0.07578859726914376,
+    "clusters": 90,
+    "tasks": 111,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": null,
+    "effective_tasks": null
+   },
+   "floorplan_stratified_CR1": {
+    "estimate": null,
+    "ci": null,
+    "note": "SKIPPED by driver r3c: template look_at_obj_in_light-CD-None-DeskLamp spans several strata: clusters must nest in strata. Not computed; no stratified estimate exists for this contrast."
+   },
+   "CR2": {
+    "estimate": 0.022388059701492536,
+    "se": 0.03429943071801994,
+    "df": 110,
+    "ci": [
+     -0.045585361292383955,
+     0.09036148069536902
+    ],
+    "half_width": 0.06797342099387649,
+    "clusters": 111,
+    "tasks": 134,
+    "estimator": "CR2",
+    "flags": [],
+    "design_effect": 1.0016181738188514,
+    "effective_tasks": 133.78351501860297
+   },
+   "template_bootstrap_unstratified": {
+    "estimate": 0.022388059701492536,
+    "ci": [
+     -0.044444444444444446,
+     0.08823529411764706
+    ],
+    "B": 10000,
+    "seed": 20261215,
+    "stratified": false,
+    "degenerate_strata": [],
+    "distinct_bootstrap_values": 602,
+    "valid": true,
+    "note": "percentile; treats templates as i.i.d. (floorplan mix random)"
+   }
+  },
+  "FULL-BLANKED:V": {
+   "exclude_families:pick_two_and_place": {
+    "estimate": 0.0,
+    "se": 0.031382959447953385,
+    "df": 89,
+    "ci": [
+     -0.06235727195055238,
+     0.06235727195055238
+    ],
+    "half_width": 0.06235727195055238,
+    "clusters": 90,
+    "tasks": 111,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 0.8589649039087242,
+    "effective_tasks": 129.22530303030302
+   },
+   "equal_family_excluding:pick_two_and_place": {
+    "estimate": -0.022737556561085975,
+    "se": 0.03192329651393145,
+    "df": 89,
+    "ci": [
+     -0.08616846675229048,
+     0.04069335363011853
+    ],
+    "half_width": 0.0634309101912045,
+    "clusters": 90,
+    "tasks": 111,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": null,
+    "effective_tasks": null
+   },
+   "floorplan_stratified_CR1": {
+    "estimate": null,
+    "ci": null,
+    "note": "SKIPPED by driver r3c: template look_at_obj_in_light-CD-None-DeskLamp spans several strata: clusters must nest in strata. Not computed; no stratified estimate exists for this contrast."
+   },
+   "CR2": {
+    "estimate": 0.0,
+    "se": 0.02805033317765331,
+    "df": 110,
+    "ci": [
+     -0.05558917644371911,
+     0.05558917644371911
+    ],
+    "half_width": 0.05558917644371911,
+    "clusters": 111,
+    "tasks": 134,
+    "estimator": "CR2",
+    "flags": [],
+    "design_effect": 0.8764204545454546,
+    "effective_tasks": 152.89465153970826
+   },
+   "template_bootstrap_unstratified": {
+    "estimate": 0.0,
+    "ci": [
+     -0.05343511450381679,
+     0.0546875
+    ],
+    "B": 10000,
+    "seed": 20261215,
+    "stratified": false,
+    "degenerate_strata": [],
+    "distinct_bootstrap_values": 525,
+    "valid": true,
+    "note": "percentile; treats templates as i.i.d. (floorplan mix random)"
+   }
+  },
+  "BLANKED-EMPTY:V": {
+   "exclude_families:pick_two_and_place": {
+    "estimate": 0.018018018018018018,
+    "se": 0.03135535359955137,
+    "df": 89,
+    "ci": [
+     -0.044284401699777765,
+     0.0803204377358138
+    ],
+    "half_width": 0.06230241971779578,
+    "clusters": 90,
+    "tasks": 111,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 1.003376610817001,
+    "effective_tasks": 110.62645750693558
+   },
+   "equal_family_excluding:pick_two_and_place": {
+    "estimate": 0.0027903469079939673,
+    "se": 0.04235923705235787,
+    "df": 89,
+    "ci": [
+     -0.08137655484237781,
+     0.08695724865836575
+    ],
+    "half_width": 0.08416690175037178,
+    "clusters": 90,
+    "tasks": 111,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": null,
+    "effective_tasks": null
+   },
+   "floorplan_stratified_CR1": {
+    "estimate": null,
+    "ci": null,
+    "note": "SKIPPED by driver r3c: template look_at_obj_in_light-CD-None-DeskLamp spans several strata: clusters must nest in strata. Not computed; no stratified estimate exists for this contrast."
+   },
+   "CR2": {
+    "estimate": 0.022388059701492536,
+    "se": 0.03257690200262267,
+    "df": 110,
+    "ci": [
+     -0.04217171368673357,
+     0.08694783308971864
+    ],
+    "half_width": 0.0645597733882261,
+    "clusters": 111,
+    "tasks": 134,
+    "estimator": "CR2",
+    "flags": [],
+    "design_effect": 0.998988142276633,
+    "effective_tasks": 134.13572627060634
+   },
+   "template_bootstrap_unstratified": {
+    "estimate": 0.022388059701492536,
+    "ci": [
+     -0.04032258064516129,
+     0.08571428571428572
+    ],
+    "B": 10000,
+    "seed": 20261215,
+    "stratified": false,
+    "degenerate_strata": [],
+    "distinct_bootstrap_values": 588,
+    "valid": true,
+    "note": "percentile; treats templates as i.i.d. (floorplan mix random)"
+   }
+  },
+  "FULL-FAMILY_REMOVED:V": {
+   "exclude_families:pick_two_and_place": {
+    "estimate": 0.009009009009009009,
+    "se": 0.03732759350407991,
+    "df": 89,
+    "ci": [
+     -0.06516012418742632,
+     0.08317814220544435
+    ],
+    "half_width": 0.07416913319643534,
+    "clusters": 90,
+    "tasks": 111,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 1.0012832206443836,
+    "effective_tasks": 110.85774505295822
+   },
+   "equal_family_excluding:pick_two_and_place": {
+    "estimate": -0.01451734539969834,
+    "se": 0.0365189059292616,
+    "df": 89,
+    "ci": [
+     -0.08707963361041432,
+     0.05804494281101764
+    ],
+    "half_width": 0.07256228821071598,
+    "clusters": 90,
+    "tasks": 111,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": null,
+    "effective_tasks": null
+   },
+   "floorplan_stratified_CR1": {
+    "estimate": null,
+    "ci": null,
+    "note": "SKIPPED by driver r3c: template look_at_obj_in_light-CD-None-DeskLamp spans several strata: clusters must nest in strata. Not computed; no stratified estimate exists for this contrast."
+   },
+   "CR2": {
+    "estimate": 0.022388059701492536,
+    "se": 0.03584366346137416,
+    "df": 110,
+    "ci": [
+     -0.048645668130695374,
+     0.09342178753368044
+    ],
+    "half_width": 0.0710337278321879,
+    "clusters": 111,
+    "tasks": 134,
+    "estimator": "CR2",
+    "flags": [],
+    "design_effect": 0.9984434207512334,
+    "effective_tasks": 134.20890679932347
+   },
+   "template_bootstrap_unstratified": {
+    "estimate": 0.022388059701492536,
+    "ci": [
+     -0.046153846153846156,
+     0.09022556390977443
+    ],
+    "B": 10000,
+    "seed": 20261215,
+    "stratified": false,
+    "degenerate_strata": [],
+    "distinct_bootstrap_values": 632,
+    "valid": true,
+    "note": "percentile; treats templates as i.i.d. (floorplan mix random)"
+   }
+  },
+  "FAMILY_REMOVED-EMPTY:V": {
+   "exclude_families:pick_two_and_place": {
+    "estimate": 0.009009009009009009,
+    "se": 0.03512317356972895,
+    "df": 89,
+    "ci": [
+     -0.060779988733103966,
+     0.07879800675112199
+    ],
+    "half_width": 0.06978899774211297,
+    "clusters": 90,
+    "tasks": 111,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 1.159473646567482,
+    "effective_tasks": 95.73309434725452
+   },
+   "equal_family_excluding:pick_two_and_place": {
+    "estimate": -0.005429864253393667,
+    "se": 0.038776852998151,
+    "df": 89,
+    "ci": [
+     -0.08247864519460549,
+     0.07161891668781817
+    ],
+    "half_width": 0.07704878094121183,
+    "clusters": 90,
+    "tasks": 111,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": null,
+    "effective_tasks": null
+   },
+   "floorplan_stratified_CR1": {
+    "estimate": null,
+    "ci": null,
+    "note": "SKIPPED by driver r3c: template look_at_obj_in_light-CD-None-DeskLamp spans several strata: clusters must nest in strata. Not computed; no stratified estimate exists for this contrast."
+   },
+   "CR2": {
+    "estimate": 0.0,
+    "se": 0.033569485163442055,
+    "df": 110,
+    "ci": [
+     -0.06652684023596717,
+     0.06652684023596717
+    ],
+    "half_width": 0.06652684023596717,
+    "clusters": 111,
+    "tasks": 134,
+    "estimator": "CR2",
+    "flags": [],
+    "design_effect": 1.1157664430565193,
+    "effective_tasks": 120.09681849986612
+   },
+   "template_bootstrap_unstratified": {
+    "estimate": 0.0,
+    "ci": [
+     -0.06666666666666667,
+     0.06474820143884892
+    ],
+    "B": 10000,
+    "seed": 20261215,
+    "stratified": false,
+    "degenerate_strata": [],
+    "distinct_bootstrap_values": 609,
+    "valid": true,
+    "note": "percentile; treats templates as i.i.d. (floorplan mix random)"
+   }
+  },
+  "FULL-EMPTY:H": {
+   "exclude_families:pick_two_and_place": {
+    "estimate": -0.03260869565217391,
+    "se": 0.04240922902732112,
+    "df": 36,
+    "ci": [
+     -0.11861859862868934,
+     0.05340120732434151
+    ],
+    "half_width": 0.08600990297651542,
+    "clusters": 37,
+    "tasks": 92,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 0.890855792745316,
+    "effective_tasks": 103.27148428421522
+   },
+   "equal_family_excluding:pick_two_and_place": {
+    "estimate": -0.04470872694556906,
+    "se": 0.04537962558913455,
+    "df": 36,
+    "ci": [
+     -0.13674287336963123,
+     0.047325419478493114
+    ],
+    "half_width": 0.09203414642406217,
+    "clusters": 37,
+    "tasks": 92,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": null,
+    "effective_tasks": null
+   },
+   "floorplan_stratified_CR1": {
+    "estimate": -0.0425531914893617,
+    "se": 0.04243066368672335,
+    "df": 35,
+    "ci": [
+     -0.12869201824070245,
+     0.043585635261979054
+    ],
+    "half_width": 0.08613882675134076,
+    "clusters": 39,
+    "tasks": 94,
+    "estimator": "CR1-stratified",
+    "flags": [
+     "stratum FloorPlan219 has only 2 clusters (1 df)"
+    ],
+    "design_effect": 0.8827226924514923,
+    "effective_tasks": 106.48870908591208
+   },
+   "CR2": {
+    "estimate": -0.0425531914893617,
+    "se": 0.042836068189551935,
+    "df": 38,
+    "ci": [
+     -0.12927027793722567,
+     0.04416389495850228
+    ],
+    "half_width": 0.08671708644786398,
+    "clusters": 39,
+    "tasks": 94,
+    "estimator": "CR2",
+    "flags": [],
+    "design_effect": 0.8996712533082769,
+    "effective_tasks": 104.48260923569869
+   },
+   "template_bootstrap_unstratified": {
+    "estimate": -0.0425531914893617,
+    "ci": [
+     -0.12631578947368421,
+     0.0425531914893617
+    ],
+    "B": 10000,
+    "seed": 20261215,
+    "stratified": false,
+    "degenerate_strata": [],
+    "distinct_bootstrap_values": 571,
+    "valid": true,
+    "note": "percentile; treats templates as i.i.d. (floorplan mix random)"
+   }
+  },
+  "NATIVE-FULL:H": {
+   "exclude_families:pick_two_and_place": {
+    "estimate": 0.06521739130434782,
+    "se": 0.04777491770247415,
+    "df": 36,
+    "ci": [
+     -0.03167463268537414,
+     0.1621094152940698
+    ],
+    "half_width": 0.09689202398972196,
+    "clusters": 37,
+    "tasks": 92,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 1.3180547935397293,
+    "effective_tasks": 69.79982960566267
+   },
+   "equal_family_excluding:pick_two_and_place": {
+    "estimate": 0.07067401409506673,
+    "se": 0.050114100870964795,
+    "df": 36,
+    "ci": [
+     -0.030962093245865532,
+     0.172310121435999
+    ],
+    "half_width": 0.10163610734093226,
+    "clusters": 37,
+    "tasks": 92,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": null,
+    "effective_tasks": null
+   },
+   "floorplan_stratified_CR1": {
+    "estimate": 0.07092198581560283,
+    "se": 0.04777141573923246,
+    "df": 35,
+    "ci": [
+     -0.026059144020355918,
+     0.16790311565156157
+    ],
+    "half_width": 0.09698112983595875,
+    "clusters": 39,
+    "tasks": 94,
+    "estimator": "CR1-stratified",
+    "flags": [
+     "stratum FloorPlan219 has only 2 clusters (1 df)"
+    ],
+    "design_effect": 1.342496051477257,
+    "effective_tasks": 70.01882791131058
+   },
+   "CR2": {
+    "estimate": 0.07092198581560283,
+    "se": 0.04730894931214226,
+    "df": 38,
+    "ci": [
+     -0.02484997507270502,
+     0.1666939467039107
+    ],
+    "half_width": 0.09577196088830785,
+    "clusters": 39,
+    "tasks": 94,
+    "estimator": "CR2",
+    "flags": [],
+    "design_effect": 1.3166289454158286,
+    "effective_tasks": 71.39445044656235
+   },
+   "template_bootstrap_unstratified": {
+    "estimate": 0.07092198581560283,
+    "ci": [
+     -0.021739130434782605,
+     0.1610486891385768
+    ],
+    "B": 10000,
+    "seed": 20261215,
+    "stratified": false,
+    "degenerate_strata": [],
+    "distinct_bootstrap_values": 1456,
+    "valid": true,
+    "note": "percentile; treats templates as i.i.d. (floorplan mix random)"
+   }
+  },
+  "NATIVE-RANDOM_K:H": {
+   "exclude_families:pick_two_and_place": {
+    "estimate": 0.02898550724637681,
+    "se": 0.03382007371503836,
+    "df": 36,
+    "ci": [
+     -0.0396047813678087,
+     0.09757579586056231
+    ],
+    "half_width": 0.06859028861418551,
+    "clusters": 37,
+    "tasks": 92,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 1.2804944736980646,
+    "effective_tasks": 71.8472448649499
+   },
+   "equal_family_excluding:pick_two_and_place": {
+    "estimate": 0.023648597990703252,
+    "se": 0.03178917298716304,
+    "df": 36,
+    "ci": [
+     -0.04082283304069152,
+     0.08812002902209802
+    ],
+    "half_width": 0.06447143103139477,
+    "clusters": 37,
+    "tasks": 92,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": null,
+    "effective_tasks": null
+   },
+   "floorplan_stratified_CR1": {
+    "estimate": 0.031914893617021274,
+    "se": 0.03331975773292161,
+    "df": 35,
+    "ci": [
+     -0.03572781072396337,
+     0.09955759795800592
+    ],
+    "half_width": 0.06764270434098464,
+    "clusters": 39,
+    "tasks": 94,
+    "estimator": "CR1-stratified",
+    "flags": [
+     "stratum FloorPlan219 has only 2 clusters (1 df)"
+    ],
+    "design_effect": 1.281934102969305,
+    "effective_tasks": 73.32670203739073
+   },
+   "CR2": {
+    "estimate": 0.031914893617021274,
+    "se": 0.033323932202101184,
+    "df": 38,
+    "ci": [
+     -0.03554588025151042,
+     0.09937566748555296
+    ],
+    "half_width": 0.06746077386853169,
+    "clusters": 39,
+    "tasks": 94,
+    "estimator": "CR2",
+    "flags": [],
+    "design_effect": 1.2822553375755696,
+    "effective_tasks": 73.30833200330517
+   },
+   "template_bootstrap_unstratified": {
+    "estimate": 0.031914893617021274,
+    "ci": [
+     -0.03174603174603175,
+     0.0970873786407767
+    ],
+    "B": 10000,
+    "seed": 20261215,
+    "stratified": false,
+    "degenerate_strata": [],
+    "distinct_bootstrap_values": 1147,
+    "valid": true,
+    "note": "percentile; treats templates as i.i.d. (floorplan mix random)"
+   }
+  },
+  "RANDOM_K-FULL:H": {
+   "exclude_families:pick_two_and_place": {
+    "estimate": 0.03623188405797101,
+    "se": 0.04071201488737387,
+    "df": 36,
+    "ci": [
+     -0.04633590910293822,
+     0.11879967721888024
+    ],
+    "half_width": 0.08256779316090923,
+    "clusters": 37,
+    "tasks": 92,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 1.125989394178543,
+    "effective_tasks": 81.70592056696759
+   },
+   "equal_family_excluding:pick_two_and_place": {
+    "estimate": 0.04702541610436348,
+    "se": 0.044715737590303894,
+    "df": 36,
+    "ci": [
+     -0.043662303051947335,
+     0.1377131352606743
+    ],
+    "half_width": 0.09068771915631081,
+    "clusters": 37,
+    "tasks": 92,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": null,
+    "effective_tasks": null
+   },
+   "floorplan_stratified_CR1": {
+    "estimate": 0.03900709219858156,
+    "se": 0.0373718770904615,
+    "df": 35,
+    "ci": [
+     -0.03686185177636146,
+     0.11487603617352458
+    ],
+    "half_width": 0.07586894397494302,
+    "clusters": 39,
+    "tasks": 94,
+    "estimator": "CR1-stratified",
+    "flags": [
+     "stratum FloorPlan219 has only 2 clusters (1 df)"
+    ],
+    "design_effect": 0.9836493978516166,
+    "effective_tasks": 95.56250449123935
+   },
+   "CR2": {
+    "estimate": 0.03900709219858156,
+    "se": 0.0400118008839438,
+    "df": 38,
+    "ci": [
+     -0.04199256399848193,
+     0.12000674839564505
+    ],
+    "half_width": 0.0809996561970635,
+    "clusters": 39,
+    "tasks": 94,
+    "estimator": "CR2",
+    "flags": [],
+    "design_effect": 1.127526361673834,
+    "effective_tasks": 83.36833904304928
+   },
+   "template_bootstrap_unstratified": {
+    "estimate": 0.03900709219858156,
+    "ci": [
+     -0.04301075268817204,
+     0.11363636363636363
+    ],
+    "B": 10000,
+    "seed": 20261215,
+    "stratified": false,
+    "degenerate_strata": [],
+    "distinct_bootstrap_values": 1292,
+    "valid": true,
+    "note": "percentile; treats templates as i.i.d. (floorplan mix random)"
+   }
+  }
+ },
+ "per_family": {
+  "FULL-EMPTY:V": {
+   "clean_and_place": {
+    "estimate": -0.038461538461538464,
+    "se": 0.06533874800205866,
+    "df": 20,
+    "ci": [
+     -0.17475577848394833,
+     0.0978327015608714
+    ],
+    "half_width": 0.13629424002240986,
+    "clusters": 21,
+    "tasks": 26,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 0.9369956966110814,
+    "effective_tasks": 27.748259777538568,
+    "role": "descriptive (per-family)"
+   },
+   "cool_and_place": {
+    "estimate": 0.041666666666666664,
+    "se": 0.07296042104604171,
+    "df": 17,
+    "ci": [
+     -0.11226636622154965,
+     0.19559969955488296
+    ],
+    "half_width": 0.1539330328882163,
+    "clusters": 18,
+    "tasks": 24,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 0.9932684341342171,
+    "effective_tasks": 24.16265248670629,
+    "role": "descriptive (per-family)"
+   },
+   "heat_and_place": {
+    "estimate": 0.0,
+    "se": 0.0,
+    "df": 11,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "half_width": 0.0,
+    "clusters": 12,
+    "tasks": 15,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": null,
+    "effective_tasks": null,
+    "role": "descriptive (per-family)"
+   },
+   "look_at_object": {
+    "estimate": -0.25,
+    "se": 0.14657549249448218,
+    "df": 8,
+    "ci": [
+     -0.588003691811863,
+     0.08800369181186296
+    ],
+    "half_width": 0.33800369181186296,
+    "clusters": 9,
+    "tasks": 12,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 1.2604166666666665,
+    "effective_tasks": 9.520661157024795,
+    "role": "descriptive (per-family)"
+   },
+   "pick_and_place": {
+    "estimate": 0.14705882352941177,
+    "se": 0.07414709291393867,
+    "df": 29,
+    "ci": [
+     -0.004589008776142933,
+     0.2987066558349665
+    ],
+    "half_width": 0.1516478323055547,
+    "clusters": 30,
+    "tasks": 34,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 0.9846466941489049,
+    "effective_tasks": 34.53015198450287,
+    "role": "descriptive (per-family)"
+   },
+   "pick_two_and_place": {
+    "estimate": 0.043478260869565216,
+    "se": 0.09750845670214275,
+    "df": 20,
+    "ci": [
+     -0.15992081561041072,
+     0.24687733734954115
+    ],
+    "half_width": 0.20339907647997593,
+    "clusters": 21,
+    "tasks": 23,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 0.9706397373395683,
+    "effective_tasks": 23.695712338174847,
+    "role": "descriptive (per-family)"
+   }
+  },
+  "FULL-BLANKED:V": {
+   "clean_and_place": {
+    "estimate": -0.07692307692307693,
+    "se": 0.07645510816813503,
+    "df": 20,
+    "ci": [
+     -0.23640563791856437,
+     0.08255948407241051
+    ],
+    "half_width": 0.15948256099548744,
+    "clusters": 21,
+    "tasks": 26,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 0.6499143568981626,
+    "effective_tasks": 40.00527103923331,
+    "role": "descriptive (per-family)"
+   },
+   "cool_and_place": {
+    "estimate": 0.041666666666666664,
+    "se": 0.04058019776911384,
+    "df": 17,
+    "ci": [
+     -0.043950066738166364,
+     0.12728340007149969
+    ],
+    "half_width": 0.08561673340483303,
+    "clusters": 18,
+    "tasks": 24,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 0.9485294117647057,
+    "effective_tasks": 25.302325581395355,
+    "role": "descriptive (per-family)"
+   },
+   "heat_and_place": {
+    "estimate": 0.0,
+    "se": 0.0,
+    "df": 11,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "half_width": 0.0,
+    "clusters": 12,
+    "tasks": 15,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": null,
+    "effective_tasks": null,
+    "role": "descriptive (per-family)"
+   },
+   "look_at_object": {
+    "estimate": -0.16666666666666666,
+    "se": 0.11023963796102462,
+    "df": 8,
+    "ci": [
+     -0.4208797276681995,
+     0.08754639433486613
+    ],
+    "half_width": 0.2542130610015328,
+    "clusters": 9,
+    "tasks": 12,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 0.9625000000000001,
+    "effective_tasks": 12.467532467532466,
+    "role": "descriptive (per-family)"
+   },
+   "pick_and_place": {
+    "estimate": 0.08823529411764705,
+    "se": 0.06552299296500114,
+    "df": 29,
+    "ci": [
+     -0.04577427333562553,
+     0.22224486157091963
+    ],
+    "half_width": 0.13400956745327258,
+    "clusters": 30,
+    "tasks": 34,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 1.0172632418343475,
+    "effective_tasks": 33.42301048712877,
+    "role": "descriptive (per-family)"
+   },
+   "pick_two_and_place": {
+    "estimate": 0.0,
+    "se": 0.06300598585299756,
+    "df": 20,
+    "ci": [
+     -0.13142818344830304,
+     0.13142818344830304
+    ],
+    "half_width": 0.13142818344830304,
+    "clusters": 21,
+    "tasks": 23,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 1.0043478260869567,
+    "effective_tasks": 22.900432900432897,
+    "role": "descriptive (per-family)"
+   }
+  },
+  "BLANKED-EMPTY:V": {
+   "clean_and_place": {
+    "estimate": 0.038461538461538464,
+    "se": 0.06976071633450577,
+    "df": 20,
+    "ci": [
+     -0.10705676586732327,
+     0.1839798427904002
+    ],
+    "half_width": 0.14551830432886173,
+    "clusters": 21,
+    "tasks": 26,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 1.0681145777299628,
+    "effective_tasks": 24.3419578218445,
+    "role": "descriptive (per-family)"
+   },
+   "cool_and_place": {
+    "estimate": 0.0,
+    "se": 0.06063390625908324,
+    "df": 17,
+    "ci": [
+     -0.12792635997029864,
+     0.12792635997029864
+    ],
+    "half_width": 0.12792635997029864,
+    "clusters": 18,
+    "tasks": 24,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 1.0147058823529411,
+    "effective_tasks": 23.652173913043477,
+    "role": "descriptive (per-family)"
+   },
+   "heat_and_place": {
+    "estimate": 0.0,
+    "se": 0.0,
+    "df": 11,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "half_width": 0.0,
+    "clusters": 12,
+    "tasks": 15,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": null,
+    "effective_tasks": null,
+    "role": "descriptive (per-family)"
+   },
+   "look_at_object": {
+    "estimate": -0.08333333333333333,
+    "se": 0.20036858397574314,
+    "df": 8,
+    "ci": [
+     -0.5453841165464,
+     0.3787174498797333
+    ],
+    "half_width": 0.46205078321306664,
+    "clusters": 9,
+    "tasks": 12,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 1.0778601694915253,
+    "effective_tasks": 11.133169533169534,
+    "role": "descriptive (per-family)"
+   },
+   "pick_and_place": {
+    "estimate": 0.058823529411764705,
+    "se": 0.04004964490878126,
+    "df": 29,
+    "ci": [
+     -0.023087191512563623,
+     0.14073425033609305
+    ],
+    "half_width": 0.08191072092432833,
+    "clusters": 30,
+    "tasks": 34,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 0.9560687865409857,
+    "effective_tasks": 35.562294762294755,
+    "role": "descriptive (per-family)"
+   },
+   "pick_two_and_place": {
+    "estimate": 0.043478260869565216,
+    "se": 0.11609329602411061,
+    "df": 20,
+    "ci": [
+     -0.19868811110934498,
+     0.2856446328484754
+    ],
+    "half_width": 0.2421663719789102,
+    "clusters": 21,
+    "tasks": 23,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 0.9803308128544425,
+    "effective_tasks": 23.461468004897846,
+    "role": "descriptive (per-family)"
+   }
+  },
+  "FULL-FAMILY_REMOVED:V": {
+   "clean_and_place": {
+    "estimate": 0.07692307692307693,
+    "se": 0.09461444097356847,
+    "df": 20,
+    "ci": [
+     -0.12043918853128055,
+     0.2742853423774344
+    ],
+    "half_width": 0.19736226545435748,
+    "clusters": 21,
+    "tasks": 26,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 0.9953090937402679,
+    "effective_tasks": 26.122538378801213,
+    "role": "descriptive (per-family)"
+   },
+   "cool_and_place": {
+    "estimate": -0.041666666666666664,
+    "se": 0.07400276558160168,
+    "df": 17,
+    "ci": [
+     -0.19779885429347682,
+     0.11446552096014351
+    ],
+    "half_width": 0.15613218762681016,
+    "clusters": 18,
+    "tasks": 24,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 1.021851698425849,
+    "effective_tasks": 23.48677409546975,
+    "role": "descriptive (per-family)"
+   },
+   "heat_and_place": {
+    "estimate": 0.0,
+    "se": 0.0,
+    "df": 11,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "half_width": 0.0,
+    "clusters": 12,
+    "tasks": 15,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": null,
+    "effective_tasks": null,
+    "role": "descriptive (per-family)"
+   },
+   "look_at_object": {
+    "estimate": -0.16666666666666666,
+    "se": 0.12147816447594377,
+    "df": 8,
+    "ci": [
+     -0.4467958162852047,
+     0.11346248295187136
+    ],
+    "half_width": 0.280129149618538,
+    "clusters": 9,
+    "tasks": 12,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 1.1687500000000002,
+    "effective_tasks": 10.267379679144385,
+    "role": "descriptive (per-family)"
+   },
+   "pick_and_place": {
+    "estimate": 0.058823529411764705,
+    "se": 0.07272399414316064,
+    "df": 29,
+    "ci": [
+     -0.08991373910411214,
+     0.20756079792764154
+    ],
+    "half_width": 0.14873726851587685,
+    "clusters": 30,
+    "tasks": 34,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 1.0087817682854074,
+    "effective_tasks": 33.70401911385518,
+    "role": "descriptive (per-family)"
+   },
+   "pick_two_and_place": {
+    "estimate": 0.08695652173913043,
+    "se": 0.10620218833271783,
+    "df": 20,
+    "ci": [
+     -0.13457736114256416,
+     0.308490404620825
+    ],
+    "half_width": 0.2215338828816946,
+    "clusters": 21,
+    "tasks": 23,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 0.9795812995513923,
+    "effective_tasks": 23.479419227922225,
+    "role": "descriptive (per-family)"
+   }
+  },
+  "FAMILY_REMOVED-EMPTY:V": {
+   "clean_and_place": {
+    "estimate": -0.11538461538461539,
+    "se": 0.09565299690011198,
+    "df": 20,
+    "ci": [
+     -0.314913270539684,
+     0.08414403977045318
+    ],
+    "half_width": 0.19952865515506857,
+    "clusters": 21,
+    "tasks": 26,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 1.2779047875201723,
+    "effective_tasks": 20.34580373585898,
+    "role": "descriptive (per-family)"
+   },
+   "cool_and_place": {
+    "estimate": 0.08333333333333333,
+    "se": 0.05671782581081438,
+    "df": 17,
+    "ci": [
+     -0.036330819103159204,
+     0.20299748576982585
+    ],
+    "half_width": 0.11966415243649253,
+    "clusters": 18,
+    "tasks": 24,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 0.9685828877005348,
+    "effective_tasks": 24.77846790890269,
+    "role": "descriptive (per-family)"
+   },
+   "heat_and_place": {
+    "estimate": 0.0,
+    "se": 0.0,
+    "df": 11,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "half_width": 0.0,
+    "clusters": 12,
+    "tasks": 15,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": null,
+    "effective_tasks": null,
+    "role": "descriptive (per-family)"
+   },
+   "look_at_object": {
+    "estimate": -0.08333333333333333,
+    "se": 0.15238269623258116,
+    "df": 8,
+    "ci": [
+     -0.4347284609792256,
+     0.26806179431255894
+    ],
+    "half_width": 0.35139512764589226,
+    "clusters": 9,
+    "tasks": 12,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 1.0508928571428573,
+    "effective_tasks": 11.418861512319456,
+    "role": "descriptive (per-family)"
+   },
+   "pick_and_place": {
+    "estimate": 0.08823529411764705,
+    "se": 0.0484311864732185,
+    "df": 29,
+    "ci": [
+     -0.010817604061035588,
+     0.1872881922963297
+    ],
+    "half_width": 0.09905289817868264,
+    "clusters": 30,
+    "tasks": 34,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 0.9621417107050896,
+    "effective_tasks": 35.3378297829783,
+    "role": "descriptive (per-family)"
+   },
+   "pick_two_and_place": {
+    "estimate": -0.043478260869565216,
+    "se": 0.10012838339588748,
+    "df": 20,
+    "ci": [
+     -0.25234240866720875,
+     0.16538588692807832
+    ],
+    "half_width": 0.20886414779764353,
+    "clusters": 21,
+    "tasks": 23,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 1.0235001492388816,
+    "effective_tasks": 22.471906835679295,
+    "role": "descriptive (per-family)"
+   }
+  },
+  "FULL-EMPTY:H": {
+   "clean_and_place": {
+    "estimate": -0.038461538461538464,
+    "se": 0.06837136641143654,
+    "df": 10,
+    "ci": [
+     -0.19080243632624944,
+     0.11387935940317251
+    ],
+    "half_width": 0.15234089786471097,
+    "clusters": 11,
+    "tasks": 26,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 0.6124145681390762,
+    "effective_tasks": 42.45490122647691,
+    "role": "descriptive (per-family)"
+   },
+   "cool_and_place": {
+    "estimate": -0.0625,
+    "se": 0.11466024880598333,
+    "df": 5,
+    "ci": [
+     -0.3572435528502009,
+     0.23224355285020087
+    ],
+    "half_width": 0.2947435528502009,
+    "clusters": 6,
+    "tasks": 16,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 1.0741356382978724,
+    "effective_tasks": 14.895697926338594,
+    "role": "descriptive (per-family)"
+   },
+   "heat_and_place": {
+    "estimate": 0.05555555555555555,
+    "se": 0.13175554427282773,
+    "df": 6,
+    "ci": [
+     -0.26683864717968164,
+     0.3779497582907928
+    ],
+    "half_width": 0.3223942027352372,
+    "clusters": 7,
+    "tasks": 18,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 1.8040802857364702,
+    "effective_tasks": 9.977383014665534,
+    "role": "descriptive (per-family)"
+   },
+   "look_at_object": {
+    "estimate": -0.23076923076923078,
+    "se": 0.10411511217951606,
+    "df": 5,
+    "ci": [
+     -0.4984056469531317,
+     0.036867185414670156
+    ],
+    "half_width": 0.26763641618390094,
+    "clusters": 6,
+    "tasks": 13,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 0.3925612848689772,
+    "effective_tasks": 33.115848406546085,
+    "role": "descriptive (per-family)"
+   },
+   "pick_and_place": {
+    "estimate": 0.05263157894736842,
+    "se": 0.05182350951210446,
+    "df": 6,
+    "ci": [
+     -0.07417598064572378,
+     0.17943913854046062
+    ],
+    "half_width": 0.1268075595930922,
+    "clusters": 7,
+    "tasks": 19,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 0.9695290858725764,
+    "effective_tasks": 19.597142857142853,
+    "role": "descriptive (per-family)"
+   },
+   "pick_two_and_place": {
+    "tasks": 2,
+    "estimate": null,
+    "note": "suppressed: no standalone held-out pick-two claim (2 tasks in H); value comes from V"
+   }
+  },
+  "NATIVE-FULL:H": {
+   "clean_and_place": {
+    "estimate": 0.1282051282051282,
+    "se": 0.08574325435736019,
+    "df": 10,
+    "ci": [
+     -0.06284274812424726,
+     0.31925300453450367
+    ],
+    "half_width": 0.19104787632937545,
+    "clusters": 11,
+    "tasks": 26,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 1.3375895359701029,
+    "effective_tasks": 19.43795110593713,
+    "role": "descriptive (per-family)"
+   },
+   "cool_and_place": {
+    "estimate": 0.125,
+    "se": 0.140625,
+    "df": 5,
+    "ci": [
+     -0.23648807063635635,
+     0.48648807063635635
+    ],
+    "half_width": 0.36148807063635635,
+    "clusters": 6,
+    "tasks": 16,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 2.1627768987341773,
+    "effective_tasks": 7.397896662094192,
+    "role": "descriptive (per-family)"
+   },
+   "heat_and_place": {
+    "estimate": -0.14814814814814814,
+    "se": 0.12201374283631984,
+    "df": 6,
+    "ci": [
+     -0.4467050214968932,
+     0.1504087252005969
+    ],
+    "half_width": 0.29855687334874503,
+    "clusters": 7,
+    "tasks": 18,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 1.6772633744855967,
+    "effective_tasks": 10.731767159418512,
+    "role": "descriptive (per-family)"
+   },
+   "look_at_object": {
+    "estimate": 0.23076923076923078,
+    "se": 0.12527993467022017,
+    "df": 5,
+    "ci": [
+     -0.09127309366374103,
+     0.5528115552022026
+    ],
+    "half_width": 0.3220423244329718,
+    "clusters": 6,
+    "tasks": 13,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 0.6724560380031669,
+    "effective_tasks": 19.33211877850486,
+    "role": "descriptive (per-family)"
+   },
+   "pick_and_place": {
+    "estimate": 0.017543859649122806,
+    "se": 0.05631240744942767,
+    "df": 6,
+    "ci": [
+     -0.12024763750538572,
+     0.15533535680363134
+    ],
+    "half_width": 0.13779149715450853,
+    "clusters": 7,
+    "tasks": 19,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 1.0908913149747435,
+    "effective_tasks": 17.41695046902073,
+    "role": "descriptive (per-family)"
+   },
+   "pick_two_and_place": {
+    "tasks": 2,
+    "estimate": null,
+    "note": "suppressed: no standalone held-out pick-two claim (2 tasks in H); value comes from V"
+   }
+  },
+  "NATIVE-RANDOM_K:H": {
+   "clean_and_place": {
+    "estimate": 0.05128205128205128,
+    "se": 0.09721585163275787,
+    "df": 10,
+    "ci": [
+     -0.1653283647698296,
+     0.2678924673339321
+    ],
+    "half_width": 0.21661041605188086,
+    "clusters": 11,
+    "tasks": 26,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 1.8815251401840207,
+    "effective_tasks": 13.818576985613435,
+    "role": "descriptive (per-family)"
+   },
+   "cool_and_place": {
+    "estimate": 0.14583333333333331,
+    "se": 0.06819735263373498,
+    "df": 5,
+    "ci": [
+     -0.02947354258543003,
+     0.32114020925209663
+    ],
+    "half_width": 0.17530687591876334,
+    "clusters": 6,
+    "tasks": 16,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 0.6303308823529412,
+    "effective_tasks": 25.383493729950423,
+    "role": "descriptive (per-family)"
+   },
+   "heat_and_place": {
+    "estimate": -0.037037037037037035,
+    "se": 0.022664899371547743,
+    "df": 6,
+    "ci": [
+     -0.09249604791428526,
+     0.018421973840211193
+    ],
+    "half_width": 0.05545901087724823,
+    "clusters": 7,
+    "tasks": 18,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 0.3744855967078189,
+    "effective_tasks": 48.06593406593407,
+    "role": "descriptive (per-family)"
+   },
+   "look_at_object": {
+    "estimate": -0.07692307692307693,
+    "se": 0.08238817199274483,
+    "df": 5,
+    "ci": [
+     -0.2887086153189071,
+     0.13486246147275324
+    ],
+    "half_width": 0.21178553839583017,
+    "clusters": 6,
+    "tasks": 13,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 0.9245606288086197,
+    "effective_tasks": 14.060732844261043,
+    "role": "descriptive (per-family)"
+   },
+   "pick_and_place": {
+    "estimate": 0.03508771929824561,
+    "se": 0.03562626347223251,
+    "df": 6,
+    "ci": [
+     -0.052086607003973065,
+     0.12226204560046429
+    ],
+    "half_width": 0.08717432630221868,
+    "clusters": 7,
+    "tasks": 19,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 1.0309325946445063,
+    "effective_tasks": 18.429914912673528,
+    "role": "descriptive (per-family)"
+   },
+   "pick_two_and_place": {
+    "tasks": 2,
+    "estimate": null,
+    "note": "suppressed: no standalone held-out pick-two claim (2 tasks in H); value comes from V"
+   }
+  },
+  "RANDOM_K-FULL:H": {
+   "clean_and_place": {
+    "estimate": 0.07692307692307693,
+    "se": 0.0604175206001934,
+    "df": 10,
+    "ci": [
+     -0.05769554806689495,
+     0.2115417019130488
+    ],
+    "half_width": 0.13461862498997187,
+    "clusters": 11,
+    "tasks": 26,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 0.9442297629110817,
+    "effective_tasks": 27.535670894170302,
+    "role": "descriptive (per-family)"
+   },
+   "cool_and_place": {
+    "estimate": -0.020833333333333332,
+    "se": 0.13463818702823505,
+    "df": 5,
+    "ci": [
+     -0.36693181129111885,
+     0.3252651446244522
+    ],
+    "half_width": 0.34609847795778553,
+    "clusters": 6,
+    "tasks": 16,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 2.6212735355648533,
+    "effective_tasks": 6.1039032298291565,
+    "role": "descriptive (per-family)"
+   },
+   "heat_and_place": {
+    "estimate": -0.1111111111111111,
+    "se": 0.11236150569116088,
+    "df": 6,
+    "ci": [
+     -0.386049810999305,
+     0.1638275887770828
+    ],
+    "half_width": 0.2749386998881939,
+    "clusters": 7,
+    "tasks": 18,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 1.5804339693228584,
+    "effective_tasks": 11.38927683749556,
+    "role": "descriptive (per-family)"
+   },
+   "look_at_object": {
+    "estimate": 0.3076923076923077,
+    "se": 0.07034538264349906,
+    "df": 5,
+    "ci": [
+     0.12686374484804314,
+     0.4885208705365723
+    ],
+    "half_width": 0.18082856284426457,
+    "clusters": 6,
+    "tasks": 13,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 0.1989416886062092,
+    "effective_tasks": 65.34578092243184,
+    "role": "descriptive (per-family)"
+   },
+   "pick_and_place": {
+    "estimate": -0.017543859649122806,
+    "se": 0.032471165022845014,
+    "df": 6,
+    "ci": [
+     -0.09699793816400612,
+     0.06191021886576051
+    ],
+    "half_width": 0.07945407851488331,
+    "clusters": 7,
+    "tasks": 19,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 1.101108033240997,
+    "effective_tasks": 17.25534591194969,
+    "role": "descriptive (per-family)"
+   },
+   "pick_two_and_place": {
+    "tasks": 2,
+    "estimate": null,
+    "note": "suppressed: no standalone held-out pick-two claim (2 tasks in H); value comes from V"
+   }
+  }
+ },
+ "per_replicate": {
+  "NATIVE-FULL:H": {
+   "r0": {
+    "estimate": 0.07446808510638298,
+    "se": 0.05560674318459387,
+    "df": 38,
+    "ci": [
+     -0.03810188127066039,
+     0.18703805148342634
+    ],
+    "half_width": 0.11256996637704336,
+    "clusters": 39,
+    "tasks": 94,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 1.1042742789714772,
+    "effective_tasks": 85.12377929109401
+   },
+   "r1": {
+    "estimate": 0.05319148936170213,
+    "se": 0.05117653581510873,
+    "df": 38,
+    "ci": [
+     -0.05040999107163573,
+     0.15679296979503998
+    ],
+    "half_width": 0.10360148043333786,
+    "clusters": 39,
+    "tasks": 94,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 1.2221403116948968,
+    "effective_tasks": 76.9142455252444
+   },
+   "r2": {
+    "estimate": 0.0851063829787234,
+    "se": 0.05612136233072582,
+    "df": 38,
+    "ci": [
+     -0.028505375394386842,
+     0.19871814135183363
+    ],
+    "half_width": 0.11361175837311024,
+    "clusters": 39,
+    "tasks": 94,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 1.291508736357311,
+    "effective_tasks": 72.78309263716339
+   }
+  },
+  "NATIVE-RANDOM_K:H": {
+   "r0": {
+    "estimate": 0.05319148936170213,
+    "se": 0.05790524378447448,
+    "df": 38,
+    "ci": [
+     -0.0640315482154877,
+     0.17041452693889195
+    ],
+    "half_width": 0.11722303757718983,
+    "clusters": 39,
+    "tasks": 94,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 1.2893473212507505,
+    "effective_tasks": 72.9051035750506
+   },
+   "r1": {
+    "estimate": -0.02127659574468085,
+    "se": 0.043034999280445435,
+    "df": 38,
+    "ci": [
+     -0.10839639713197027,
+     0.06584320564260857
+    ],
+    "half_width": 0.08711980138728942,
+    "clusters": 39,
+    "tasks": 94,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 1.1599744430097203,
+    "effective_tasks": 81.03626814061825
+   },
+   "r2": {
+    "estimate": 0.06382978723404255,
+    "se": 0.04712552313275639,
+    "df": 38,
+    "ci": [
+     -0.031570846767207866,
+     0.15923042123529296
+    ],
+    "half_width": 0.09540063400125041,
+    "clusters": 39,
+    "tasks": 94,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 0.9896693207907062,
+    "effective_tasks": 94.98122052010035
+   }
+  },
+  "RANDOM_K-FULL:H": {
+   "r0": {
+    "estimate": 0.02127659574468085,
+    "se": 0.043034999280445435,
+    "df": 38,
+    "ci": [
+     -0.06584320564260857,
+     0.10839639713197027
+    ],
+    "half_width": 0.08711980138728942,
+    "clusters": 39,
+    "tasks": 94,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 1.0145909794858357,
+    "effective_tasks": 92.64817241686536
+   },
+   "r1": {
+    "estimate": 0.07446808510638298,
+    "se": 0.0459456126677346,
+    "df": 38,
+    "ci": [
+     -0.018543945035538675,
+     0.16748011524830464
+    ],
+    "half_width": 0.09301203014192165,
+    "clusters": 39,
+    "tasks": 94,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 0.9011477776708531,
+    "effective_tasks": 104.3114152075663
+   },
+   "r2": {
+    "estimate": 0.02127659574468085,
+    "se": 0.05063347510855929,
+    "df": 38,
+    "ci": [
+     -0.0812255157636684,
+     0.12377870725303011
+    ],
+    "half_width": 0.10250211150834926,
+    "clusters": 39,
+    "tasks": 94,
+    "estimator": "CR1",
+    "flags": [],
+    "design_effect": 1.2480778733363742,
+    "effective_tasks": 75.31581322623585
+   }
+  }
+ },
+ "policy_level": {
+  "NATIVE-FULL:H": {
+   "replicates": 3,
+   "mean_of_replicates": 0.07092198581560284,
+   "scope": "archival-POLICY (trajectory) claim: needs between-stream variation; reported separately from the final-state estimate, which is conditional on the realised terminal states",
+   "between_replicate_sd": 0.01625026842182922,
+   "ci_t_R_minus_1": [
+    0.030554081202871418,
+    0.11128989042833426
+   ],
+   "warning": "R=3: between-stream interval has 2 df; it ignores task sampling and is low-precision"
+  },
+  "NATIVE-RANDOM_K:H": {
+   "replicates": 3,
+   "mean_of_replicates": 0.031914893617021274,
+   "scope": "archival-POLICY (trajectory) claim: needs between-stream variation; reported separately from the final-state estimate, which is conditional on the realised terminal states",
+   "between_replicate_sd": 0.046371265356815676,
+   "ci_t_R_minus_1": [
+    -0.08327771539742601,
+    0.14710750263146855
+   ],
+   "warning": "R=3: between-stream interval has 2 df; it ignores task sampling and is low-precision"
+  },
+  "RANDOM_K-FULL:H": {
+   "replicates": 3,
+   "mean_of_replicates": 0.03900709219858156,
+   "scope": "archival-POLICY (trajectory) claim: needs between-stream variation; reported separately from the final-state estimate, which is conditional on the realised terminal states",
+   "between_replicate_sd": 0.030710120701575836,
+   "ci_t_R_minus_1": [
+    -0.03728107676860737,
+    0.11529526116577049
+   ],
+   "warning": "R=3: between-stream interval has 2 df; it ignores task sampling and is low-precision"
+  }
+ },
+ "missing": {
+  "valuation": {
+   "BLANKED": {
+    "counts": {
+     "scientific_failure": 81,
+     "success": 53
+    },
+    "n": 134,
+    "infrastructure_rate": 0.0,
+    "infrastructure_rate_cp95": [
+     0.0,
+     0.027153482879799518
+    ],
+    "missing_rate": 0.0
+   },
+   "EMPTY": {
+    "counts": {
+     "success": 50,
+     "scientific_failure": 84
+    },
+    "n": 134,
+    "infrastructure_rate": 0.0,
+    "infrastructure_rate_cp95": [
+     0.0,
+     0.027153482879799518
+    ],
+    "missing_rate": 0.0
+   },
+   "FAMILY_REMOVED": {
+    "counts": {
+     "scientific_failure": 84,
+     "success": 50
+    },
+    "n": 134,
+    "infrastructure_rate": 0.0,
+    "infrastructure_rate_cp95": [
+     0.0,
+     0.027153482879799518
+    ],
+    "missing_rate": 0.0
+   },
+   "FULL": {
+    "counts": {
+     "scientific_failure": 81,
+     "success": 53
+    },
+    "n": 134,
+    "infrastructure_rate": 0.0,
+    "infrastructure_rate_cp95": [
+     0.0,
+     0.027153482879799518
+    ],
+    "missing_rate": 0.0
+   },
+   "_differential": {
+    "max_minus_min_infrastructure_rate": 0.0,
+    "threshold": 0.02,
+    "bounds_co_primary": false
+   }
+  },
+  "heldout": {
+   "EMPTY": {
+    "counts": {
+     "success": 44,
+     "scientific_failure": 50
+    },
+    "n": 94,
+    "infrastructure_rate": 0.0,
+    "infrastructure_rate_cp95": [
+     0.0,
+     0.03848335099752914
+    ],
+    "missing_rate": 0.0
+   },
+   "FULL": {
+    "counts": {
+     "scientific_failure": 54,
+     "success": 40
+    },
+    "n": 94,
+    "infrastructure_rate": 0.0,
+    "infrastructure_rate_cp95": [
+     0.0,
+     0.03848335099752914
+    ],
+    "missing_rate": 0.0
+   },
+   "NATIVE": {
+    "counts": {
+     "success": 140,
+     "scientific_failure": 142
+    },
+    "n": 282,
+    "infrastructure_rate": 0.0,
+    "infrastructure_rate_cp95": [
+     0.0,
+     0.012995946646552514
+    ],
+    "missing_rate": 0.0
+   },
+   "RANDOM_K": {
+    "counts": {
+     "success": 131,
+     "scientific_failure": 151
+    },
+    "n": 282,
+    "infrastructure_rate": 0.0,
+    "infrastructure_rate_cp95": [
+     0.0,
+     0.012995946646552514
+    ],
+    "missing_rate": 0.0
+   },
+   "_differential": {
+    "max_minus_min_infrastructure_rate": 0.0,
+    "threshold": 0.02,
+    "bounds_co_primary": false
+   }
+  }
+ },
+ "hierarchy": {
+  "option": "A",
+  "gates": [
+   {
+    "test": "G-H",
+    "p": 0.460205078125,
+    "alpha": 0.05,
+    "reject": false,
+    "tested": true
+   }
+  ],
+  "holm": {
+   "Q2a": {
+    "p": 0.15674843251567486,
+    "reject": false,
+    "tested": false
+   },
+   "Q2b": {
+    "p": 0.40409595904040957,
+    "reject": false,
+    "tested": false
+   },
+   "Q1": {
+    "p": null,
+    "reject": false,
+    "tested": false
+   }
+  },
+  "family_tested": false,
+  "status": "PROPOSED \u2014 NOT APPROVED: decisions below are descriptive, not confirmatory",
+  "note": "failure to reject is never equivalence"
+ },
+ "equivalence": "disabled (no approved margin): nonsignificance is never reported as equivalence",
+ "inputs_sha256": "dfc5f5f35f56055c8e67974c65cf0468a16e8f3aee5467fe68ea31ffba459018",
+ "protocol_freeze": {
+  "schema": "rq2-freeze-attestation-v1",
+  "experiment_id": "rq2-confirmatory-1",
+  "freeze_sha256": "75ab4f32170101aaf8a11961968bd848f104dee9bbaa82b77db82eaa07a48966",
+  "approval_id": "APPROVAL-20261218-15",
+  "approval_sha256": "0d7b92a905e213af4fa65d9580f363824d7b7783d99166d773058f23aac90698",
+  "approval_date": "2026-12-18"
+ }
+}

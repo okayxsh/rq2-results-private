@@ -1,0 +1,62 @@
+{
+ "schema": "rq2-evidence-completeness-v1",
+ "banner": null,
+ "stages": {
+  "base_states": {
+   "status": "complete",
+   "done": 9,
+   "total": 9
+  },
+  "valuation": {
+   "status": "complete",
+   "done": 536,
+   "total": 536
+  },
+  "streams": {
+   "status": "complete",
+   "done": 3,
+   "total": 3
+  },
+  "native_states": {
+   "status": "complete",
+   "done": 3,
+   "total": 3
+  },
+  "random_k": {
+   "status": "complete",
+   "done": 3,
+   "total": 3
+  },
+  "heldout": {
+   "status": "complete",
+   "done": 752,
+   "total": 752
+  },
+  "analysis": {
+   "status": "pending"
+  }
+ },
+ "rows": 1288,
+ "committed_units": {
+  "valuation": 536,
+  "heldout": 752
+ },
+ "missing_rows": 0,
+ "inputs_sha256": "dfc5f5f35f56055c8e67974c65cf0468a16e8f3aee5467fe68ea31ffba459018",
+ "files": {
+  "rows.jsonl": "27c3751385b50f10d0f551b0ae46da31afbb321cbdd0667438e33ea3a96ddb37",
+  "rows.csv": "7292ea2774b210e08766f7a6270ff51ec41929acd416eb5d2dcbd3d4520466a8",
+  "tables.md": "4d2bb46faeb25274b992f295448f1ef66d2238430371bfb9dd2127f9dea4787b",
+  "figure-primary-contrasts.svg": "b364e462bc5f3d8180c6573cf76b3f4d6766cac1ab379deac5314f6eaf63f04a",
+  "report.json": "d87be3df9b6384e1456a874f74ad6723762e57df325441ef0cdb5184cbf0e233"
+ },
+ "protocol_freeze": {
+  "schema": "rq2-freeze-attestation-v1",
+  "experiment_id": "rq2-confirmatory-1",
+  "freeze_sha256": "75ab4f32170101aaf8a11961968bd848f104dee9bbaa82b77db82eaa07a48966",
+  "approval_id": "APPROVAL-20261218-15",
+  "approval_sha256": "0d7b92a905e213af4fa65d9580f363824d7b7783d99166d773058f23aac90698",
+  "approval_date": "2026-12-18"
+ },
+ "binding_sha256": "e25d2805bdeaab2359e20d55d8b56528b7f434f0c1da1341cb156d20af18b95f"
+}

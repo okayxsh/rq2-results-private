@@ -1,0 +1,48 @@
+{
+ "driver": "analysis_driver_r3c.py",
+ "omissions": [
+  "controller_e.py:228  d = self._sdir('analysis')             (stages/analysis path, not needed)",
+  "controller_e.py:229  d.mkdir(parents=True, exist_ok=True)   (creates stages/analysis)",
+  "controller_e.py:230-231 atomic_write(d / PF.STAMP, ...)     (writes FREEZE.json into stages/analysis)",
+  "controller_e.py:248-249 archival-report.json                (cmd_export passes no archival argument)",
+  "controller_e.py:258-259 return {'dir': ...}                  (replaced by OUT)"
+ ],
+ "skipped_stratified_calls": [
+  {
+   "strata": 2,
+   "alpha": 0.05,
+   "kind": "CR1",
+   "tasks": 134,
+   "error": "template look_at_obj_in_light-CD-None-DeskLamp spans several strata: clusters must nest in strata"
+  },
+  {
+   "strata": 2,
+   "alpha": 0.05,
+   "kind": "CR1",
+   "tasks": 134,
+   "error": "template look_at_obj_in_light-CD-None-DeskLamp spans several strata: clusters must nest in strata"
+  },
+  {
+   "strata": 2,
+   "alpha": 0.05,
+   "kind": "CR1",
+   "tasks": 134,
+   "error": "template look_at_obj_in_light-CD-None-DeskLamp spans several strata: clusters must nest in strata"
+  },
+  {
+   "strata": 2,
+   "alpha": 0.05,
+   "kind": "CR1",
+   "tasks": 134,
+   "error": "template look_at_obj_in_light-CD-None-DeskLamp spans several strata: clusters must nest in strata"
+  },
+  {
+   "strata": 2,
+   "alpha": 0.05,
+   "kind": "CR1",
+   "tasks": 134,
+   "error": "template look_at_obj_in_light-CD-None-DeskLamp spans several strata: clusters must nest in strata"
+  }
+ ],
+ "skipped_count": 5
+}
