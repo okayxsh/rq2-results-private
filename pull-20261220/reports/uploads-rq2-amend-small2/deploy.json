@@ -1,0 +1,28 @@
+{
+ "schema": "rq2-deploy-config-v1",
+ "model": {
+  "name": "gemma4:12b",
+  "approved_digest": "e11a9fdb65ad54e33d9a5e329f5153d55683b4c23392577d30ee2a11ec34779f",
+  "num_ctx": 65536,
+  "max_tokens": 2048,
+  "seed": null,
+  "request_overrides": {
+   "reasoning_effort": "none"
+  }
+ },
+ "alfworld": {
+  "data_dir": "/home/researcher/.cache/alfworld",
+  "expected_data_identity": "5fd5b9193ea361d62e877e93157ab567e63a95cf2dece0859db36cf4f534a0c0",
+  "expected_heldout_index_identity": "1fed84c7154bb095232fc1bb7ff98872e8c35866c34a129a59782d9a980f517e"
+ },
+ "approvals": {
+  "model-identity-and-context": "APPROVAL-20261217-1",
+  "hermes-source-and-packaging": "APPROVAL-20261217-2",
+  "thinking-mode": "APPROVAL-20261217-3",
+  "rq1-safe-isolation": "APPROVAL-20261217-4"
+ },
+ "pilot": {
+  "run_dir": "results/pilot/pilot-2",
+  "config": "runtime/pilot-configs/university-pilot.json"
+ }
+}

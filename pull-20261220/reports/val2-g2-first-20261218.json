@@ -1,0 +1,17 @@
+{
+ "stage": "valuation",
+ "worker": "g2",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 3,
+  "skipped_claimed": 0,
+  "aborted_on_resume": [
+   "ep-27c20d919f0ecbf8:u-d2778d79ab575752:a1"
+  ],
+  "stopped": false,
+  "committed_total": 429,
+  "units_total": 536
+ },
+ "banner": null
+}

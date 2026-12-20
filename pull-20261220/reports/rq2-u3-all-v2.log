@@ -1,0 +1,331 @@
+=== resetting servers before stage 1 ===
+server g0 up on 11601; no model loaded
+server g1 up on 11602; no model loaded
+server g2 up on 11603; no model loaded
+server g3 up on 11604; no model loaded
+=== running stage 1 (conc-20261217-v2-t1) ===
+stage 1 exit 2
+Initializing AlfredTWEnv...
+
+  0%|          | 0/494 [00:00<?, ?it/s]
+ 48%|████▊     | 237/494 [00:00<00:00, 2361.39it/s]
+100%|██████████| 494/494 [00:00<00:00, 3189.69it/s]
+Overall we have 140 games in split=eval_in_distribution
+Evaluating with 140 games
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.0s
+Initializing AlfredTWEnv...
+
+  0%|          | 0/494 [00:00<?, ?it/s]
+ 53%|█████▎    | 262/494 [00:00<00:00, 2611.42it/s]
+100%|██████████| 494/494 [00:00<00:00, 2652.09it/s]
+Overall we have 140 games in split=eval_in_distribution
+Evaluating with 140 games
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+Initializing AlfredTWEnv...
+
+  0%|          | 0/494 [00:00<?, ?it/s]
+ 62%|██████▏   | 306/494 [00:00<00:00, 2481.00it/s]
+100%|██████████| 494/494 [00:00<00:00, 3025.25it/s]
+Overall we have 140 games in split=eval_in_distribution
+Evaluating with 140 games
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.2s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.2s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.2s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.2s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.2s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.2s
+  ┊ ⚡ alfworld_   0.1s
+  ⟳ compacting context…
+🗜️ Compacting context — summarizing earlier conversation so I can continue...
+⚠ No auxiliary LLM provider configured: Hermes has no helper model for summarising long chats, so older messages will be cut without a summary. Run `hermes setup` to add one.
+⚠ Compression summary failed: no auxiliary LLM provider configured. Inserted a fallback context marker.
+  ┊ ⚡ alfworld_   0.2s
+  ┊ ⚡ alfworld_   0.0s [Episode is terminal; start a new episode inst...]
+⚠️  Response truncated (finish_reason='length') - model hit max output tokens
+↻ Requesting continuation (1/4)...
+Initializing AlfredTWEnv...
+
+  0%|          | 0/494 [00:00<?, ?it/s]
+ 81%|████████  | 398/494 [00:00<00:00, 3969.07it/s]
+100%|██████████| 494/494 [00:00<00:00, 4086.27it/s]
+Overall we have 140 games in split=eval_in_distribution
+Evaluating with 140 games
+  ┊ 📚 display.cute.verb.skills display.cute.skills_list  0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+⚠️  Response truncated (finish_reason='length') - model hit max output tokens
+↻ Requesting continuation (1/4)...
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+⚠️  Response truncated (finish_reason='length') - model hit max output tokens
+↻ Requesting continuation (2/4)...
+Initializing AlfredTWEnv...
+
+  0%|          | 0/494 [00:00<?, ?it/s]
+ 97%|█████████▋| 480/494 [00:00<00:00, 4793.89it/s]
+100%|██████████| 494/494 [00:00<00:00, 4867.86it/s]
+Overall we have 140 games in split=eval_in_distribution
+Evaluating with 140 games
+  ┊ 📚 display.cute.verb.skill rq1-a510af577d5d61ca  0.0s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+⚠️  Response truncated (finish_reason='length') - model hit max output tokens
+↻ Requesting continuation (1/4)...
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.0s
+Initializing AlfredTWEnv...
+
+  0%|          | 0/494 [00:00<?, ?it/s]
+ 75%|███████▌  | 372/494 [00:00<00:00, 3718.08it/s]
+100%|██████████| 494/494 [00:00<00:00, 2664.54it/s]
+Overall we have 140 games in split=eval_in_distribution
+Evaluating with 140 games
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.0s [Episode is terminal; start a new episode inst...]
+  ┊ ⚡ alfworld_   0.0s [Episode is terminal; start a new episode inst...]
+  ┊ ⚡ alfworld_   0.0s [Episode is terminal; start a new episode inst...]
+  ┊ ⚡ alfworld_   0.0s [Episode is terminal; start a new episode inst...]
+  ┊ ⚡ alfworld_   0.0s [Episode is terminal; start a new episode inst...]
+  ┊ ⚡ alfworld_   0.0s [Episode is terminal; start a new episode inst...]
+  ┊ ⚡ alfworld_   0.0s [Episode is terminal; start a new episode inst...]
+  ┊ ⚡ alfworld_   0.0s [Episode is terminal; start a new episode inst...]
+  ┊ ⚡ alfworld_   0.0s [Episode is terminal; start a new episode inst...]
+  ┊ ⚡ alfworld_   0.0s [Episode is terminal; start a new episode inst...]
+  ┊ ⚡ alfworld_   0.0s [Episode is terminal; start a new episode inst...]
+  ┊ ⚡ alfworld_   0.0s [Episode is terminal; start a new episode inst...]
+  ┊ ⚡ alfworld_   0.0s [Episode is terminal; start a new episode inst...]
+  ┊ ⚡ alfworld_   0.0s [Episode is terminal; start a new episode inst...]
+  ┊ ⚡ alfworld_   0.0s [Episode is terminal; start a new episode inst...]
+  ┊ ⚡ alfworld_   0.0s [Episode is terminal; start a new episode inst...]
+  ┊ ⚡ alfworld_   0.0s [Episode is terminal; start a new episode inst...]
+  ┊ ⚡ alfworld_   0.0s [Episode is terminal; start a new episode inst...]
+  ┊ ⚡ alfworld_   0.0s [Episode is terminal; start a new episode inst...]
+  ┊ ⚡ alfworld_   0.0s [Episode is terminal; start a new episode inst...]
+  ┊ ⚡ alfworld_   0.0s [Episode is terminal; start a new episode inst...]
+  ┊ ⚡ alfworld_   0.0s [Episode is terminal; start a new episode inst...]
+  ┊ ⚡ alfworld_   0.0s [Episode is terminal; start a new episode inst...]
+  ┊ ⚡ alfworld_   0.0s [Episode is terminal; start a new episode inst...]
+  ┊ ⚡ alfworld_   0.0s [Episode is terminal; start a new episode inst...]
+  ┊ ⚡ alfworld_   0.0s [Episode is terminal; start a new episode inst...]
+  ┊ ⚡ alfworld_   0.0s [Episode is terminal; start a new episode inst...]
+  ┊ ⚡ alfworld_   0.0s [Episode is terminal; start a new episode inst...]
+  ┊ ⚡ alfworld_   0.0s [Episode is terminal; start a new episode inst...]
+  ┊ ⚡ alfworld_   0.0s [Episode is terminal; start a new episode inst...]
+  ┊ ⚡ alfworld_   0.0s [Episode is terminal; start a new episode inst...]
+  ┊ ⚡ alfworld_   0.0s [Episode is terminal; start a new episode inst...]
+  ┊ ⚡ alfworld_   0.0s [Episode is terminal; start a new episode inst...]
+  ┊ ⚡ alfworld_   0.0s [Episode is terminal; start a new episode inst...]
+  ┊ ⚡ alfworld_   0.0s [Episode is terminal; start a new episode inst...]
+  ┊ ⚡ alfworld_   0.0s [Episode is terminal; start a new episode inst...]
+  ┊ ⚡ alfworld_   0.0s [Episode is terminal; start a new episode inst...]
+  ⟳ compacting context…
+🗜️ Compacting context — summarizing earlier conversation so I can continue...
+⚠ No auxiliary LLM provider configured: Hermes has no helper model for summarising long chats, so older messages will be cut without a summary. Run `hermes setup` to add one.
+⚠ Compression summary failed: no auxiliary LLM provider configured. Inserted a fallback context marker.
+  ┊ ⚡ alfworld_   0.0s [Episode is terminal; start a new episode inst...]
+{
+ "run_id": "conc-20261217-v2-t1",
+ "stage_pass": {
+  "1": false
+ },
+ "contention": {}
+}
+
+STAGE_1_FAILED

@@ -1,0 +1,86 @@
+{
+ "schema": "rq2-pilot-config-v1",
+ "mode": "university-pilot",
+ "run_id": "pilot-2",
+ "hermes_zip": ".cache/hermes-bf0203a7.zip",
+ "deps_path": null,
+ "rq1_repo": "/home/researcher/Hermes-Research-",
+ "endpoint": {
+  "kind": "ollama",
+  "base_url": "http://127.0.0.1:11601/v1",
+  "model": "gemma4:12b",
+  "approved_digest": "e11a9fdb65ad54e33d9a5e329f5153d55683b4c23392577d30ee2a11ec34779f",
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "num_ctx": 65536,
+  "seed": 1,
+  "extra_request_overrides": {
+   "reasoning_effort": "none"
+  },
+  "api_max_retries": 3,
+  "auto_recovery_cycles": 0
+ },
+ "isolation": {
+  "approved_rq2_endpoint": "http://127.0.0.1:11601/v1",
+  "prohibited_endpoints": [
+   "http://127.0.0.1:11434/v1"
+  ],
+  "evidence_file": "results/pilot/isolation-evidence-g0.json"
+ },
+ "thinking": {
+  "policy": "approved-override"
+ },
+ "approvals": {
+  "model-identity-and-context": "APPROVAL-20261217-1",
+  "hermes-source-and-packaging": "APPROVAL-20261217-2",
+  "thinking-mode": "APPROVAL-20261217-3",
+  "rq1-safe-isolation": "APPROVAL-20261217-4"
+ },
+ "preflight": {
+  "sentinel_target_tokens": 48000
+ },
+ "alfworld": {
+  "kind": "real",
+  "data_dir": "/home/researcher/.cache/alfworld",
+  "expected_data_identity": "5fd5b9193ea361d62e877e93157ab567e63a95cf2dece0859db36cf4f534a0c0"
+ },
+ "pilot_tasks": [
+  "valid_seen:look_at_obj_in_light-Bowl-None-DeskLamp-316/trial_T20190908_230702_962704",
+  "valid_seen:pick_and_place_simple-Pencil-None-Desk-310/trial_T20190909_113054_894334",
+  "valid_seen:pick_clean_then_place_in_recep-ButterKnife-None-Drawer-30/trial_T20190908_052007_212776",
+  "valid_seen:pick_cool_then_place_in_recep-Cup-None-SideTable-21/trial_T20190906_192823_237997",
+  "valid_seen:pick_heat_then_place_in_recep-Tomato-None-Fridge-23/trial_T20190909_082320_103350",
+  "valid_seen:pick_two_obj_and_place-Book-None-Desk-302/trial_T20190906_181233_363875"
+ ],
+ "budgets": {
+  "g2_max_iterations": 1,
+  "g3_action_limit": 4,
+  "g3_max_iterations": 10,
+  "g4_action_limit": 50,
+  "g4_max_iterations": 100,
+  "g6_seed_tasks": 6,
+  "g6_seeds": [
+   101,
+   202
+  ],
+  "g7_kill_after_main_calls": 3
+ },
+ "thresholds": {
+  "g2_pass": 18,
+  "g2_partial": 15,
+  "g4_min_clean_episodes": 5,
+  "g4_min_valid_tool_call_rate": 0.9
+ },
+ "rq1_protection": {
+  "protected_paths": [
+   "/home/researcher/Hermes-Research-",
+   "/home/researcher/Hermes-Research-phase1-f71b4da"
+  ],
+  "live_paths": [
+   "/home/researcher/rq1-evidence",
+   "/home/researcher/rq1-engineering-500-runs",
+   "/home/researcher/rq1-feasibility-runs",
+   "/home/researcher/rq1-export-20261216"
+  ]
+ }
+}

@@ -1,0 +1,140 @@
+Initializing AlfredTWEnv...
+  0%|          | 0/494 [00:00<?, ?it/s] 49%|████▉     | 241/494 [00:00<00:00, 2408.95it/s]100%|██████████| 494/494 [00:00<00:00, 2774.93it/s]
+Overall we have 140 games in split=eval_in_distribution
+Evaluating with 140 games
+  ┊ 📚 display.cute.verb.skills display.cute.skills_list  0.1s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.2s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.2s
+  ┊ ⚡ alfworld_   0.2s
+Initializing AlfredTWEnv...
+  0%|          | 0/494 [00:00<?, ?it/s] 68%|██████▊   | 338/494 [00:00<00:00, 3146.72it/s]100%|██████████| 494/494 [00:00<00:00, 3125.98it/s]
+Overall we have 140 games in split=eval_in_distribution
+Evaluating with 140 games
+  ┊ 📚 display.cute.verb.skills display.cute.skills_list  0.1s
+  ┊ 📚 display.cute.verb.skill rq1-8ed7fa43c578bd85  0.0s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.2s
+  ┊ ⚡ alfworld_   0.2s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.2s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.2s
+Initializing AlfredTWEnv...
+  0%|          | 0/494 [00:00<?, ?it/s] 55%|█████▌    | 274/494 [00:00<00:00, 2713.13it/s]100%|██████████| 494/494 [00:00<00:00, 3427.38it/s]
+Overall we have 140 games in split=eval_in_distribution
+Evaluating with 140 games
+  ┊ 📚 display.cute.verb.skills display.cute.skills_list  0.1s
+  ┊ 📚 display.cute.verb.skill rq1-d8f7e9febf4bfd0e  0.0s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.2s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+Initializing AlfredTWEnv...
+  0%|          | 0/494 [00:00<?, ?it/s] 89%|████████▊ | 438/494 [00:00<00:00, 4370.98it/s]100%|██████████| 494/494 [00:00<00:00, 4065.42it/s]
+Overall we have 140 games in split=eval_in_distribution
+Evaluating with 140 games
+  ┊ 📚 display.cute.verb.skills display.cute.skills_list  0.1s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+Traceback (most recent call last):
+  File "/home/researcher/rq2-staging/deploy-amend/rq2-workspace/scripts/m7e/rq2ctl.py", line 451, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/researcher/rq2-staging/deploy-amend/rq2-workspace/scripts/m7e/rq2ctl.py", line 445, in main
+    return fn(a)
+  File "/home/researcher/rq2-staging/deploy-amend/rq2-workspace/scripts/m7e/rq2ctl.py", line 251, in cmd_worker
+    res = rn.run(recover=a.recover, max_units=a.max_units)
+  File "/home/researcher/rq2-staging/deploy-amend/rq2-workspace/src/evaluation/runner.py", line 232, in run
+    rec = self._unit(unit, log, fail or {}, (faults or {}).get(key, {}))
+  File "/home/researcher/rq2-staging/deploy-amend/rq2-workspace/src/evaluation/runner.py", line 284, in _unit
+    self._commit(unit, rec)
+    ~~~~~~~~~~~~^^^^^^^^^^^
+  File "/home/researcher/rq2-staging/deploy-amend/rq2-workspace/src/evaluation/runner.py", line 163, in _commit
+    raise DuplicateResult(f"{unit['unit_key']} already committed")
+evaluation.runner.DuplicateResult: u-83b3d7161d68090f already committed

@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/home/researcher/rq2-staging/deploy-amend/rq2-workspace/scripts/m7e/rq2ctl.py", line 451, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/researcher/rq2-staging/deploy-amend/rq2-workspace/scripts/m7e/rq2ctl.py", line 445, in main
+    return fn(a)
+  File "/home/researcher/rq2-staging/deploy-amend/rq2-workspace/scripts/m7e/rq2ctl.py", line 251, in cmd_worker
+    res = rn.run(recover=a.recover, max_units=a.max_units)
+  File "/home/researcher/rq2-staging/deploy-amend/rq2-workspace/src/evaluation/runner.py", line 180, in run
+    raise EvalError(f"execution refused: {errs[:4]}")
+evaluation.runner.EvalError: execution refused: ['ALFWorld adapter/dataset: HeldoutRefused: held-out index identity 21c10d201721a6f0b1509f1bf2693f99b3a63befb88c468fb1e6f0b778619567 != the A9-approved 1fed84c7154bb095232fc1bb7ff98872e8c35866c34a129a59782d9a980f517e']

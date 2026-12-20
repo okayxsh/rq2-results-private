@@ -1,0 +1,591 @@
+Initializing AlfredTWEnv...
+  0%|          | 0/494 [00:00<?, ?it/s] 50%|████▉     | 245/494 [00:00<00:00, 2435.52it/s]100%|██████████| 494/494 [00:00<00:00, 3127.76it/s]
+Overall we have 140 games in split=eval_in_distribution
+Evaluating with 140 games
+  ┊ 📚 display.cute.verb.skills display.cute.skills_list  0.1s
+  ┊ 📚 display.cute.verb.skill rq1-cb70d91c9cae85fb  0.0s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.0s
+{"episode": "d2-01", "env_task_id": "valid_seen:look_at_obj_in_light-Bowl-None-DeskLamp-316/trial_T20190908_230702_962704", "termination": "env_success", "success": true, "skills_listed": ["rq1-007525793be23a9c", "rq1-00eb9fc68d3ac305", "rq1-0ad73c5f8b27e5e7", "rq1-0e7e509930b54f8c", "rq1-0f89f42d7120e48c", "rq1-12df3f02aaf0115b", "rq1-1307e923adc776ed", "rq1-1327626b0450fd0e", "rq1-139d852af53e8adf", "rq1-17bc453e52ee8807", "rq1-17c0bede973042b3", "rq1-21ab8008bbc69873", "rq1-28249c418701dadc", "rq1-2b0a630437092abb", "rq1-2b4ba61600eabb4e", "rq1-2d358154dba03aa2", "rq1-3207c5640c76b591", "rq1-330a258f036f23bb", "rq1-33a30577a01e5341", "rq1-33d622a9a3f5e33b", "rq1-345b6333e6930d16", "rq1-3bf15475e1029b72", "rq1-3c2835ed26b1e8b8", "rq1-57b35c50396f77cb", "rq1-5f379d7b05e2fc18", "rq1-65c8f6bf0d404c7d", "rq1-6628a71e01f86ba8", "rq1-682be79f791ac715", "rq1-6fec2d14bd21119e", "rq1-7afc873e75f243a5", "rq1-8411526f642c6c52", "rq1-8449f7baffb1a3d1", "rq1-8ed7fa43c578bd85", "rq1-99449a8aba0e44ad", "rq1-a48631f0175ab8d7", "rq1-a510af577d5d61ca", "rq1-a8c538f5941cada3", "rq1-aa9b2c7ca4488944", "rq1-ba1c4c5d4cff6e09", "rq1-bb45e1fbdeb777f4", "rq1-be1851dad7bb39f6", "rq1-c065a6347d8273ff", "rq1-c556e1ee6538251d", "rq1-c69895aa3438b02d", "rq1-cb70d91c9cae85fb", "rq1-d8f7e9febf4bfd0e", "rq1-d9d595bcdad67e24", "rq1-f44ba21d695bd933", "rq1-f5c5d024c41ce537", "rq1-ff1c32ffab66d98e"], "skills_viewed": [{"name": "rq1-cb70d91c9cae85fb", "success": true, "dedup": false}], "wall_seconds": 18.468}
+Initializing AlfredTWEnv...
+  0%|          | 0/494 [00:00<?, ?it/s] 29%|██▉       | 143/494 [00:00<00:00, 1426.23it/s] 63%|██████▎   | 312/494 [00:00<00:00, 1515.98it/s]100%|██████████| 494/494 [00:00<00:00, 1983.97it/s]
+Overall we have 140 games in split=eval_in_distribution
+Evaluating with 140 games
+  ┊ 📚 display.cute.verb.skills display.cute.skills_list  0.1s
+  ┊ 📚 display.cute.verb.skill rq1-a8c538f5941cada3  0.1s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.1s
+{"episode": "d2-02", "env_task_id": "valid_seen:pick_and_place_simple-Pencil-None-Desk-310/trial_T20190909_113054_894334", "termination": "agent_ended_incomplete", "success": false, "skills_listed": ["rq1-007525793be23a9c", "rq1-00eb9fc68d3ac305", "rq1-0ad73c5f8b27e5e7", "rq1-0e7e509930b54f8c", "rq1-0f89f42d7120e48c", "rq1-12df3f02aaf0115b", "rq1-1307e923adc776ed", "rq1-1327626b0450fd0e", "rq1-139d852af53e8adf", "rq1-17bc453e52ee8807", "rq1-17c0bede973042b3", "rq1-21ab8008bbc69873", "rq1-28249c418701dadc", "rq1-2b0a630437092abb", "rq1-2b4ba61600eabb4e", "rq1-2d358154dba03aa2", "rq1-3207c5640c76b591", "rq1-330a258f036f23bb", "rq1-33a30577a01e5341", "rq1-33d622a9a3f5e33b", "rq1-345b6333e6930d16", "rq1-3bf15475e1029b72", "rq1-3c2835ed26b1e8b8", "rq1-57b35c50396f77cb", "rq1-5f379d7b05e2fc18", "rq1-65c8f6bf0d404c7d", "rq1-6628a71e01f86ba8", "rq1-682be79f791ac715", "rq1-6fec2d14bd21119e", "rq1-7afc873e75f243a5", "rq1-8411526f642c6c52", "rq1-8449f7baffb1a3d1", "rq1-8ed7fa43c578bd85", "rq1-99449a8aba0e44ad", "rq1-a48631f0175ab8d7", "rq1-a510af577d5d61ca", "rq1-a8c538f5941cada3", "rq1-aa9b2c7ca4488944", "rq1-ba1c4c5d4cff6e09", "rq1-bb45e1fbdeb777f4", "rq1-be1851dad7bb39f6", "rq1-c065a6347d8273ff", "rq1-c556e1ee6538251d", "rq1-c69895aa3438b02d", "rq1-cb70d91c9cae85fb", "rq1-d8f7e9febf4bfd0e", "rq1-d9d595bcdad67e24", "rq1-f44ba21d695bd933", "rq1-f5c5d024c41ce537", "rq1-ff1c32ffab66d98e"], "skills_viewed": [{"name": "rq1-a8c538f5941cada3", "success": true, "dedup": false}], "wall_seconds": 16.879}
+Initializing AlfredTWEnv...
+  0%|          | 0/494 [00:00<?, ?it/s] 45%|████▌     | 223/494 [00:00<00:00, 2138.18it/s]100%|██████████| 494/494 [00:00<00:00, 3230.07it/s]
+Overall we have 140 games in split=eval_in_distribution
+Evaluating with 140 games
+  ┊ 📚 display.cute.verb.skills display.cute.skills_list  0.0s
+  ┊ 📚 display.cute.verb.skill rq1-682be79f791ac715  0.0s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.2s
+  ┊ ⚡ alfworld_   0.2s
+  ┊ ⚡ alfworld_   0.2s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.2s
+  ┊ ⚡ alfworld_   0.2s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.2s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.2s
+  ┊ ⚡ alfworld_   0.2s
+  ┊ ⚡ alfworld_   0.2s
+  ┊ ⚡ alfworld_   0.2s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.2s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.2s
+  ┊ ⚡ alfworld_   0.2s
+  ┊ ⚡ alfworld_   0.2s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+{"episode": "d2-03", "env_task_id": "valid_seen:pick_clean_then_place_in_recep-ButterKnife-None-Drawer-30/trial_T20190908_052007_212776", "termination": "env_success", "success": true, "skills_listed": ["rq1-007525793be23a9c", "rq1-00eb9fc68d3ac305", "rq1-0ad73c5f8b27e5e7", "rq1-0e7e509930b54f8c", "rq1-0f89f42d7120e48c", "rq1-12df3f02aaf0115b", "rq1-1307e923adc776ed", "rq1-1327626b0450fd0e", "rq1-139d852af53e8adf", "rq1-17bc453e52ee8807", "rq1-17c0bede973042b3", "rq1-21ab8008bbc69873", "rq1-28249c418701dadc", "rq1-2b0a630437092abb", "rq1-2b4ba61600eabb4e", "rq1-2d358154dba03aa2", "rq1-3207c5640c76b591", "rq1-330a258f036f23bb", "rq1-33a30577a01e5341", "rq1-33d622a9a3f5e33b", "rq1-345b6333e6930d16", "rq1-3bf15475e1029b72", "rq1-3c2835ed26b1e8b8", "rq1-57b35c50396f77cb", "rq1-5f379d7b05e2fc18", "rq1-65c8f6bf0d404c7d", "rq1-6628a71e01f86ba8", "rq1-682be79f791ac715", "rq1-6fec2d14bd21119e", "rq1-7afc873e75f243a5", "rq1-8411526f642c6c52", "rq1-8449f7baffb1a3d1", "rq1-8ed7fa43c578bd85", "rq1-99449a8aba0e44ad", "rq1-a48631f0175ab8d7", "rq1-a510af577d5d61ca", "rq1-a8c538f5941cada3", "rq1-aa9b2c7ca4488944", "rq1-ba1c4c5d4cff6e09", "rq1-bb45e1fbdeb777f4", "rq1-be1851dad7bb39f6", "rq1-c065a6347d8273ff", "rq1-c556e1ee6538251d", "rq1-c69895aa3438b02d", "rq1-cb70d91c9cae85fb", "rq1-d8f7e9febf4bfd0e", "rq1-d9d595bcdad67e24", "rq1-f44ba21d695bd933", "rq1-f5c5d024c41ce537", "rq1-ff1c32ffab66d98e"], "skills_viewed": [{"name": "rq1-682be79f791ac715", "success": true, "dedup": false}], "wall_seconds": 88.925}
+Initializing AlfredTWEnv...
+  0%|          | 0/494 [00:00<?, ?it/s] 38%|███▊      | 190/494 [00:00<00:00, 1283.42it/s]100%|██████████| 494/494 [00:00<00:00, 2292.18it/s]
+Overall we have 140 games in split=eval_in_distribution
+Evaluating with 140 games
+  ┊ 📚 display.cute.verb.skills display.cute.skills_list  0.1s
+  ┊ 📚 display.cute.verb.skill rq1-a8c538f5941cada3  0.0s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ 💬 The task was to put a cool cup in the sidetable. I identified a bowl 1 in cabinet 2, cooled it in fridge 1, and moved it to sidetable 1. However, the task specifically asked for a "cool cup". I observed a cup 2 on sidetable 1. Since the goal is to put a cool cup in the sidetable, and I have already moved a cooled bowl there, I will now proceed to ensure a cup is also cooled and placed if necessary, or simply confirm the state. Given the prompt's specific instruction "put a cool cup in sidetable", I will look for a cup to cool.
+
+I will now look for a cup to cool. I see cup 2 on sidetable 1. I will take it, cool it in the fridge, and place it back.
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+{"episode": "d2-04", "env_task_id": "valid_seen:pick_cool_then_place_in_recep-Cup-None-SideTable-21/trial_T20190906_192823_237997", "termination": "env_success", "success": true, "skills_listed": ["rq1-007525793be23a9c", "rq1-00eb9fc68d3ac305", "rq1-0ad73c5f8b27e5e7", "rq1-0e7e509930b54f8c", "rq1-0f89f42d7120e48c", "rq1-12df3f02aaf0115b", "rq1-1307e923adc776ed", "rq1-1327626b0450fd0e", "rq1-139d852af53e8adf", "rq1-17bc453e52ee8807", "rq1-17c0bede973042b3", "rq1-21ab8008bbc69873", "rq1-28249c418701dadc", "rq1-2b0a630437092abb", "rq1-2b4ba61600eabb4e", "rq1-2d358154dba03aa2", "rq1-3207c5640c76b591", "rq1-330a258f036f23bb", "rq1-33a30577a01e5341", "rq1-33d622a9a3f5e33b", "rq1-345b6333e6930d16", "rq1-3bf15475e1029b72", "rq1-3c2835ed26b1e8b8", "rq1-57b35c50396f77cb", "rq1-5f379d7b05e2fc18", "rq1-65c8f6bf0d404c7d", "rq1-6628a71e01f86ba8", "rq1-682be79f791ac715", "rq1-6fec2d14bd21119e", "rq1-7afc873e75f243a5", "rq1-8411526f642c6c52", "rq1-8449f7baffb1a3d1", "rq1-8ed7fa43c578bd85", "rq1-99449a8aba0e44ad", "rq1-a48631f0175ab8d7", "rq1-a510af577d5d61ca", "rq1-a8c538f5941cada3", "rq1-aa9b2c7ca4488944", "rq1-ba1c4c5d4cff6e09", "rq1-bb45e1fbdeb777f4", "rq1-be1851dad7bb39f6", "rq1-c065a6347d8273ff", "rq1-c556e1ee6538251d", "rq1-c69895aa3438b02d", "rq1-cb70d91c9cae85fb", "rq1-d8f7e9febf4bfd0e", "rq1-d9d595bcdad67e24", "rq1-f44ba21d695bd933", "rq1-f5c5d024c41ce537", "rq1-ff1c32ffab66d98e"], "skills_viewed": [{"name": "rq1-a8c538f5941cada3", "success": true, "dedup": false}], "wall_seconds": 50.691}
+Initializing AlfredTWEnv...
+  0%|          | 0/494 [00:00<?, ?it/s] 41%|████      | 201/494 [00:00<00:00, 2000.07it/s]100%|██████████| 494/494 [00:00<00:00, 3285.19it/s]
+Overall we have 140 games in split=eval_in_distribution
+Evaluating with 140 games
+  ┊ 📚 display.cute.verb.skills display.cute.skills_list  0.1s
+  ┊ 📚 display.cute.verb.skill rq1-d8f7e9febf4bfd0e  0.0s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+{"episode": "d2-05", "env_task_id": "valid_seen:pick_heat_then_place_in_recep-Tomato-None-Fridge-23/trial_T20190909_082320_103350", "termination": "agent_ended_incomplete", "success": false, "skills_listed": ["rq1-007525793be23a9c", "rq1-00eb9fc68d3ac305", "rq1-0ad73c5f8b27e5e7", "rq1-0e7e509930b54f8c", "rq1-0f89f42d7120e48c", "rq1-12df3f02aaf0115b", "rq1-1307e923adc776ed", "rq1-1327626b0450fd0e", "rq1-139d852af53e8adf", "rq1-17bc453e52ee8807", "rq1-17c0bede973042b3", "rq1-21ab8008bbc69873", "rq1-28249c418701dadc", "rq1-2b0a630437092abb", "rq1-2b4ba61600eabb4e", "rq1-2d358154dba03aa2", "rq1-3207c5640c76b591", "rq1-330a258f036f23bb", "rq1-33a30577a01e5341", "rq1-33d622a9a3f5e33b", "rq1-345b6333e6930d16", "rq1-3bf15475e1029b72", "rq1-3c2835ed26b1e8b8", "rq1-57b35c50396f77cb", "rq1-5f379d7b05e2fc18", "rq1-65c8f6bf0d404c7d", "rq1-6628a71e01f86ba8", "rq1-682be79f791ac715", "rq1-6fec2d14bd21119e", "rq1-7afc873e75f243a5", "rq1-8411526f642c6c52", "rq1-8449f7baffb1a3d1", "rq1-8ed7fa43c578bd85", "rq1-99449a8aba0e44ad", "rq1-a48631f0175ab8d7", "rq1-a510af577d5d61ca", "rq1-a8c538f5941cada3", "rq1-aa9b2c7ca4488944", "rq1-ba1c4c5d4cff6e09", "rq1-bb45e1fbdeb777f4", "rq1-be1851dad7bb39f6", "rq1-c065a6347d8273ff", "rq1-c556e1ee6538251d", "rq1-c69895aa3438b02d", "rq1-cb70d91c9cae85fb", "rq1-d8f7e9febf4bfd0e", "rq1-d9d595bcdad67e24", "rq1-f44ba21d695bd933", "rq1-f5c5d024c41ce537", "rq1-ff1c32ffab66d98e"], "skills_viewed": [{"name": "rq1-d8f7e9febf4bfd0e", "success": true, "dedup": false}], "wall_seconds": 63.473}
+Initializing AlfredTWEnv...
+  0%|          | 0/494 [00:00<?, ?it/s] 91%|█████████ | 448/494 [00:00<00:00, 4455.67it/s]100%|██████████| 494/494 [00:00<00:00, 4552.10it/s]
+Overall we have 140 games in split=eval_in_distribution
+Evaluating with 140 games
+  ┊ 📚 display.cute.verb.skills display.cute.skills_list  0.1s
+  ┊ 📚 display.cute.verb.skill rq1-f44ba21d695bd933  0.1s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+{"episode": "d2-06", "env_task_id": "valid_seen:pick_two_obj_and_place-Book-None-Desk-302/trial_T20190906_181233_363875", "termination": "agent_ended_incomplete", "success": false, "skills_listed": ["rq1-007525793be23a9c", "rq1-00eb9fc68d3ac305", "rq1-0ad73c5f8b27e5e7", "rq1-0e7e509930b54f8c", "rq1-0f89f42d7120e48c", "rq1-12df3f02aaf0115b", "rq1-1307e923adc776ed", "rq1-1327626b0450fd0e", "rq1-139d852af53e8adf", "rq1-17bc453e52ee8807", "rq1-17c0bede973042b3", "rq1-21ab8008bbc69873", "rq1-28249c418701dadc", "rq1-2b0a630437092abb", "rq1-2b4ba61600eabb4e", "rq1-2d358154dba03aa2", "rq1-3207c5640c76b591", "rq1-330a258f036f23bb", "rq1-33a30577a01e5341", "rq1-33d622a9a3f5e33b", "rq1-345b6333e6930d16", "rq1-3bf15475e1029b72", "rq1-3c2835ed26b1e8b8", "rq1-57b35c50396f77cb", "rq1-5f379d7b05e2fc18", "rq1-65c8f6bf0d404c7d", "rq1-6628a71e01f86ba8", "rq1-682be79f791ac715", "rq1-6fec2d14bd21119e", "rq1-7afc873e75f243a5", "rq1-8411526f642c6c52", "rq1-8449f7baffb1a3d1", "rq1-8ed7fa43c578bd85", "rq1-99449a8aba0e44ad", "rq1-a48631f0175ab8d7", "rq1-a510af577d5d61ca", "rq1-a8c538f5941cada3", "rq1-aa9b2c7ca4488944", "rq1-ba1c4c5d4cff6e09", "rq1-bb45e1fbdeb777f4", "rq1-be1851dad7bb39f6", "rq1-c065a6347d8273ff", "rq1-c556e1ee6538251d", "rq1-c69895aa3438b02d", "rq1-cb70d91c9cae85fb", "rq1-d8f7e9febf4bfd0e", "rq1-d9d595bcdad67e24", "rq1-f44ba21d695bd933", "rq1-f5c5d024c41ce537", "rq1-ff1c32ffab66d98e"], "skills_viewed": [{"name": "rq1-f44ba21d695bd933", "success": true, "dedup": false}], "wall_seconds": 61.902}
+{
+ "run_id": "d2-20261217-1",
+ "diagnostic_only": true,
+ "scientific_use": "prohibited",
+ "worker": "g1",
+ "endpoint": "http://127.0.0.1:11602/v1",
+ "gpu_uuid": "GPU-001d5ed1-f005-1dcc-4b7a-da592a4f6739",
+ "instruction_sha256": "25ac4e759ac0508a8810c13fa5386844eb140ca8c6054ecaa15a756b115196cf",
+ "episodes": [
+  {
+   "episode_id": "d2-01",
+   "env_task_id": "valid_seen:look_at_obj_in_light-Bowl-None-DeskLamp-316/trial_T20190908_230702_962704",
+   "termination": "env_success",
+   "success": true,
+   "skills_listed": [
+    "rq1-007525793be23a9c",
+    "rq1-00eb9fc68d3ac305",
+    "rq1-0ad73c5f8b27e5e7",
+    "rq1-0e7e509930b54f8c",
+    "rq1-0f89f42d7120e48c",
+    "rq1-12df3f02aaf0115b",
+    "rq1-1307e923adc776ed",
+    "rq1-1327626b0450fd0e",
+    "rq1-139d852af53e8adf",
+    "rq1-17bc453e52ee8807",
+    "rq1-17c0bede973042b3",
+    "rq1-21ab8008bbc69873",
+    "rq1-28249c418701dadc",
+    "rq1-2b0a630437092abb",
+    "rq1-2b4ba61600eabb4e",
+    "rq1-2d358154dba03aa2",
+    "rq1-3207c5640c76b591",
+    "rq1-330a258f036f23bb",
+    "rq1-33a30577a01e5341",
+    "rq1-33d622a9a3f5e33b",
+    "rq1-345b6333e6930d16",
+    "rq1-3bf15475e1029b72",
+    "rq1-3c2835ed26b1e8b8",
+    "rq1-57b35c50396f77cb",
+    "rq1-5f379d7b05e2fc18",
+    "rq1-65c8f6bf0d404c7d",
+    "rq1-6628a71e01f86ba8",
+    "rq1-682be79f791ac715",
+    "rq1-6fec2d14bd21119e",
+    "rq1-7afc873e75f243a5",
+    "rq1-8411526f642c6c52",
+    "rq1-8449f7baffb1a3d1",
+    "rq1-8ed7fa43c578bd85",
+    "rq1-99449a8aba0e44ad",
+    "rq1-a48631f0175ab8d7",
+    "rq1-a510af577d5d61ca",
+    "rq1-a8c538f5941cada3",
+    "rq1-aa9b2c7ca4488944",
+    "rq1-ba1c4c5d4cff6e09",
+    "rq1-bb45e1fbdeb777f4",
+    "rq1-be1851dad7bb39f6",
+    "rq1-c065a6347d8273ff",
+    "rq1-c556e1ee6538251d",
+    "rq1-c69895aa3438b02d",
+    "rq1-cb70d91c9cae85fb",
+    "rq1-d8f7e9febf4bfd0e",
+    "rq1-d9d595bcdad67e24",
+    "rq1-f44ba21d695bd933",
+    "rq1-f5c5d024c41ce537",
+    "rq1-ff1c32ffab66d98e"
+   ],
+   "skills_viewed": [
+    {
+     "name": "rq1-cb70d91c9cae85fb",
+     "success": true,
+     "dedup": false
+    }
+   ],
+   "wall_seconds": 18.468
+  },
+  {
+   "episode_id": "d2-02",
+   "env_task_id": "valid_seen:pick_and_place_simple-Pencil-None-Desk-310/trial_T20190909_113054_894334",
+   "termination": "agent_ended_incomplete",
+   "success": false,
+   "skills_listed": [
+    "rq1-007525793be23a9c",
+    "rq1-00eb9fc68d3ac305",
+    "rq1-0ad73c5f8b27e5e7",
+    "rq1-0e7e509930b54f8c",
+    "rq1-0f89f42d7120e48c",
+    "rq1-12df3f02aaf0115b",
+    "rq1-1307e923adc776ed",
+    "rq1-1327626b0450fd0e",
+    "rq1-139d852af53e8adf",
+    "rq1-17bc453e52ee8807",
+    "rq1-17c0bede973042b3",
+    "rq1-21ab8008bbc69873",
+    "rq1-28249c418701dadc",
+    "rq1-2b0a630437092abb",
+    "rq1-2b4ba61600eabb4e",
+    "rq1-2d358154dba03aa2",
+    "rq1-3207c5640c76b591",
+    "rq1-330a258f036f23bb",
+    "rq1-33a30577a01e5341",
+    "rq1-33d622a9a3f5e33b",
+    "rq1-345b6333e6930d16",
+    "rq1-3bf15475e1029b72",
+    "rq1-3c2835ed26b1e8b8",
+    "rq1-57b35c50396f77cb",
+    "rq1-5f379d7b05e2fc18",
+    "rq1-65c8f6bf0d404c7d",
+    "rq1-6628a71e01f86ba8",
+    "rq1-682be79f791ac715",
+    "rq1-6fec2d14bd21119e",
+    "rq1-7afc873e75f243a5",
+    "rq1-8411526f642c6c52",
+    "rq1-8449f7baffb1a3d1",
+    "rq1-8ed7fa43c578bd85",
+    "rq1-99449a8aba0e44ad",
+    "rq1-a48631f0175ab8d7",
+    "rq1-a510af577d5d61ca",
+    "rq1-a8c538f5941cada3",
+    "rq1-aa9b2c7ca4488944",
+    "rq1-ba1c4c5d4cff6e09",
+    "rq1-bb45e1fbdeb777f4",
+    "rq1-be1851dad7bb39f6",
+    "rq1-c065a6347d8273ff",
+    "rq1-c556e1ee6538251d",
+    "rq1-c69895aa3438b02d",
+    "rq1-cb70d91c9cae85fb",
+    "rq1-d8f7e9febf4bfd0e",
+    "rq1-d9d595bcdad67e24",
+    "rq1-f44ba21d695bd933",
+    "rq1-f5c5d024c41ce537",
+    "rq1-ff1c32ffab66d98e"
+   ],
+   "skills_viewed": [
+    {
+     "name": "rq1-a8c538f5941cada3",
+     "success": true,
+     "dedup": false
+    }
+   ],
+   "wall_seconds": 16.879
+  },
+  {
+   "episode_id": "d2-03",
+   "env_task_id": "valid_seen:pick_clean_then_place_in_recep-ButterKnife-None-Drawer-30/trial_T20190908_052007_212776",
+   "termination": "env_success",
+   "success": true,
+   "skills_listed": [
+    "rq1-007525793be23a9c",
+    "rq1-00eb9fc68d3ac305",
+    "rq1-0ad73c5f8b27e5e7",
+    "rq1-0e7e509930b54f8c",
+    "rq1-0f89f42d7120e48c",
+    "rq1-12df3f02aaf0115b",
+    "rq1-1307e923adc776ed",
+    "rq1-1327626b0450fd0e",
+    "rq1-139d852af53e8adf",
+    "rq1-17bc453e52ee8807",
+    "rq1-17c0bede973042b3",
+    "rq1-21ab8008bbc69873",
+    "rq1-28249c418701dadc",
+    "rq1-2b0a630437092abb",
+    "rq1-2b4ba61600eabb4e",
+    "rq1-2d358154dba03aa2",
+    "rq1-3207c5640c76b591",
+    "rq1-330a258f036f23bb",
+    "rq1-33a30577a01e5341",
+    "rq1-33d622a9a3f5e33b",
+    "rq1-345b6333e6930d16",
+    "rq1-3bf15475e1029b72",
+    "rq1-3c2835ed26b1e8b8",
+    "rq1-57b35c50396f77cb",
+    "rq1-5f379d7b05e2fc18",
+    "rq1-65c8f6bf0d404c7d",
+    "rq1-6628a71e01f86ba8",
+    "rq1-682be79f791ac715",
+    "rq1-6fec2d14bd21119e",
+    "rq1-7afc873e75f243a5",
+    "rq1-8411526f642c6c52",
+    "rq1-8449f7baffb1a3d1",
+    "rq1-8ed7fa43c578bd85",
+    "rq1-99449a8aba0e44ad",
+    "rq1-a48631f0175ab8d7",
+    "rq1-a510af577d5d61ca",
+    "rq1-a8c538f5941cada3",
+    "rq1-aa9b2c7ca4488944",
+    "rq1-ba1c4c5d4cff6e09",
+    "rq1-bb45e1fbdeb777f4",
+    "rq1-be1851dad7bb39f6",
+    "rq1-c065a6347d8273ff",
+    "rq1-c556e1ee6538251d",
+    "rq1-c69895aa3438b02d",
+    "rq1-cb70d91c9cae85fb",
+    "rq1-d8f7e9febf4bfd0e",
+    "rq1-d9d595bcdad67e24",
+    "rq1-f44ba21d695bd933",
+    "rq1-f5c5d024c41ce537",
+    "rq1-ff1c32ffab66d98e"
+   ],
+   "skills_viewed": [
+    {
+     "name": "rq1-682be79f791ac715",
+     "success": true,
+     "dedup": false
+    }
+   ],
+   "wall_seconds": 88.925
+  },
+  {
+   "episode_id": "d2-04",
+   "env_task_id": "valid_seen:pick_cool_then_place_in_recep-Cup-None-SideTable-21/trial_T20190906_192823_237997",
+   "termination": "env_success",
+   "success": true,
+   "skills_listed": [
+    "rq1-007525793be23a9c",
+    "rq1-00eb9fc68d3ac305",
+    "rq1-0ad73c5f8b27e5e7",
+    "rq1-0e7e509930b54f8c",
+    "rq1-0f89f42d7120e48c",
+    "rq1-12df3f02aaf0115b",
+    "rq1-1307e923adc776ed",
+    "rq1-1327626b0450fd0e",
+    "rq1-139d852af53e8adf",
+    "rq1-17bc453e52ee8807",
+    "rq1-17c0bede973042b3",
+    "rq1-21ab8008bbc69873",
+    "rq1-28249c418701dadc",
+    "rq1-2b0a630437092abb",
+    "rq1-2b4ba61600eabb4e",
+    "rq1-2d358154dba03aa2",
+    "rq1-3207c5640c76b591",
+    "rq1-330a258f036f23bb",
+    "rq1-33a30577a01e5341",
+    "rq1-33d622a9a3f5e33b",
+    "rq1-345b6333e6930d16",
+    "rq1-3bf15475e1029b72",
+    "rq1-3c2835ed26b1e8b8",
+    "rq1-57b35c50396f77cb",
+    "rq1-5f379d7b05e2fc18",
+    "rq1-65c8f6bf0d404c7d",
+    "rq1-6628a71e01f86ba8",
+    "rq1-682be79f791ac715",
+    "rq1-6fec2d14bd21119e",
+    "rq1-7afc873e75f243a5",
+    "rq1-8411526f642c6c52",
+    "rq1-8449f7baffb1a3d1",
+    "rq1-8ed7fa43c578bd85",
+    "rq1-99449a8aba0e44ad",
+    "rq1-a48631f0175ab8d7",
+    "rq1-a510af577d5d61ca",
+    "rq1-a8c538f5941cada3",
+    "rq1-aa9b2c7ca4488944",
+    "rq1-ba1c4c5d4cff6e09",
+    "rq1-bb45e1fbdeb777f4",
+    "rq1-be1851dad7bb39f6",
+    "rq1-c065a6347d8273ff",
+    "rq1-c556e1ee6538251d",
+    "rq1-c69895aa3438b02d",
+    "rq1-cb70d91c9cae85fb",
+    "rq1-d8f7e9febf4bfd0e",
+    "rq1-d9d595bcdad67e24",
+    "rq1-f44ba21d695bd933",
+    "rq1-f5c5d024c41ce537",
+    "rq1-ff1c32ffab66d98e"
+   ],
+   "skills_viewed": [
+    {
+     "name": "rq1-a8c538f5941cada3",
+     "success": true,
+     "dedup": false
+    }
+   ],
+   "wall_seconds": 50.691
+  },
+  {
+   "episode_id": "d2-05",
+   "env_task_id": "valid_seen:pick_heat_then_place_in_recep-Tomato-None-Fridge-23/trial_T20190909_082320_103350",
+   "termination": "agent_ended_incomplete",
+   "success": false,
+   "skills_listed": [
+    "rq1-007525793be23a9c",
+    "rq1-00eb9fc68d3ac305",
+    "rq1-0ad73c5f8b27e5e7",
+    "rq1-0e7e509930b54f8c",
+    "rq1-0f89f42d7120e48c",
+    "rq1-12df3f02aaf0115b",
+    "rq1-1307e923adc776ed",
+    "rq1-1327626b0450fd0e",
+    "rq1-139d852af53e8adf",
+    "rq1-17bc453e52ee8807",
+    "rq1-17c0bede973042b3",
+    "rq1-21ab8008bbc69873",
+    "rq1-28249c418701dadc",
+    "rq1-2b0a630437092abb",
+    "rq1-2b4ba61600eabb4e",
+    "rq1-2d358154dba03aa2",
+    "rq1-3207c5640c76b591",
+    "rq1-330a258f036f23bb",
+    "rq1-33a30577a01e5341",
+    "rq1-33d622a9a3f5e33b",
+    "rq1-345b6333e6930d16",
+    "rq1-3bf15475e1029b72",
+    "rq1-3c2835ed26b1e8b8",
+    "rq1-57b35c50396f77cb",
+    "rq1-5f379d7b05e2fc18",
+    "rq1-65c8f6bf0d404c7d",
+    "rq1-6628a71e01f86ba8",
+    "rq1-682be79f791ac715",
+    "rq1-6fec2d14bd21119e",
+    "rq1-7afc873e75f243a5",
+    "rq1-8411526f642c6c52",
+    "rq1-8449f7baffb1a3d1",
+    "rq1-8ed7fa43c578bd85",
+    "rq1-99449a8aba0e44ad",
+    "rq1-a48631f0175ab8d7",
+    "rq1-a510af577d5d61ca",
+    "rq1-a8c538f5941cada3",
+    "rq1-aa9b2c7ca4488944",
+    "rq1-ba1c4c5d4cff6e09",
+    "rq1-bb45e1fbdeb777f4",
+    "rq1-be1851dad7bb39f6",
+    "rq1-c065a6347d8273ff",
+    "rq1-c556e1ee6538251d",
+    "rq1-c69895aa3438b02d",
+    "rq1-cb70d91c9cae85fb",
+    "rq1-d8f7e9febf4bfd0e",
+    "rq1-d9d595bcdad67e24",
+    "rq1-f44ba21d695bd933",
+    "rq1-f5c5d024c41ce537",
+    "rq1-ff1c32ffab66d98e"
+   ],
+   "skills_viewed": [
+    {
+     "name": "rq1-d8f7e9febf4bfd0e",
+     "success": true,
+     "dedup": false
+    }
+   ],
+   "wall_seconds": 63.473
+  },
+  {
+   "episode_id": "d2-06",
+   "env_task_id": "valid_seen:pick_two_obj_and_place-Book-None-Desk-302/trial_T20190906_181233_363875",
+   "termination": "agent_ended_incomplete",
+   "success": false,
+   "skills_listed": [
+    "rq1-007525793be23a9c",
+    "rq1-00eb9fc68d3ac305",
+    "rq1-0ad73c5f8b27e5e7",
+    "rq1-0e7e509930b54f8c",
+    "rq1-0f89f42d7120e48c",
+    "rq1-12df3f02aaf0115b",
+    "rq1-1307e923adc776ed",
+    "rq1-1327626b0450fd0e",
+    "rq1-139d852af53e8adf",
+    "rq1-17bc453e52ee8807",
+    "rq1-17c0bede973042b3",
+    "rq1-21ab8008bbc69873",
+    "rq1-28249c418701dadc",
+    "rq1-2b0a630437092abb",
+    "rq1-2b4ba61600eabb4e",
+    "rq1-2d358154dba03aa2",
+    "rq1-3207c5640c76b591",
+    "rq1-330a258f036f23bb",
+    "rq1-33a30577a01e5341",
+    "rq1-33d622a9a3f5e33b",
+    "rq1-345b6333e6930d16",
+    "rq1-3bf15475e1029b72",
+    "rq1-3c2835ed26b1e8b8",
+    "rq1-57b35c50396f77cb",
+    "rq1-5f379d7b05e2fc18",
+    "rq1-65c8f6bf0d404c7d",
+    "rq1-6628a71e01f86ba8",
+    "rq1-682be79f791ac715",
+    "rq1-6fec2d14bd21119e",
+    "rq1-7afc873e75f243a5",
+    "rq1-8411526f642c6c52",
+    "rq1-8449f7baffb1a3d1",
+    "rq1-8ed7fa43c578bd85",
+    "rq1-99449a8aba0e44ad",
+    "rq1-a48631f0175ab8d7",
+    "rq1-a510af577d5d61ca",
+    "rq1-a8c538f5941cada3",
+    "rq1-aa9b2c7ca4488944",
+    "rq1-ba1c4c5d4cff6e09",
+    "rq1-bb45e1fbdeb777f4",
+    "rq1-be1851dad7bb39f6",
+    "rq1-c065a6347d8273ff",
+    "rq1-c556e1ee6538251d",
+    "rq1-c69895aa3438b02d",
+    "rq1-cb70d91c9cae85fb",
+    "rq1-d8f7e9febf4bfd0e",
+    "rq1-d9d595bcdad67e24",
+    "rq1-f44ba21d695bd933",
+    "rq1-f5c5d024c41ce537",
+    "rq1-ff1c32ffab66d98e"
+   ],
+   "skills_viewed": [
+    {
+     "name": "rq1-f44ba21d695bd933",
+     "success": true,
+     "dedup": false
+    }
+   ],
+   "wall_seconds": 61.902
+  }
+ ],
+ "stop": null,
+ "verdict": "PASS"
+}

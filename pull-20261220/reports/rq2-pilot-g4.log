@@ -1,0 +1,177 @@
+Initializing AlfredTWEnv...
+  0%|          | 0/494 [00:00<?, ?it/s] 43%|████▎     | 213/494 [00:00<00:00, 2128.64it/s]100%|██████████| 494/494 [00:00<00:00, 2799.75it/s]
+Overall we have 140 games in split=eval_in_distribution
+Evaluating with 140 games
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.1s
+Initializing AlfredTWEnv...
+  0%|          | 0/494 [00:00<?, ?it/s] 42%|████▏     | 207/494 [00:00<00:00, 1932.21it/s] 81%|████████  | 401/494 [00:00<00:00, 1838.52it/s]100%|██████████| 494/494 [00:00<00:00, 2074.99it/s]
+Overall we have 140 games in split=eval_in_distribution
+Evaluating with 140 games
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+Initializing AlfredTWEnv...
+  0%|          | 0/494 [00:00<?, ?it/s] 67%|██████▋   | 330/494 [00:00<00:00, 3147.44it/s]100%|██████████| 494/494 [00:00<00:00, 2841.16it/s]
+Overall we have 140 games in split=eval_in_distribution
+Evaluating with 140 games
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.2s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.2s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.2s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+Initializing AlfredTWEnv...
+  0%|          | 0/494 [00:00<?, ?it/s]100%|██████████| 494/494 [00:00<00:00, 5437.91it/s]
+Overall we have 140 games in split=eval_in_distribution
+Evaluating with 140 games
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+Initializing AlfredTWEnv...
+  0%|          | 0/494 [00:00<?, ?it/s] 46%|████▌     | 227/494 [00:00<00:00, 2266.60it/s]100%|██████████| 494/494 [00:00<00:00, 3235.15it/s]
+Overall we have 140 games in split=eval_in_distribution
+Evaluating with 140 games
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+Initializing AlfredTWEnv...
+  0%|          | 0/494 [00:00<?, ?it/s] 80%|███████▉  | 394/494 [00:00<00:00, 3928.74it/s]100%|██████████| 494/494 [00:00<00:00, 4109.49it/s]
+Overall we have 140 games in split=eval_in_distribution
+Evaluating with 140 games
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.0s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+{"gate": "G4", "verdict": "PASS", "mode": "university-pilot", "report": "results/pilot/pilot-1/G4/attempt-1/gate-report.json", "overall_so_far": "INCOMPLETE"}
+Next allowed gate (NOT started): python -E scripts/pilot/run_gate.py runtime/pilot-configs/university-pilot.json G5
+G4_EXIT 0

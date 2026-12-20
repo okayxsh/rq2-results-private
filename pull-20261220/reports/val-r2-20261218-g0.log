@@ -1,0 +1,4 @@
+{
+ "halted": "pre-episode guard failed on worker g0: ['no verified placement in this worker process yet (the model was already loaded): unload it or restart the RQ2 server so the first load is verified, never assumed']",
+ "next": "fix the cause, then rerun this command with --recover"
+}

@@ -1,0 +1,12 @@
+Initializing AlfredTWEnv...
+  0%|          | 0/494 [00:00<?, ?it/s] 53%|█████▎    | 262/494 [00:00<00:00, 2619.37it/s]100%|██████████| 494/494 [00:00<00:00, 3095.48it/s]
+Overall we have 140 games in split=eval_in_distribution
+Evaluating with 140 games
+  ┊ 📚 display.cute.verb.skills display.cute.skills_list  0.1s
+  ┊ 📚 display.cute.verb.skill rq1-aa9b2c7ca4488944  0.0s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.2s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s
+  ┊ ⚡ alfworld_   0.1s

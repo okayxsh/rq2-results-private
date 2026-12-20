@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/home/researcher/rq2-staging/deploy/rq2-workspace/tools/m6_concurrency_harness.py", line 394, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/researcher/rq2-staging/deploy/rq2-workspace/tools/m6_concurrency_harness.py", line 390, in main
+    return {"run": cmd_run, "child": cmd_child, "dry-run": cmd_dry_run}[a.cmd](a)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/home/researcher/rq2-staging/deploy/rq2-workspace/tools/m6_concurrency_harness.py", line 358, in cmd_run
+    secs.setdefault(n, {}).setdefault(r["task"], []).append(r["seconds"])
+                                      ~^^^^^^^^
+KeyError: 'task'
+HARNESS_EXIT 1

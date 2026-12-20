@@ -1,0 +1,8 @@
+{
+ "stage": "streams",
+ "worker": "g2",
+ "item": "stream:r2",
+ "synthetic": false,
+ "terminal_record_sha256": "c2cfdac3b2996adf1ee5cda2b0c0246b273be7ca0e3a3538e4a79735d0a8df11",
+ "banner": null
+}

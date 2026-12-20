@@ -1,0 +1,13 @@
+RQ2 TextWorld Python 3.14 compatibility patch, 2026-12-17 (Yash, researcher).
+
+The ALFWorld adapter start failed on every pilot episode with NameError name 'r' is not defined.
+Traceback: textworld/envs/pddl/textgen/__init__.py line 97, EvalSymbol.derive:
+    locals().update(context["variables"])
+    value = eval(self.expression)
+On Python 3.14 locals().update() no longer affects eval() name lookup. The frozen deploy archive is unchanged.
+Patch applied to the installed venv copy of TextWorld 1.7.0 (/home/researcher/rq2-staging/rq2-venv-uv/lib/python3.14/site-packages/textworld/envs/pddl/textgen/__init__.py):
+    value = eval(self.expression, {}, dict(context["variables"]))
+Original file sha256: f947c1a0add69fe3b309c71e9904a4990af934ed479296fb10972effa8c43f5e
+Patched file sha256:  136e0cea0ceeba002ba1d0025799529255a78c9ffbe80619a959944f92e17bfe
+Original copy kept at /home/researcher/rq2-staging/reports/textworld_textgen_init.orig.py (sha256 f947c1a0add69fe3b309c71e9904a4990af934ed479296fb10972effa8c43f5e).
+This is an environment compatibility amendment (like python-dotenv/psutil) and must be disclosed.

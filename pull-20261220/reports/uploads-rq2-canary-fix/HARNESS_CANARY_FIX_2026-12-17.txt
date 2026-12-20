@@ -1,0 +1,5 @@
+RQ2 concurrency harness canary fix, 2026-12-17 (Yash, researcher).
+
+Stage 1 (run conc-20261217-v2-t1) completed all six real episodes cleanly: placement, infrastructure, foreign-process and state-crosstalk checks passed; only P2_context_crosstalk failed because all six canary replies had empty content.
+Cause: the harness canary POST omitted the approved thinking-mode request override (extra_request_overrides = reasoning_effort: none) that the episode requests use; without it gemma4:12b's reply content was empty under the 32-token cap.
+Fix: patched out-of-archive copy tools/m6_concurrency_harness_wsl.py merges pilot["endpoint"]["extra_request_overrides"] into the canary payload, so the canary uses the same approved thinking-mode control as episodes. Frozen deploy archive unchanged. The failed v1/v2 run directories are kept as evidence; rerun uses run-ids conc-20261217-v3-t1/t2/t4.

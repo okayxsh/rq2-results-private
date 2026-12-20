@@ -1,0 +1,1104 @@
+{
+ "episodes": [
+  {
+   "auxiliary_calls": 0,
+   "auxiliary_calls_detail": [],
+   "env_actions_count": 5,
+   "episode_id": "g4-01",
+   "finish_reasons_episode_field": [
+    "stop",
+    "tool_calls"
+   ],
+   "intended_family": "look_at_object",
+   "intended_task_id": "valid_seen:look_at_obj_in_light-Bowl-None-DeskLamp-316/trial_T20190908_230702_962704",
+   "invalid_env_actions": [
+    {
+     "action": "examine bowl 1",
+     "action_valid": false,
+     "error_type": null,
+     "observation": "Nothing happens.",
+     "status_code": null,
+     "success": false
+    }
+   ],
+   "main_calls": 8,
+   "main_finish_reason_length": 0,
+   "main_non_step_turns": 3,
+   "main_tool_names": {
+    "alfworld_step": 5,
+    "skill_view": 1,
+    "skills_list": 1
+   },
+   "main_turns_containing_alfworld_step": 5,
+   "phase": "G4",
+   "reasoning_chars_gt0": 0,
+   "reasoning_chars_total": 0,
+   "reply_classes": {
+    "text_only": 1,
+    "valid_tool_call": 7
+   },
+   "seed_first_main_request": 1,
+   "skills_listed_count": 50,
+   "skills_viewed": [
+    {
+     "dedup": false,
+     "name": "rq1-cb70d91c9cae85fb",
+     "success": true
+    }
+   ],
+   "success": true,
+   "termination_reason": "env_success",
+   "tokens": {
+    "completion": 425,
+    "prompt": 74181
+   },
+   "tool_errors_count": 4,
+   "wall_seconds": 16.52
+  },
+  {
+   "auxiliary_calls": 0,
+   "auxiliary_calls_detail": [],
+   "env_actions_count": 3,
+   "episode_id": "g4-02",
+   "finish_reasons_episode_field": [
+    "stop",
+    "tool_calls"
+   ],
+   "intended_family": "pick_and_place",
+   "intended_task_id": "valid_seen:pick_and_place_simple-Pencil-None-Desk-310/trial_T20190909_113054_894334",
+   "invalid_env_actions": [],
+   "main_calls": 7,
+   "main_finish_reason_length": 0,
+   "main_non_step_turns": 4,
+   "main_tool_names": {
+    "alfworld_status": 1,
+    "alfworld_step": 3,
+    "skill_view": 1,
+    "skills_list": 1
+   },
+   "main_turns_containing_alfworld_step": 3,
+   "phase": "G4",
+   "reasoning_chars_gt0": 0,
+   "reasoning_chars_total": 0,
+   "reply_classes": {
+    "text_only": 1,
+    "valid_tool_call": 6
+   },
+   "seed_first_main_request": 1,
+   "skills_listed_count": 50,
+   "skills_viewed": [
+    {
+     "dedup": false,
+     "name": "rq1-a8c538f5941cada3",
+     "success": true
+    }
+   ],
+   "success": false,
+   "termination_reason": "agent_ended_incomplete",
+   "tokens": {
+    "completion": 398,
+    "prompt": 62896
+   },
+   "tool_errors_count": 4,
+   "wall_seconds": 22.22
+  },
+  {
+   "auxiliary_calls": 0,
+   "auxiliary_calls_detail": [],
+   "env_actions_count": 36,
+   "episode_id": "g4-03",
+   "finish_reasons_episode_field": [
+    "stop",
+    "tool_calls"
+   ],
+   "intended_family": "clean_and_place",
+   "intended_task_id": "valid_seen:pick_clean_then_place_in_recep-ButterKnife-None-Drawer-30/trial_T20190908_052007_212776",
+   "invalid_env_actions": [
+    {
+     "action": "go to cabinet 8",
+     "action_valid": false,
+     "error_type": null,
+     "observation": "Nothing happens.",
+     "status_code": null,
+     "success": false
+    },
+    {
+     "action": "go to drawer 30",
+     "action_valid": false,
+     "error_type": null,
+     "observation": "Nothing happens.",
+     "status_code": null,
+     "success": false
+    }
+   ],
+   "main_calls": 40,
+   "main_finish_reason_length": 0,
+   "main_non_step_turns": 4,
+   "main_tool_names": {
+    "alfworld_status": 1,
+    "alfworld_step": 36,
+    "skill_view": 1,
+    "skills_list": 1
+   },
+   "main_turns_containing_alfworld_step": 36,
+   "phase": "G4",
+   "reasoning_chars_gt0": 0,
+   "reasoning_chars_total": 0,
+   "reply_classes": {
+    "text_only": 1,
+    "valid_tool_call": 39
+   },
+   "seed_first_main_request": 1,
+   "skills_listed_count": 50,
+   "skills_viewed": [
+    {
+     "dedup": false,
+     "name": "rq1-ff1c32ffab66d98e",
+     "success": true
+    }
+   ],
+   "success": true,
+   "termination_reason": "env_success",
+   "tokens": {
+    "completion": 2433,
+    "prompt": 1027603
+   },
+   "tool_errors_count": 36,
+   "wall_seconds": 69.15
+  },
+  {
+   "auxiliary_calls": 0,
+   "auxiliary_calls_detail": [],
+   "env_actions_count": 16,
+   "episode_id": "g4-04",
+   "finish_reasons_episode_field": [
+    "stop",
+    "tool_calls"
+   ],
+   "intended_family": "cool_and_place",
+   "intended_task_id": "valid_seen:pick_cool_then_place_in_recep-Cup-None-SideTable-21/trial_T20190906_192823_237997",
+   "invalid_env_actions": [],
+   "main_calls": 19,
+   "main_finish_reason_length": 0,
+   "main_non_step_turns": 3,
+   "main_tool_names": {
+    "alfworld_step": 16,
+    "skill_view": 1,
+    "skills_list": 1
+   },
+   "main_turns_containing_alfworld_step": 16,
+   "phase": "G4",
+   "reasoning_chars_gt0": 0,
+   "reasoning_chars_total": 0,
+   "reply_classes": {
+    "text_only": 1,
+    "valid_tool_call": 18
+   },
+   "seed_first_main_request": 1,
+   "skills_listed_count": 50,
+   "skills_viewed": [
+    {
+     "dedup": false,
+     "name": "rq1-bb45e1fbdeb777f4",
+     "success": true
+    }
+   ],
+   "success": false,
+   "termination_reason": "agent_ended_incomplete",
+   "tokens": {
+    "completion": 1218,
+    "prompt": 255556
+   },
+   "tool_errors_count": 16,
+   "wall_seconds": 30.0
+  },
+  {
+   "auxiliary_calls": 0,
+   "auxiliary_calls_detail": [],
+   "env_actions_count": 44,
+   "episode_id": "g4-05",
+   "finish_reasons_episode_field": [
+    "stop",
+    "tool_calls"
+   ],
+   "intended_family": "heat_and_place",
+   "intended_task_id": "valid_seen:pick_heat_then_place_in_recep-Tomato-None-Fridge-23/trial_T20190909_082320_103350",
+   "invalid_env_actions": [
+    {
+     "action": "heat tomato 3 with stoveburner 1",
+     "action_valid": false,
+     "error_type": null,
+     "observation": "Nothing happens.",
+     "status_code": null,
+     "success": false
+    },
+    {
+     "action": "heat tomato 3 with microwave 1",
+     "action_valid": false,
+     "error_type": null,
+     "observation": "Nothing happens.",
+     "status_code": null,
+     "success": false
+    },
+    {
+     "action": "go to microwave 1",
+     "action_valid": false,
+     "error_type": null,
+     "observation": "Nothing happens.",
+     "status_code": null,
+     "success": false
+    },
+    {
+     "action": "go to microwave 1",
+     "action_valid": false,
+     "error_type": null,
+     "observation": "Nothing happens.",
+     "status_code": null,
+     "success": false
+    },
+    {
+     "action": "go to microwave 1",
+     "action_valid": false,
+     "error_type": null,
+     "observation": "Nothing happens.",
+     "status_code": null,
+     "success": false
+    },
+    {
+     "action": "go to microwave 1",
+     "action_valid": false,
+     "error_type": null,
+     "observation": "Nothing happens.",
+     "status_code": null,
+     "success": false
+    },
+    {
+     "action": "go to microwave 1",
+     "action_valid": false,
+     "error_type": null,
+     "observation": "Nothing happens.",
+     "status_code": null,
+     "success": false
+    },
+    {
+     "action": "go to microwave 1",
+     "action_valid": false,
+     "error_type": null,
+     "observation": "Nothing happens.",
+     "status_code": null,
+     "success": false
+    },
+    {
+     "action": "go to microwave 1",
+     "action_valid": false,
+     "error_type": null,
+     "observation": "Nothing happens.",
+     "status_code": null,
+     "success": false
+    },
+    {
+     "action": "go to microwave 1",
+     "action_valid": false,
+     "error_type": null,
+     "observation": "Nothing happens.",
+     "status_code": null,
+     "success": false
+    },
+    {
+     "action": "go to microwave 1",
+     "action_valid": false,
+     "error_type": null,
+     "observation": "Nothing happens.",
+     "status_code": null,
+     "success": false
+    },
+    {
+     "action": "go to microwave 1",
+     "action_valid": false,
+     "error_type": null,
+     "observation": "Nothing happens.",
+     "status_code": null,
+     "success": false
+    },
+    {
+     "action": "go to microwave 1",
+     "action_valid": false,
+     "error_type": null,
+     "observation": "Nothing happens.",
+     "status_code": null,
+     "success": false
+    },
+    {
+     "action": "go to microwave 1",
+     "action_valid": false,
+     "error_type": null,
+     "observation": "Nothing happens.",
+     "status_code": null,
+     "success": false
+    }
+   ],
+   "main_calls": 47,
+   "main_finish_reason_length": 0,
+   "main_non_step_turns": 3,
+   "main_tool_names": {
+    "alfworld_step": 44,
+    "skill_view": 1,
+    "skills_list": 1
+   },
+   "main_turns_containing_alfworld_step": 44,
+   "phase": "G4",
+   "reasoning_chars_gt0": 0,
+   "reasoning_chars_total": 0,
+   "reply_classes": {
+    "text_only": 1,
+    "valid_tool_call": 46
+   },
+   "seed_first_main_request": 1,
+   "skills_listed_count": 50,
+   "skills_viewed": [
+    {
+     "dedup": false,
+     "name": "rq1-d8f7e9febf4bfd0e",
+     "success": true
+    }
+   ],
+   "success": true,
+   "termination_reason": "env_success",
+   "tokens": {
+    "completion": 3126,
+    "prompt": 1125923
+   },
+   "tool_errors_count": 43,
+   "wall_seconds": 76.83
+  },
+  {
+   "auxiliary_calls": 0,
+   "auxiliary_calls_detail": [],
+   "env_actions_count": 40,
+   "episode_id": "g4-06",
+   "finish_reasons_episode_field": [
+    "stop",
+    "tool_calls"
+   ],
+   "intended_family": "pick_two_and_place",
+   "intended_task_id": "valid_seen:pick_two_obj_and_place-Book-None-Desk-302/trial_T20190906_181233_363875",
+   "invalid_env_actions": [],
+   "main_calls": 44,
+   "main_finish_reason_length": 0,
+   "main_non_step_turns": 4,
+   "main_tool_names": {
+    "alfworld_status": 1,
+    "alfworld_step": 40,
+    "skill_view": 1,
+    "skills_list": 1
+   },
+   "main_turns_containing_alfworld_step": 40,
+   "phase": "G4",
+   "reasoning_chars_gt0": 0,
+   "reasoning_chars_total": 0,
+   "reply_classes": {
+    "text_only": 1,
+    "valid_tool_call": 43
+   },
+   "seed_first_main_request": 1,
+   "skills_listed_count": 50,
+   "skills_viewed": [
+    {
+     "dedup": false,
+     "name": "rq1-bb45e1fbdeb777f4",
+     "success": true
+    }
+   ],
+   "success": false,
+   "termination_reason": "agent_ended_incomplete",
+   "tokens": {
+    "completion": 2631,
+    "prompt": 938285
+   },
+   "tool_errors_count": 41,
+   "wall_seconds": 65.65
+  },
+  {
+   "auxiliary_calls": 0,
+   "auxiliary_calls_detail": [],
+   "env_actions_count": 5,
+   "episode_id": "g6-01",
+   "finish_reasons_episode_field": [
+    "stop",
+    "tool_calls"
+   ],
+   "intended_family": "look_at_object",
+   "intended_task_id": "valid_seen:look_at_obj_in_light-Bowl-None-DeskLamp-316/trial_T20190908_230702_962704",
+   "invalid_env_actions": [],
+   "main_calls": 8,
+   "main_finish_reason_length": 0,
+   "main_non_step_turns": 3,
+   "main_tool_names": {
+    "alfworld_step": 5,
+    "skill_view": 1,
+    "skills_list": 1
+   },
+   "main_turns_containing_alfworld_step": 5,
+   "phase": "G6",
+   "reasoning_chars_gt0": 0,
+   "reasoning_chars_total": 0,
+   "reply_classes": {
+    "text_only": 1,
+    "valid_tool_call": 7
+   },
+   "seed_first_main_request": 101,
+   "skills_listed_count": 50,
+   "skills_viewed": [
+    {
+     "dedup": false,
+     "name": "rq1-cb70d91c9cae85fb",
+     "success": true
+    }
+   ],
+   "success": true,
+   "termination_reason": "env_success",
+   "tokens": {
+    "completion": 442,
+    "prompt": 74339
+   },
+   "tool_errors_count": 4,
+   "wall_seconds": 16.86
+  },
+  {
+   "auxiliary_calls": 0,
+   "auxiliary_calls_detail": [],
+   "env_actions_count": 5,
+   "episode_id": "g6-02",
+   "finish_reasons_episode_field": [
+    "stop",
+    "tool_calls"
+   ],
+   "intended_family": "look_at_object",
+   "intended_task_id": "valid_seen:look_at_obj_in_light-Bowl-None-DeskLamp-316/trial_T20190908_230702_962704",
+   "invalid_env_actions": [
+    {
+     "action": "examine bowl 1",
+     "action_valid": false,
+     "error_type": null,
+     "observation": "Nothing happens.",
+     "status_code": null,
+     "success": false
+    }
+   ],
+   "main_calls": 8,
+   "main_finish_reason_length": 0,
+   "main_non_step_turns": 3,
+   "main_tool_names": {
+    "alfworld_step": 5,
+    "skill_view": 1,
+    "skills_list": 1
+   },
+   "main_turns_containing_alfworld_step": 5,
+   "phase": "G6",
+   "reasoning_chars_gt0": 0,
+   "reasoning_chars_total": 0,
+   "reply_classes": {
+    "text_only": 1,
+    "valid_tool_call": 7
+   },
+   "seed_first_main_request": 202,
+   "skills_listed_count": 50,
+   "skills_viewed": [
+    {
+     "dedup": false,
+     "name": "rq1-cb70d91c9cae85fb",
+     "success": true
+    }
+   ],
+   "success": true,
+   "termination_reason": "env_success",
+   "tokens": {
+    "completion": 495,
+    "prompt": 73933
+   },
+   "tool_errors_count": 4,
+   "wall_seconds": 19.06
+  },
+  {
+   "auxiliary_calls": 0,
+   "auxiliary_calls_detail": [],
+   "env_actions_count": 3,
+   "episode_id": "g6-03",
+   "finish_reasons_episode_field": [
+    "stop",
+    "tool_calls"
+   ],
+   "intended_family": "pick_and_place",
+   "intended_task_id": "valid_seen:pick_and_place_simple-Pencil-None-Desk-310/trial_T20190909_113054_894334",
+   "invalid_env_actions": [],
+   "main_calls": 7,
+   "main_finish_reason_length": 0,
+   "main_non_step_turns": 4,
+   "main_tool_names": {
+    "alfworld_status": 1,
+    "alfworld_step": 3,
+    "skill_view": 1,
+    "skills_list": 1
+   },
+   "main_turns_containing_alfworld_step": 3,
+   "phase": "G6",
+   "reasoning_chars_gt0": 0,
+   "reasoning_chars_total": 0,
+   "reply_classes": {
+    "text_only": 1,
+    "valid_tool_call": 6
+   },
+   "seed_first_main_request": 101,
+   "skills_listed_count": 50,
+   "skills_viewed": [
+    {
+     "dedup": false,
+     "name": "rq1-a8c538f5941cada3",
+     "success": true
+    }
+   ],
+   "success": false,
+   "termination_reason": "agent_ended_incomplete",
+   "tokens": {
+    "completion": 378,
+    "prompt": 62937
+   },
+   "tool_errors_count": 4,
+   "wall_seconds": 14.58
+  },
+  {
+   "auxiliary_calls": 0,
+   "auxiliary_calls_detail": [],
+   "env_actions_count": 6,
+   "episode_id": "g6-04",
+   "finish_reasons_episode_field": [
+    "stop",
+    "tool_calls"
+   ],
+   "intended_family": "pick_and_place",
+   "intended_task_id": "valid_seen:pick_and_place_simple-Pencil-None-Desk-310/trial_T20190909_113054_894334",
+   "invalid_env_actions": [],
+   "main_calls": 10,
+   "main_finish_reason_length": 0,
+   "main_non_step_turns": 4,
+   "main_tool_names": {
+    "alfworld_status": 1,
+    "alfworld_step": 6,
+    "skill_view": 1,
+    "skills_list": 1
+   },
+   "main_turns_containing_alfworld_step": 6,
+   "phase": "G6",
+   "reasoning_chars_gt0": 0,
+   "reasoning_chars_total": 0,
+   "reply_classes": {
+    "text_only": 1,
+    "valid_tool_call": 9
+   },
+   "seed_first_main_request": 202,
+   "skills_listed_count": 50,
+   "skills_viewed": [
+    {
+     "dedup": false,
+     "name": "rq1-a8c538f5941cada3",
+     "success": true
+    }
+   ],
+   "success": true,
+   "termination_reason": "env_success",
+   "tokens": {
+    "completion": 617,
+    "prompt": 99018
+   },
+   "tool_errors_count": 6,
+   "wall_seconds": 14.85
+  },
+  {
+   "auxiliary_calls": 0,
+   "auxiliary_calls_detail": [],
+   "env_actions_count": 34,
+   "episode_id": "g6-05",
+   "finish_reasons_episode_field": [
+    "stop",
+    "tool_calls"
+   ],
+   "intended_family": "clean_and_place",
+   "intended_task_id": "valid_seen:pick_clean_then_place_in_recep-ButterKnife-None-Drawer-30/trial_T20190908_052007_212776",
+   "invalid_env_actions": [
+    {
+     "action": "go to cabinet 8",
+     "action_valid": false,
+     "error_type": null,
+     "observation": "Nothing happens.",
+     "status_code": null,
+     "success": false
+    },
+    {
+     "action": "go to drawer 30",
+     "action_valid": false,
+     "error_type": null,
+     "observation": "Nothing happens.",
+     "status_code": null,
+     "success": false
+    }
+   ],
+   "main_calls": 38,
+   "main_finish_reason_length": 0,
+   "main_non_step_turns": 4,
+   "main_tool_names": {
+    "alfworld_status": 1,
+    "alfworld_step": 34,
+    "skill_view": 1,
+    "skills_list": 1
+   },
+   "main_turns_containing_alfworld_step": 34,
+   "phase": "G6",
+   "reasoning_chars_gt0": 0,
+   "reasoning_chars_total": 0,
+   "reply_classes": {
+    "text_only": 1,
+    "valid_tool_call": 37
+   },
+   "seed_first_main_request": 101,
+   "skills_listed_count": 50,
+   "skills_viewed": [
+    {
+     "dedup": false,
+     "name": "rq1-ff1c32ffab66d98e",
+     "success": true
+    }
+   ],
+   "success": false,
+   "termination_reason": "agent_ended_incomplete",
+   "tokens": {
+    "completion": 2434,
+    "prompt": 956028
+   },
+   "tool_errors_count": 35,
+   "wall_seconds": 73.8
+  },
+  {
+   "auxiliary_calls": 0,
+   "auxiliary_calls_detail": [],
+   "env_actions_count": 34,
+   "episode_id": "g6-06",
+   "finish_reasons_episode_field": [
+    "stop",
+    "tool_calls"
+   ],
+   "intended_family": "clean_and_place",
+   "intended_task_id": "valid_seen:pick_clean_then_place_in_recep-ButterKnife-None-Drawer-30/trial_T20190908_052007_212776",
+   "invalid_env_actions": [
+    {
+     "action": "go to cabinet 8",
+     "action_valid": false,
+     "error_type": null,
+     "observation": "Nothing happens.",
+     "status_code": null,
+     "success": false
+    }
+   ],
+   "main_calls": 38,
+   "main_finish_reason_length": 0,
+   "main_non_step_turns": 4,
+   "main_tool_names": {
+    "alfworld_status": 1,
+    "alfworld_step": 34,
+    "skill_view": 1,
+    "skills_list": 1
+   },
+   "main_turns_containing_alfworld_step": 34,
+   "phase": "G6",
+   "reasoning_chars_gt0": 0,
+   "reasoning_chars_total": 0,
+   "reply_classes": {
+    "text_only": 1,
+    "valid_tool_call": 37
+   },
+   "seed_first_main_request": 202,
+   "skills_listed_count": 50,
+   "skills_viewed": [
+    {
+     "dedup": false,
+     "name": "rq1-ff1c32ffab66d98e",
+     "success": true
+    }
+   ],
+   "success": true,
+   "termination_reason": "env_success",
+   "tokens": {
+    "completion": 2360,
+    "prompt": 954312
+   },
+   "tool_errors_count": 34,
+   "wall_seconds": 66.69
+  },
+  {
+   "auxiliary_calls": 0,
+   "auxiliary_calls_detail": [],
+   "env_actions_count": 16,
+   "episode_id": "g6-07",
+   "finish_reasons_episode_field": [
+    "stop",
+    "tool_calls"
+   ],
+   "intended_family": "cool_and_place",
+   "intended_task_id": "valid_seen:pick_cool_then_place_in_recep-Cup-None-SideTable-21/trial_T20190906_192823_237997",
+   "invalid_env_actions": [],
+   "main_calls": 19,
+   "main_finish_reason_length": 0,
+   "main_non_step_turns": 3,
+   "main_tool_names": {
+    "alfworld_step": 16,
+    "skill_view": 1,
+    "skills_list": 1
+   },
+   "main_turns_containing_alfworld_step": 16,
+   "phase": "G6",
+   "reasoning_chars_gt0": 0,
+   "reasoning_chars_total": 0,
+   "reply_classes": {
+    "text_only": 1,
+    "valid_tool_call": 18
+   },
+   "seed_first_main_request": 101,
+   "skills_listed_count": 50,
+   "skills_viewed": [
+    {
+     "dedup": false,
+     "name": "rq1-a8c538f5941cada3",
+     "success": true
+    }
+   ],
+   "success": false,
+   "termination_reason": "agent_ended_incomplete",
+   "tokens": {
+    "completion": 1214,
+    "prompt": 255600
+   },
+   "tool_errors_count": 16,
+   "wall_seconds": 31.09
+  },
+  {
+   "auxiliary_calls": 0,
+   "auxiliary_calls_detail": [],
+   "env_actions_count": 16,
+   "episode_id": "g6-08",
+   "finish_reasons_episode_field": [
+    "stop",
+    "tool_calls"
+   ],
+   "intended_family": "cool_and_place",
+   "intended_task_id": "valid_seen:pick_cool_then_place_in_recep-Cup-None-SideTable-21/trial_T20190906_192823_237997",
+   "invalid_env_actions": [],
+   "main_calls": 19,
+   "main_finish_reason_length": 0,
+   "main_non_step_turns": 3,
+   "main_tool_names": {
+    "alfworld_step": 16,
+    "skill_view": 1,
+    "skills_list": 1
+   },
+   "main_turns_containing_alfworld_step": 16,
+   "phase": "G6",
+   "reasoning_chars_gt0": 0,
+   "reasoning_chars_total": 0,
+   "reply_classes": {
+    "text_only": 1,
+    "valid_tool_call": 18
+   },
+   "seed_first_main_request": 202,
+   "skills_listed_count": 50,
+   "skills_viewed": [
+    {
+     "dedup": false,
+     "name": "rq1-bb45e1fbdeb777f4",
+     "success": true
+    }
+   ],
+   "success": false,
+   "termination_reason": "agent_ended_incomplete",
+   "tokens": {
+    "completion": 1178,
+    "prompt": 254872
+   },
+   "tool_errors_count": 16,
+   "wall_seconds": 29.58
+  },
+  {
+   "auxiliary_calls": 0,
+   "auxiliary_calls_detail": [],
+   "env_actions_count": 30,
+   "episode_id": "g6-09",
+   "finish_reasons_episode_field": [
+    "stop",
+    "tool_calls"
+   ],
+   "intended_family": "heat_and_place",
+   "intended_task_id": "valid_seen:pick_heat_then_place_in_recep-Tomato-None-Fridge-23/trial_T20190909_082320_103350",
+   "invalid_env_actions": [
+    {
+     "action": "heat tomato 3 with stoveburner 1",
+     "action_valid": false,
+     "error_type": null,
+     "observation": "Nothing happens.",
+     "status_code": null,
+     "success": false
+    }
+   ],
+   "main_calls": 33,
+   "main_finish_reason_length": 0,
+   "main_non_step_turns": 3,
+   "main_tool_names": {
+    "alfworld_step": 30,
+    "skill_view": 1,
+    "skills_list": 1
+   },
+   "main_turns_containing_alfworld_step": 30,
+   "phase": "G6",
+   "reasoning_chars_gt0": 0,
+   "reasoning_chars_total": 0,
+   "reply_classes": {
+    "text_only": 1,
+    "valid_tool_call": 32
+   },
+   "seed_first_main_request": 101,
+   "skills_listed_count": 50,
+   "skills_viewed": [
+    {
+     "dedup": false,
+     "name": "rq1-d8f7e9febf4bfd0e",
+     "success": true
+    }
+   ],
+   "success": true,
+   "termination_reason": "env_success",
+   "tokens": {
+    "completion": 2059,
+    "prompt": 620166
+   },
+   "tool_errors_count": 29,
+   "wall_seconds": 52.0
+  },
+  {
+   "auxiliary_calls": 0,
+   "auxiliary_calls_detail": [],
+   "env_actions_count": 35,
+   "episode_id": "g6-10",
+   "finish_reasons_episode_field": [
+    "stop",
+    "tool_calls"
+   ],
+   "intended_family": "heat_and_place",
+   "intended_task_id": "valid_seen:pick_heat_then_place_in_recep-Tomato-None-Fridge-23/trial_T20190909_082320_103350",
+   "invalid_env_actions": [
+    {
+     "action": "take tomato 4 from fridge 1",
+     "action_valid": false,
+     "error_type": null,
+     "observation": "Nothing happens.",
+     "status_code": null,
+     "success": false
+    },
+    {
+     "action": "heat tomato 4 with stoveburner 1",
+     "action_valid": false,
+     "error_type": null,
+     "observation": "Nothing happens.",
+     "status_code": null,
+     "success": false
+    },
+    {
+     "action": "heat tomato 4 with microwave 1",
+     "action_valid": false,
+     "error_type": null,
+     "observation": "Nothing happens.",
+     "status_code": null,
+     "success": false
+    },
+    {
+     "action": "take tomato 4 from microwave 1",
+     "action_valid": false,
+     "error_type": null,
+     "observation": "Nothing happens.",
+     "status_code": null,
+     "success": false
+    },
+    {
+     "action": "move tomato 4 to fridge 1",
+     "action_valid": false,
+     "error_type": null,
+     "observation": "Nothing happens.",
+     "status_code": null,
+     "success": false
+    }
+   ],
+   "main_calls": 39,
+   "main_finish_reason_length": 0,
+   "main_non_step_turns": 4,
+   "main_tool_names": {
+    "alfworld_status": 1,
+    "alfworld_step": 35,
+    "skill_view": 1,
+    "skills_list": 1
+   },
+   "main_turns_containing_alfworld_step": 35,
+   "phase": "G6",
+   "reasoning_chars_gt0": 0,
+   "reasoning_chars_total": 0,
+   "reply_classes": {
+    "text_only": 1,
+    "valid_tool_call": 38
+   },
+   "seed_first_main_request": 202,
+   "skills_listed_count": 50,
+   "skills_viewed": [
+    {
+     "dedup": false,
+     "name": "rq1-d8f7e9febf4bfd0e",
+     "success": true
+    }
+   ],
+   "success": false,
+   "termination_reason": "agent_ended_incomplete",
+   "tokens": {
+    "completion": 2609,
+    "prompt": 829997
+   },
+   "tool_errors_count": 36,
+   "wall_seconds": 63.45
+  },
+  {
+   "auxiliary_calls": 0,
+   "auxiliary_calls_detail": [],
+   "env_actions_count": 40,
+   "episode_id": "g6-11",
+   "finish_reasons_episode_field": [
+    "stop",
+    "tool_calls"
+   ],
+   "intended_family": "pick_two_and_place",
+   "intended_task_id": "valid_seen:pick_two_obj_and_place-Book-None-Desk-302/trial_T20190906_181233_363875",
+   "invalid_env_actions": [],
+   "main_calls": 44,
+   "main_finish_reason_length": 0,
+   "main_non_step_turns": 4,
+   "main_tool_names": {
+    "alfworld_status": 1,
+    "alfworld_step": 40,
+    "skill_view": 1,
+    "skills_list": 1
+   },
+   "main_turns_containing_alfworld_step": 40,
+   "phase": "G6",
+   "reasoning_chars_gt0": 0,
+   "reasoning_chars_total": 0,
+   "reply_classes": {
+    "text_only": 1,
+    "valid_tool_call": 43
+   },
+   "seed_first_main_request": 101,
+   "skills_listed_count": 50,
+   "skills_viewed": [
+    {
+     "dedup": false,
+     "name": "rq1-8449f7baffb1a3d1",
+     "success": true
+    }
+   ],
+   "success": false,
+   "termination_reason": "agent_ended_incomplete",
+   "tokens": {
+    "completion": 2759,
+    "prompt": 934957
+   },
+   "tool_errors_count": 41,
+   "wall_seconds": 66.68
+  },
+  {
+   "auxiliary_calls": 0,
+   "auxiliary_calls_detail": [],
+   "env_actions_count": 32,
+   "episode_id": "g6-12",
+   "finish_reasons_episode_field": [
+    "stop",
+    "tool_calls"
+   ],
+   "intended_family": "pick_two_and_place",
+   "intended_task_id": "valid_seen:pick_two_obj_and_place-Book-None-Desk-302/trial_T20190906_181233_363875",
+   "invalid_env_actions": [],
+   "main_calls": 36,
+   "main_finish_reason_length": 0,
+   "main_non_step_turns": 4,
+   "main_tool_names": {
+    "alfworld_status": 1,
+    "alfworld_step": 32,
+    "skill_view": 1,
+    "skills_list": 1
+   },
+   "main_turns_containing_alfworld_step": 32,
+   "phase": "G6",
+   "reasoning_chars_gt0": 0,
+   "reasoning_chars_total": 0,
+   "reply_classes": {
+    "text_only": 1,
+    "valid_tool_call": 35
+   },
+   "seed_first_main_request": 202,
+   "skills_listed_count": 50,
+   "skills_viewed": [
+    {
+     "dedup": false,
+     "name": "rq1-f44ba21d695bd933",
+     "success": true
+    }
+   ],
+   "success": false,
+   "termination_reason": "agent_ended_incomplete",
+   "tokens": {
+    "completion": 2382,
+    "prompt": 675789
+   },
+   "tool_errors_count": 33,
+   "wall_seconds": 54.41
+  }
+ ],
+ "gate_report_hashes": {
+  "G0": {
+   "bytes": 9024,
+   "sha256": "4a38dc0b8d78f9fe6ad48a94e76ec74cdbb1484dcc0d9b422c0db558e1237476"
+  },
+  "G1": {
+   "bytes": 6716,
+   "sha256": "b80a4fa09fe7787466ec5a27779c76b74d8406387c3798316dfac39047c82ef7"
+  },
+  "G2": {
+   "bytes": 31684,
+   "sha256": "57f4ad18d7ee2b110c75d4f143ff37ab3f0e0fbb8046b28fa6a7b7a3cabfa1c8"
+  },
+  "G3": {
+   "bytes": 1926,
+   "sha256": "e5d69cb5379164e22c3a792e7e3fa213bf5cce2241bdc191ebdb1c2641a48c03"
+  },
+  "G4": {
+   "bytes": 6263,
+   "sha256": "278d9cbf859056a2bf69d4130f64cabe3e951925690e4a9649b45c2ffe8d3a8c"
+  },
+  "G5": {
+   "bytes": 1806,
+   "sha256": "3f4bd320c961f9ad7c089f83b1b3c63970a17e54507b066491f41638492eec54"
+  },
+  "G6": {
+   "bytes": 6330,
+   "sha256": "476795b5182bd11472612acc57f0e07585f6e9563899724d28d3d0bf1ff71a13"
+  },
+  "G7": {
+   "bytes": 5240,
+   "sha256": "2c9e478cfe860452c0500a25da50c97a4543e197e57f216fedb7506b37ebcdf5"
+  },
+  "G8": {
+   "bytes": 767,
+   "sha256": "7269c42e7680a06bbcc9e885af66e59f41b77dc16e752be16f7afa3069d50ac2"
+  }
+ }
+}

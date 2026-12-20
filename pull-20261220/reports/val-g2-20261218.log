@@ -1,0 +1,4 @@
+{
+ "halted": "pre-episode guard failed on worker g2: ['GPU placement after (re)load not positively verified: other_gpus_unchanged_within_tolerance']",
+ "next": "fix the cause, then rerun this command with --recover"
+}

@@ -1,0 +1,39 @@
+{
+ "schema": "rq2-deploy-archive-v2",
+ "deploy_files_sha256": "8c06f78d72cc10c188f22be2e19cf362fc4cdefffa6dd094ee2a672c82aeef70",
+ "files": 404,
+ "source_git_head": "b77b0a530f8556fc8136dde8d96452f1d9adc105",
+ "uncommitted_paths_in_scope": 13,
+ "commit_identity": {
+  "tracked_files": 402,
+  "byte_identical_to_commit": 386,
+  "line_endings_only": [
+   "results/m2/run-A-1/home/skills/.usage.json",
+   "results/m5a/task-pool-analysis.json",
+   "results/m5a/toolcall-gate-tests.log",
+   "results/m5p/design-review-numbers.json"
+  ],
+  "content_differs": [
+   ".gitignore",
+   "docs/RQ2_M6_SAFE_EXECUTION.md",
+   "docs/RQ2_SCIENTIFIC_APPROVAL_CHECKLIST.md",
+   "docs/RQ2_UNIVERSITY_PREAPPROVAL_DISCOVERY.md",
+   "manifests/M7B_PACKAGE.json",
+   "manifests/M7C_PACKAGE.json",
+   "manifests/M7C_PILOT_PACKAGE.json",
+   "manifests/M7D_PACKAGE.json",
+   "manifests/M7E_PACKAGE.json",
+   "manifests/RQ2_APPROVALS.json",
+   "src/m4b/episode_driver.py",
+   "src/pilot/driver.py"
+  ],
+  "untracked_in_archive": [
+   "archive/m5s-pilot-package/src/pilot/driver.py"
+  ]
+ },
+ "state": "PRE-COMMIT CANDIDATE or content differs from the commit: not a committed release (rebuild from a clean committed tree; identical file bytes give the identical archive)",
+ "missing_required_inputs": [],
+ "archive": "rq2-deploy-8c06f78d72cc.zip",
+ "archive_sha256": "089e75a3f83613784a657783d61b97527dcc066a1c8fd8fed8e9c6ef9bc93795",
+ "archive_bytes": 101670994
+}

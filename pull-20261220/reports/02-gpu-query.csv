@@ -1,0 +1,5 @@
+index, uuid, name, memory.total [MiB], memory.used [MiB], memory.free [MiB]
+0, GPU-abcef0b3-26d3-76e3-803d-3b02f302378f, NVIDIA RTX 5000 Ada Generation, 32760 MiB, 24 MiB, 32054 MiB
+1, GPU-001d5ed1-f005-1dcc-4b7a-da592a4f6739, NVIDIA RTX 5000 Ada Generation, 32760 MiB, 0 MiB, 32077 MiB
+2, GPU-0a794a6f-f689-5523-376f-5c9fe552d1df, NVIDIA RTX 5000 Ada Generation, 32760 MiB, 191 MiB, 31887 MiB
+3, GPU-92ff4f48-1718-ebfd-6c66-5bf5c9e90bde, NVIDIA RTX 5000 Ada Generation, 32760 MiB, 64 MiB, 32014 MiB

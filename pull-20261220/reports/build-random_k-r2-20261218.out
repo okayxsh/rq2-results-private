@@ -1,0 +1,8 @@
+{
+ "stage": "random_k",
+ "status": {
+  "status": "complete",
+  "done": 3,
+  "total": 3
+ }
+}

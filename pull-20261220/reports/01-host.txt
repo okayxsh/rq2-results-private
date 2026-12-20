@@ -1,0 +1,12 @@
+Tue Dec 15 11:10:15 +04 2026
+
+DESKTOP-AIPC-02
+
+researcher
+
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G   43G  913G   5% /
+
+               total        used        free      shared  buff/cache   available
+Mem:           503Gi        41Gi       452Gi       6.3Gi        19Gi       461Gi
+Swap:          128Gi          0B       128Gi

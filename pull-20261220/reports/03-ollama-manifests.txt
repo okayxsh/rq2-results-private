@@ -1,0 +1,24 @@
+== /home/researcher/.ollama/models/manifests
+ls: cannot access '/home/researcher/.ollama/models/manifests': No such file or directory
+
+== /usr/share/ollama/.ollama/models/manifests
+/usr/share/ollama/.ollama/models/manifests:
+registry.ollama.ai
+
+/usr/share/ollama/.ollama/models/manifests/registry.ollama.ai:
+library
+
+/usr/share/ollama/.ollama/models/manifests/registry.ollama.ai/library:
+gemma4
+nomic-embed-text
+qwen2.5
+
+/usr/share/ollama/.ollama/models/manifests/registry.ollama.ai/library/gemma4:
+12b
+
+/usr/share/ollama/.ollama/models/manifests/registry.ollama.ai/library/nomic-embed-text:
+latest
+
+/usr/share/ollama/.ollama/models/manifests/registry.ollama.ai/library/qwen2.5:
+latest
+

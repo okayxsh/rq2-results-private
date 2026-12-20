@@ -1,0 +1,4 @@
+B4 decision (researcher, 2026-12-17)
+The 93 clone-vs-archive differences in preflight B4 are accepted as a known benign mismatch.
+Reason: the public clone at a30063cf intentionally withholds inputs/, protocol/, results/, archive/ and .gitattributes (92 files), and .gitignore differs. The deployed workspace passed B2 and verify --deployed.
+The clone was not modified.

@@ -1,0 +1,61 @@
+PRE-GATE STATE (read-only check). Dates: 2026-12-17.
+Nothing was started, loaded, edited, created, moved or deleted. Ollama was not contacted. No RQ1 path was touched.
+
+== 1. Directory listings
+~/rq2-staging:
+  drwxr-xr-x  4 researcher researcher 4096 Dec 15 11:10 .
+  drwxr-x--- 63 researcher researcher 4096 Dec 17 13:42 ..
+  drwxr-xr-x 14 researcher researcher 4096 Dec 15 11:10 repo
+  drwxr-xr-x  2 researcher researcher 4096 Dec 15 11:10 reports
+
+~/rq2-staging/reports (tail 20):
+  01-host.txt, 02-gpu-apps.csv, 02-gpu-query.csv, 02-nvidia-smi-full.txt,
+  03-ollama-manifests.txt, 03-ollama-readonly.txt, 04-python.txt, 07-summary.md
+  (no pre-gate-state.txt existed before this write)
+
+~/rq2-staging/repo (head 30): .git, .gitignore, README.md, README_RQ2.md,
+  RUNBOOK_UNIVERSITY_WSL.md, audits/, bundles/, deploy/, docs/, library/,
+  manifests/, scripts/, src/, tasks/, tests/, tools/
+
+Candidate dirs: ~/rq2-clone, ~/rq2, ~/rq2/rq2-workspace, ~/rq2-venv -> all do NOT exist.
+
+== 2. find (name: rq2-deploy-*.zip, RQ2_APPROVALS.json, university-pilot*.json; maxdepth 7 under ~/rq2-staging ~/rq2 ~/rq2-clone)
+  /home/researcher/rq2-staging/repo/manifests/RQ2_APPROVALS.json
+  /home/researcher/rq2-staging/repo/scripts/pilot/configs/university-pilot.TEMPLATE.json
+  (find exit code 1 only because ~/rq2 and ~/rq2-clone do not exist)
+
+== 3. rq2-deploy-*.zip
+  None found. No checksum computed. No .sha256 file to read.
+
+== 4. RQ2_APPROVALS.json
+  sha256: de86a399b33d137bd31fcce5db2e51283e77022e4d6d01cf6d70e0937394632d
+  path:   /home/researcher/rq2-staging/repo/manifests/RQ2_APPROVALS.json
+
+  Full contents:
+{
+ "schema": "rq2-approvals-v1",
+ "note": "Register of RQ2 approvals actually given by the researcher or a coauthor (e.g. Hani). EMPTY = nothing approved. Only a human approver adds entries; tools must never add or edit them. The university pilot refuses G0 and every live-inference gate until all four areas below have an entry referenced from the pilot config.",
+ "required_areas_before_m6": {
+  "model-identity-and-context": "exact model tag + full 64-hex Ollama digest (measured on the university server, then approved) + served context >= 64,000 (65,536 proposed)",
+  "hermes-source-and-packaging": "Hermes 0.22.5 commit bf0203a7 executed from .cache/hermes-bf0203a7.zip (sha256 1577fbf3...) with the M5R package identity",
+  "thinking-mode": "native-default-record (accept and record whatever the model does) or an approved-override with the exact request field",
+  "rq1-safe-isolation": "dedicated RQ2 GPU (reservation reference), dedicated RQ2 Ollama process/port, separate model store copy, RQ1 endpoints listed as prohibited"
+ },
+ "entry_format": {"id": "APPROVAL-YYYYMMDD-n", "area": "<one of the four areas>", "decision": "<what exactly was approved>", "approver": "<name>", "role": "<researcher | coauthor>", "date": "<YYYY-MM-DD>", "evidence": "<email/meeting note reference>"},
+ "approvals": []
+}
+
+  Parse (json.load): parses = YES, top-level type = dict
+  Number of approvals: 0
+  Approval entries (id, area, approver, date, role): none
+
+== 5. Repo ~/rq2-staging/repo
+  Is a git repository: yes
+  HEAD: a30063cf2f83a2150e90283d77c3d8b7cedcad61
+  git status --porcelain: empty (clean working tree)
+
+== Summary
+  - No RQ2 deployment archive exists yet.
+  - The approvals register is valid JSON and has ZERO approvals, so no gate is approved.
+  - Repo HEAD matches the expected commit and the tree is clean.
+  - Nothing changed.

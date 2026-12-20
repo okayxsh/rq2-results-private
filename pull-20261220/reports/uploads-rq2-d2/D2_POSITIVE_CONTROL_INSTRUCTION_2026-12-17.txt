@@ -1,0 +1,1 @@
+Before acting, use skills_list to find the best-matching skill for this task, then call skill_view on that skill by its exact name.

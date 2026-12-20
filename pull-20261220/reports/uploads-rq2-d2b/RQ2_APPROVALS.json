@@ -1,0 +1,102 @@
+{
+ "schema": "rq2-approvals-v1",
+ "note": "Register of RQ2 approvals actually given by the researcher or a coauthor (e.g. Hani). EMPTY = nothing approved. Only a human approver adds entries; tools must never add or edit them. The university pilot refuses G0 and every live-inference gate until all four areas below have an entry referenced from the pilot config.",
+ "required_areas_before_m6": {
+  "model-identity-and-context": "exact model tag + full 64-hex Ollama digest (measured on the university server, then approved) + served context >= 64,000 (65,536 proposed)",
+  "hermes-source-and-packaging": "Hermes 0.22.5 commit bf0203a7 executed from .cache/hermes-bf0203a7.zip (sha256 1577fbf3...) with the M5R package identity",
+  "thinking-mode": "native-default-record (accept and record whatever the model does) or an approved-override with the exact request field",
+  "rq1-safe-isolation": "dedicated RQ2 GPU (reservation reference), dedicated RQ2 Ollama process/port, separate model store copy, RQ1 endpoints listed as prohibited"
+ },
+ "entry_format": {
+  "id": "APPROVAL-YYYYMMDD-n",
+  "area": "<one of the four areas>",
+  "decision": "<what exactly was approved>",
+  "approver": "<name>",
+  "role": "<researcher | coauthor>",
+  "date": "<YYYY-MM-DD>",
+  "evidence": "<email/meeting note reference>"
+ },
+ "approvals": [
+  {
+   "id": "APPROVAL-20261217-2",
+   "area": "hermes-source-and-packaging",
+   "decision": "Hermes 0.22.5 bf0203a7 from .cache/hermes-bf0203a7.zip sha256 1577fbf33dead6912895e2bdb1b85ea72b11179647be77160de55f98d4678016, pilot package M7C identity bf3decca7112cf9e7e559a5e1755f4e581644ce327c2341abf70d072ebacc8ea, deploy/requirements-rq2-py314.txt sha256 e3a3a52fd41773f27dd35511386b392df6425ed650f9833e547ef12ab46e7ec4",
+   "approver": "Yash",
+   "role": "researcher",
+   "date": "2026-12-17",
+   "evidence": "design-v3/APPROVAL_CHECKLIST.md sha256 5085a97bd3df1f81f1eacea1f147957f75ba528d819f3defe9aba71b7c86e441; M7C manifest sha256 f78f5bddb7cd462682981c0a7ca844f837bfcb3a41b64c9971e960b2427d5557; environment amendment 2026-12-17 reports/ENV_AMENDMENT_2026-12-17.txt sha256 1f98d16794a25b03ddd340d8de4d8133e2dea2f126a1f98fc7851a24ee138926 (python-dotenv==1.2.2, psutil==7.2.2 added from Hermes uv.lock; archive and requirements unchanged)"
+  },
+  {
+   "id": "APPROVAL-20261217-3",
+   "area": "thinking-mode",
+   "decision": "approved-override: thinking disabled (think:false), request field extra_request_overrides reasoning_effort=none, to be verified at G2",
+   "approver": "Yash",
+   "role": "researcher",
+   "date": "2026-12-17",
+   "evidence": "scripts/pilot/configs/university-pilot.json sha256 d69c7eb6f00de80af13f7e8f1e3fb323dd1c75d4c1f89239311165608ff1af5d; design-v3/PRE_M6_DECISION_RULES.md sha256 0eb77b3d06c97c3fcbd30cf6ae56ec532d9ec25a05aa4d89aeca639d007a19d1 (P6 wording accepted 2026-12-17)"
+  },
+  {
+   "id": "APPROVAL-20261217-1",
+   "area": "model-identity-and-context",
+   "decision": "Model gemma4:12b, Ollama manifest digest e11a9fdb65ad54e33d9a5e329f5153d55683b4c23392577d30ee2a11ec34779f, served context at least 64000 (65536 configured)",
+   "approver": "Yash",
+   "role": "researcher",
+   "date": "2026-12-17",
+   "evidence": "reports/U-D.txt sha256 a196855b4855cc6a14338c0c17b7b1c2db8d9924f12d2c27976486775a399c02; reports/U2-verification.txt sha256 056c57f98d26eca3fffba4f4054b7cb415d31c9e26edc9695f0c316b9ae59340; reports/rq2-preflight-1d.json sha256 065867b8f57363448d663912e110eb332f57c6ef1a20386fce110bd185bd06d3"
+  },
+  {
+   "id": "APPROVAL-20261217-4",
+   "area": "rq1-safe-isolation",
+   "decision": "RQ2 GPUs: g0 GPU-abcef0b3-26d3-76e3-803d-3b02f302378f, model store /home/researcher/rq2-staging/models/g0, RQ2 Ollama http://127.0.0.1:11601/v1; g1 GPU-001d5ed1-f005-1dcc-4b7a-da592a4f6739, model store /home/researcher/rq2-staging/models/g1, RQ2 Ollama http://127.0.0.1:11602/v1; g2 GPU-0a794a6f-f689-5523-376f-5c9fe552d1df, model store /home/researcher/rq2-staging/models/g2, RQ2 Ollama http://127.0.0.1:11603/v1; g3 GPU-92ff4f48-1718-ebfd-6c66-5bf5c9e90bde, model store /home/researcher/rq2-staging/models/g3, RQ2 Ollama http://127.0.0.1:11604/v1; reservation: Yash machine-owner written authorisation, 2026-12-17; prohibited RQ1 GPUs: none (RQ1 released all four GPUs in writing, 2026-12-17); prohibited RQ1 endpoints: http://127.0.0.1:11434/v1; prohibited RQ1 model stores: /usr/share/ollama/.ollama/models; placement mode binding-and-delta (WSL nvidia-smi compute-apps corrected by documented wrapper /home/researcher/rq2-staging/bin/nvidia-smi; GPU memory measured by real nvidia-smi)",
+   "approver": "Yash",
+   "role": "researcher",
+   "date": "2026-12-17",
+   "evidence": "results/pilot/isolation-evidence-g0.json sha256 7d8a39817f4fbe9ea073dbb0a094d098fc795c8671f36287c1e601cbd106040d; results/pilot/isolation-evidence-g1.json sha256 211ef03603e248742233b45bce5389ede02879a5341c07afd56ff8b4fb219cce; results/pilot/isolation-evidence-g2.json sha256 215b7fbc6dd3e33ad2b5c20e95ecfa339ed725f00cb495031dee711358364708; results/pilot/isolation-evidence-g3.json sha256 5661532f4bb6042925fb57c7744b4a9f0cde58069454a1abc59e24173e6befe3; reports/U2-verification.txt sha256 056c57f98d26eca3fffba4f4054b7cb415d31c9e26edc9695f0c316b9ae59340; reports/WSL_PLACEMENT_DECISION_2026-12-17.txt sha256 eb700bf2ca1ebff4365d0891278a48603218eedb7e97d2825a441dd29117f5e3"
+  },
+  {
+   "id": "APPROVAL-20261217-5-g0",
+   "area": "gpu-allocation",
+   "decision": "Worker g0 on GPU-abcef0b3-26d3-76e3-803d-3b02f302378f at http://127.0.0.1:11601/v1",
+   "approver": "Yash",
+   "role": "researcher",
+   "date": "2026-12-17",
+   "evidence": "workers.json sha256 630779c9ee9ce4d3c8841c277bf7c866a6e8b88d305f359dd90f72c2d0b194bb; reservation Yash machine-owner written authorisation 2026-12-17"
+  },
+  {
+   "id": "APPROVAL-20261217-5-g1",
+   "area": "gpu-allocation",
+   "decision": "Worker g1 on GPU-001d5ed1-f005-1dcc-4b7a-da592a4f6739 at http://127.0.0.1:11602/v1",
+   "approver": "Yash",
+   "role": "researcher",
+   "date": "2026-12-17",
+   "evidence": "workers.json sha256 630779c9ee9ce4d3c8841c277bf7c866a6e8b88d305f359dd90f72c2d0b194bb; reservation Yash machine-owner written authorisation 2026-12-17"
+  },
+  {
+   "id": "APPROVAL-20261217-5-g2",
+   "area": "gpu-allocation",
+   "decision": "Worker g2 on GPU-0a794a6f-f689-5523-376f-5c9fe552d1df at http://127.0.0.1:11603/v1",
+   "approver": "Yash",
+   "role": "researcher",
+   "date": "2026-12-17",
+   "evidence": "workers.json sha256 630779c9ee9ce4d3c8841c277bf7c866a6e8b88d305f359dd90f72c2d0b194bb; reservation Yash machine-owner written authorisation 2026-12-17"
+  },
+  {
+   "id": "APPROVAL-20261217-5-g3",
+   "area": "gpu-allocation",
+   "decision": "Worker g3 on GPU-92ff4f48-1718-ebfd-6c66-5bf5c9e90bde at http://127.0.0.1:11604/v1",
+   "approver": "Yash",
+   "role": "researcher",
+   "date": "2026-12-17",
+   "evidence": "workers.json sha256 630779c9ee9ce4d3c8841c277bf7c866a6e8b88d305f359dd90f72c2d0b194bb; reservation Yash machine-owner written authorisation 2026-12-17"
+  },
+  {
+   "id": "APPROVAL-20261217-7",
+   "area": "pilot-positive-control-diagnostic",
+   "decision": "Pilot positive-control diagnostic D2 (PRE_M6_DECISION_RULES ?5): at most 6 episodes, one per family, FULL library, same model gemma4:12b digest e11a9fdb65ad54e33d9a5e329f5153d55683b4c23392577d30ee2a11ec34779f, thinking mode reasoning_effort=none, iteration cap 100 and action limit 50 as the pilot, on worker g1 / GPU-001d5ed1-f005-1dcc-4b7a-da592a4f6739 / endpoint http://127.0.0.1:11602/v1, separate DIAGNOSTIC run_id d2-20261217-1; the only change is the user-message instruction: Before acting, use skills_list to find the best-matching skill for this task, then call skill_view on that skill by its exact name.",
+   "approver": "Yash",
+   "role": "researcher",
+   "date": "2026-12-17",
+   "evidence": "reports/D2_POSITIVE_CONTROL_INSTRUCTION_2026-12-17.txt sha256 25ac4e759ac0508a8810c13fa5386844eb140ca8c6054ecaa15a756b115196cf; design-v3/PRE_M6_DECISION_RULES.md sha256 0eb77b3d06c97c3fcbd30cf6ae56ec532d9ec25a05aa4d89aeca639d007a19d1"
+  }
+ ]
+}

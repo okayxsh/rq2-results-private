@@ -1,0 +1,5 @@
+{
+ "preflight_errors": [
+  "placement_mode binding-and-delta is not named in the rq1-safe-isolation approval decision"
+ ]
+}

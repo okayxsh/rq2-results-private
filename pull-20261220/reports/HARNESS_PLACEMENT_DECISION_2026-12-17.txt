@@ -1,0 +1,3 @@
+RQ2 harness placement decision, 2026-12-17 (Yash, researcher).
+
+tools/m6_concurrency_harness.py is not in the deployed archive. The byte-identical copy from the clean public clone at commit a30063cf2f83a2150e90283d77c3d8b7cedcad61 (sha256 bf723ab7b810c5d9bfec91ca481c710775ba464e0ebb7afec964a7d410e019c9) was placed at ~/rq2-staging/deploy/rq2-workspace/tools/m6_concurrency_harness.py so the tool resolves WS to the deployed workspace. No archive file was changed.

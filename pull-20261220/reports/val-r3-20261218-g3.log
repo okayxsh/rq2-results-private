@@ -1,0 +1,1995 @@
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 8,
+  "skipped_claimed": 3,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 13,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 13,
+  "skipped_claimed": 1,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 17,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 17,
+  "skipped_claimed": 3,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 19,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 20,
+  "skipped_claimed": 2,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 24,
+  "units_total": 536
+ },
+ "banner": null
+}
+
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 28,
+  "skipped_claimed": 2,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 31,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 31,
+  "skipped_claimed": 1,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 34,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 36,
+  "skipped_claimed": 1,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 39,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 39,
+  "skipped_claimed": 3,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 43,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 43,
+  "skipped_claimed": 1,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 45,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 45,
+  "skipped_claimed": 2,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 47,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 48,
+  "skipped_claimed": 2,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 50,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 50,
+  "skipped_claimed": 3,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 54,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 54,
+  "skipped_claimed": 1,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 56,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 56,
+  "skipped_claimed": 3,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 60,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 60,
+  "skipped_claimed": 3,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 64,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 64,
+  "skipped_claimed": 2,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 67,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 68,
+  "skipped_claimed": 2,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 71,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 72,
+  "skipped_claimed": 1,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 74,
+  "units_total": 536
+ },
+ "banner": null
+}
+
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 76,
+  "skipped_claimed": 3,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 80,
+  "units_total": 536
+ },
+ "banner": null
+}
+
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 82,
+  "skipped_claimed": 2,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 84,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 85,
+  "skipped_claimed": 2,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 88,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 88,
+  "skipped_claimed": 3,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 92,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 92,
+  "skipped_claimed": 3,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 96,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 96,
+  "skipped_claimed": 2,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 99,
+  "units_total": 536
+ },
+ "banner": null
+}
+
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 102,
+  "skipped_claimed": 3,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 106,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 106,
+  "skipped_claimed": 2,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 109,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 109,
+  "skipped_claimed": 2,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 111,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 111,
+  "skipped_claimed": 3,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 116,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 116,
+  "skipped_claimed": 3,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 120,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 121,
+  "skipped_claimed": 0,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 122,
+  "units_total": 536
+ },
+ "banner": null
+}
+
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 125,
+  "skipped_claimed": 3,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 128,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 129,
+  "skipped_claimed": 3,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 134,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 134,
+  "skipped_claimed": 2,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 135,
+  "units_total": 536
+ },
+ "banner": null
+}
+
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 138,
+  "skipped_claimed": 3,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 142,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 142,
+  "skipped_claimed": 1,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 144,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 144,
+  "skipped_claimed": 2,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 145,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 146,
+  "skipped_claimed": 1,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 148,
+  "units_total": 536
+ },
+ "banner": null
+}
+
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 153,
+  "skipped_claimed": 0,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 154,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 157,
+  "skipped_claimed": 0,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 159,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 161,
+  "skipped_claimed": 1,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 163,
+  "units_total": 536
+ },
+ "banner": null
+}
+
+
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 170,
+  "skipped_claimed": 1,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 172,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 173,
+  "skipped_claimed": 1,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 175,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 175,
+  "skipped_claimed": 3,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 179,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 179,
+  "skipped_claimed": 3,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 181,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 182,
+  "skipped_claimed": 2,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 185,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 186,
+  "skipped_claimed": 1,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 189,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 189,
+  "skipped_claimed": 3,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 192,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 192,
+  "skipped_claimed": 2,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 196,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 196,
+  "skipped_claimed": 3,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 201,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 201,
+  "skipped_claimed": 3,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 202,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 204,
+  "skipped_claimed": 1,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 208,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 208,
+  "skipped_claimed": 3,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 210,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 212,
+  "skipped_claimed": 1,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 216,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 216,
+  "skipped_claimed": 2,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 221,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 222,
+  "skipped_claimed": 2,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 223,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 224,
+  "skipped_claimed": 2,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 227,
+  "units_total": 536
+ },
+ "banner": null
+}
+
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 228,
+  "skipped_claimed": 3,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 232,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 232,
+  "skipped_claimed": 2,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 235,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 235,
+  "skipped_claimed": 3,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 239,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 239,
+  "skipped_claimed": 3,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 242,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 242,
+  "skipped_claimed": 3,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 246,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 246,
+  "skipped_claimed": 3,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 249,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 249,
+  "skipped_claimed": 2,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 253,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 253,
+  "skipped_claimed": 2,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 256,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 256,
+  "skipped_claimed": 2,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 260,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 261,
+  "skipped_claimed": 2,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 264,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 265,
+  "skipped_claimed": 2,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 269,
+  "units_total": 536
+ },
+ "banner": null
+}
+
+
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 274,
+  "skipped_claimed": 2,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 277,
+  "units_total": 536
+ },
+ "banner": null
+}
+
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 280,
+  "skipped_claimed": 3,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 284,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 284,
+  "skipped_claimed": 1,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 286,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 286,
+  "skipped_claimed": 1,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 287,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 287,
+  "skipped_claimed": 3,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 291,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 291,
+  "skipped_claimed": 2,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 293,
+  "units_total": 536
+ },
+ "banner": null
+}
+
+
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 300,
+  "skipped_claimed": 3,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 306,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 306,
+  "skipped_claimed": 3,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 310,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 310,
+  "skipped_claimed": 3,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 314,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 314,
+  "skipped_claimed": 2,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 317,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 317,
+  "skipped_claimed": 2,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 320,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 321,
+  "skipped_claimed": 1,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 324,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 324,
+  "skipped_claimed": 3,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 328,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 328,
+  "skipped_claimed": 3,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 332,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 332,
+  "skipped_claimed": 1,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 334,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 334,
+  "skipped_claimed": 1,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 335,
+  "units_total": 536
+ },
+ "banner": null
+}
+
+
+
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 344,
+  "skipped_claimed": 1,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 346,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 346,
+  "skipped_claimed": 2,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 350,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 350,
+  "skipped_claimed": 1,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 352,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 352,
+  "skipped_claimed": 3,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 356,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 357,
+  "skipped_claimed": 1,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 359,
+  "units_total": 536
+ },
+ "banner": null
+}
+
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 361,
+  "skipped_claimed": 2,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 364,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 365,
+  "skipped_claimed": 2,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 369,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 369,
+  "skipped_claimed": 2,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 371,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 372,
+  "skipped_claimed": 1,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 374,
+  "units_total": 536
+ },
+ "banner": null
+}
+
+
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 382,
+  "skipped_claimed": 2,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 385,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 385,
+  "skipped_claimed": 3,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 387,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 388,
+  "skipped_claimed": 1,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 390,
+  "units_total": 536
+ },
+ "banner": null
+}
+
+
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 393,
+  "skipped_claimed": 3,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 397,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 397,
+  "skipped_claimed": 3,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 402,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 402,
+  "skipped_claimed": 3,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 404,
+  "units_total": 536
+ },
+ "banner": null
+}
+
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 407,
+  "skipped_claimed": 1,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 409,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 409,
+  "skipped_claimed": 2,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 412,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 412,
+  "skipped_claimed": 1,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 413,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 413,
+  "skipped_claimed": 2,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 415,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 416,
+  "skipped_claimed": 2,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 419,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 419,
+  "skipped_claimed": 2,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 422,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 423,
+  "skipped_claimed": 0,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 424,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 424,
+  "skipped_claimed": 3,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 428,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 428,
+  "skipped_claimed": 3,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 433,
+  "units_total": 536
+ },
+ "banner": null
+}
+
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 436,
+  "skipped_claimed": 1,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 439,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 439,
+  "skipped_claimed": 2,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 442,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 443,
+  "skipped_claimed": 2,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 447,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 447,
+  "skipped_claimed": 3,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 451,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 451,
+  "skipped_claimed": 3,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 455,
+  "units_total": 536
+ },
+ "banner": null
+}
+
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 458,
+  "skipped_claimed": 3,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 461,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 461,
+  "skipped_claimed": 3,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 465,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 465,
+  "skipped_claimed": 3,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 469,
+  "units_total": 536
+ },
+ "banner": null
+}
+
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 473,
+  "skipped_claimed": 3,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 476,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 477,
+  "skipped_claimed": 2,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 481,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 481,
+  "skipped_claimed": 3,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 485,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 485,
+  "skipped_claimed": 2,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 488,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 488,
+  "skipped_claimed": 3,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 491,
+  "units_total": 536
+ },
+ "banner": null
+}
+
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 494,
+  "skipped_claimed": 2,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 497,
+  "units_total": 536
+ },
+ "banner": null
+}
+
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 503,
+  "skipped_claimed": 2,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 504,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 505,
+  "skipped_claimed": 2,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 508,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 508,
+  "skipped_claimed": 2,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 511,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 512,
+  "skipped_claimed": 1,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 514,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 515,
+  "skipped_claimed": 2,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 518,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 519,
+  "skipped_claimed": 2,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 522,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 522,
+  "skipped_claimed": 2,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 525,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 526,
+  "skipped_claimed": 1,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 528,
+  "units_total": 536
+ },
+ "banner": null
+}
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 1,
+  "skipped_committed": 528,
+  "skipped_claimed": 3,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 532,
+  "units_total": 536
+ },
+ "banner": null
+}
+
+{
+ "stage": "valuation",
+ "worker": "g3",
+ "synthetic": false,
+ "result": {
+  "executed": 0,
+  "skipped_committed": 535,
+  "skipped_claimed": 1,
+  "aborted_on_resume": [],
+  "stopped": false,
+  "committed_total": 535,
+  "units_total": 536
+ },
+ "banner": null
+}

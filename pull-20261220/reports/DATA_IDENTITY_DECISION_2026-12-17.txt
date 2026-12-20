@@ -1,0 +1,11 @@
+RQ2 ALFWorld data identity decision, 2026-12-17 (Yash, researcher).
+
+The ALFWorld 0.4.2 data root on the university PC is /home/researcher/.cache/alfworld.
+Its computed index identity (RQ1 bundle build_task_index, train + valid_seen only; valid_unseen never opened) is:
+5fd5b9193ea361d62e877e93157ab567e63a95cf2dece0859db36cf4f534a0c0
+The RQ1 acquisition-freeze value recorded on a different machine/copy was 41e622681998cab7aa417b710bf2d711d63f7b5d6201702bc62bc3cda5e740e4.
+The RQ2 docs flagged the university data-root identity as UNVERIFIED until G0. It is now measured and differs.
+
+Verification of the university copy: 3693 indexed tasks (train 3553, valid_seen 140; equal to the game.tw-pddl counts); all RQ2 task lists resolve with zero errors: V 134/134 valid_seen, S 3313/3313 train, pilot 6/6 valid_seen. valid_unseen was not opened and RQ1_VALID_UNSEEN_ACCESS is unset.
+
+Decision: accept the university data copy and update expected_data_identity in deploy.json and runtime/pilot-configs/university-pilot.json to 5fd5b9193ea361d62e877e93157ab567e63a95cf2dece0859db36cf4f534a0c0. This is a change to the expected data identity for this machine's verified copy, not to any approval-register entry; disclose in the paper that RQ2's ALFWorld data copy was identity-verified on the university machine and differs from RQ1's frozen copy identity.

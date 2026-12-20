@@ -1,0 +1,32 @@
+G2 EXPLANATORY NOTE
+Date: 2026-12-17
+Run: pilot-1, gate G2, attempt-1
+Report: results/pilot/pilot-1/G2/attempt-1/gate-report.json
+Verdict: PASS (20/20 probes; pass rule >= 18/20)
+
+1. RQ1 skill names in the pilot prompt are expected
+
+The G2 pilot prompt lists skills named rq1-<hash> (for example rq1-5f379d7b05e2fc18, "Prepare and store food").
+This is expected. RQ2 imports RQ1's 50-skill corpus unmodified (decision D5; M2 clean pool). The FULL condition loads all 50 skills.
+These names are therefore not evidence of RQ1 contamination of the RQ2 runtime; they are the intended corpus.
+
+2. Long-context sentinel diagnostic: no request_overrides, and think:false is verified for the main calls
+
+The G2 long-context sentinel diagnostic (context_preflight.run_sentinel) posts a raw payload without request_overrides. Its single call therefore did not carry reasoning_effort=none. That call showed:
+  - reasoning_present = true
+  - finish_reason = "length"
+  - completion_tokens = 32, answer empty, code_recalled = false
+This sentinel is a diagnostic, not a pass criterion (the report's own note says so). It is disclosed here, not hidden.
+
+All 40 main probe calls had:
+  - reasoning_effort = "none"
+  - reasoning_chars = 0
+  - reasoning_present = false
+  - request_contract violations = 0; num_ctx not sent in requests
+So think:false is verified for the main probe calls. It is not verified for the sentinel call, which was sent without the override.
+
+3. Other G2 facts for the write-up
+  - Served context_length 65536; size == size_vram (2301844519 bytes), so the model is fully on GPU.
+  - Loaded digest e11a9fdb65ad54e33d9a5e329f5153d55683b4c23392577d30ee2a11ec34779f equals the approved digest.
+  - GPU placement mode: binding-and-delta (WSL limitation; see WSL_PLACEMENT_DECISION_2026-12-17.txt). Approved GPU0 delta 11471 MiB; no foreign apps on it; no RQ1 GPU deltas.
+  - Network attempts: none.

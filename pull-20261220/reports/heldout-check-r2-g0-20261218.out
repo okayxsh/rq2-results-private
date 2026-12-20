@@ -1,0 +1,10 @@
+{
+ "heldout": "REFUSED",
+ "errors": [
+  "no recorded A9 authorisation naming the held-out plan hash, the held-out task-file hash AND the expected held-out index identity"
+ ],
+ "plan_sha256": "fb5974469e25a0d201210c1eccf8bf8527640e7893f8838fa77016c81f0cbca4",
+ "freeze_sha256": "d47d8e8961fc7d1a09222c8abc1a345a32c733d5556cc255f04537a901372991",
+ "task_file_sha256": "22a90910bae544ad213ef2d945e1ab7cde6d8bfe2ba6ae3f186493b71dcbe2f4",
+ "note": "valid_unseen was NOT opened; the A9 decision must name plan_sha256, task_file_sha256 and deploy.alfworld.expected_heldout_index_identity verbatim"
+}

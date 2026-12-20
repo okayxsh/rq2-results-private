@@ -1,0 +1,4 @@
+RQ2 thinking-override fix record, 2026-12-17 (Yash, researcher).
+
+The v2 stage-1 episode log showed request.reasoning_effort = None. Cause: StageBackend/ProductionBackend builds EndpointConfig from deploy["model"] and sets extra_request_overrides = deploy.model.request_overrides; deploy.json had {} (the template default). The pilot config had {"reasoning_effort":"none"} but the harness uses StageBackend from deploy.json.
+Fix: deploy.json model.request_overrides is now {"reasoning_effort":"none"} (same approved thinking-mode control as pilot config endpoint.extra_request_overrides), and the out-of-archive harness canary payload merges be.endpoint.extra_request_overrides (the same object used by episodes). Frozen deploy archive unchanged. Rerun uses run-ids conc-20261217-v3-t1/t2/t4.

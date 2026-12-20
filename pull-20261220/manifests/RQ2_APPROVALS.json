@@ -1,0 +1,336 @@
+{
+ "schema": "rq2-approvals-v1",
+ "note": "Register of RQ2 approvals actually given by the researcher or a coauthor (e.g. Hani). EMPTY = nothing approved. Only a human approver adds entries; tools must never add or edit them. The university pilot refuses G0 and every live-inference gate until all four areas below have an entry referenced from the pilot config.",
+ "required_areas_before_m6": {
+  "model-identity-and-context": "exact model tag + full 64-hex Ollama digest (measured on the university server, then approved) + served context >= 64,000 (65,536 proposed)",
+  "hermes-source-and-packaging": "Hermes 0.22.5 commit bf0203a7 executed from .cache/hermes-bf0203a7.zip (sha256 1577fbf3...) with the M5R package identity",
+  "thinking-mode": "native-default-record (accept and record whatever the model does) or an approved-override with the exact request field",
+  "rq1-safe-isolation": "dedicated RQ2 GPU (reservation reference), dedicated RQ2 Ollama process/port, separate model store copy, RQ1 endpoints listed as prohibited"
+ },
+ "entry_format": {
+  "id": "APPROVAL-YYYYMMDD-n",
+  "area": "<one of the four areas>",
+  "decision": "<what exactly was approved>",
+  "approver": "<name>",
+  "role": "<researcher | coauthor>",
+  "date": "<YYYY-MM-DD>",
+  "evidence": "<email/meeting note reference>"
+ },
+ "approvals": [
+  {
+   "id": "APPROVAL-20261217-2",
+   "area": "hermes-source-and-packaging",
+   "decision": "Hermes 0.22.5 bf0203a7 from .cache/hermes-bf0203a7.zip sha256 1577fbf33dead6912895e2bdb1b85ea72b11179647be77160de55f98d4678016, pilot package M7C identity 0185b650aa59b3b122dd4265bcec819681a43db678f7614f3f2b8e9a957dbd9a, deploy/requirements-rq2-py314.txt sha256 e3a3a52fd41773f27dd35511386b392df6425ed650f9833e547ef12ab46e7ec4, deploy archive rq2-deploy-8c06f78d72cc.zip sha256 089e75a3f83613784a657783d61b97527dcc066a1c8fd8fed8e9c6ef9bc93795",
+   "approver": "Yash",
+   "role": "researcher",
+   "date": "2026-12-17",
+   "evidence": "design-v3/APPROVAL_CHECKLIST.md sha256 5085a97bd3df1f81f1eacea1f147957f75ba528d819f3defe9aba71b7c86e441; M7C manifest sha256 325f929215bdd71663fb2b164e41aae25e0f3b59d14e5d2f5020b2e3d4399564; environment amendment 2026-12-17 reports/ENV_AMENDMENT_2026-12-17.txt sha256 1f98d16794a25b03ddd340d8de4d8133e2dea2f126a1f98fc7851a24ee138926 (python-dotenv==1.2.2, psutil==7.2.2 added from Hermes uv.lock; archive and requirements unchanged); prompt amendment 2026-12-17 reports/PROMPT_AMENDMENT_2026-12-17.txt sha256 431cb04ce5574a3c99466fa743d6bd9daaba92eb451eae1019124627b210b9cb"
+  },
+  {
+   "id": "APPROVAL-20261217-3",
+   "area": "thinking-mode",
+   "decision": "approved-override: thinking disabled (think:false), request field extra_request_overrides reasoning_effort=none, to be verified at G2",
+   "approver": "Yash",
+   "role": "researcher",
+   "date": "2026-12-17",
+   "evidence": "runtime/pilot-configs/university-pilot.json sha256 921bc3fc121ad2f2e9078e3f38d11e43dbc60cc8b19fd44c3c399cb604683e6d; design-v3/PRE_M6_DECISION_RULES.md sha256 0eb77b3d06c97c3fcbd30cf6ae56ec532d9ec25a05aa4d89aeca639d007a19d1 (P6 wording accepted 2026-12-17)"
+  },
+  {
+   "id": "APPROVAL-20261217-1",
+   "area": "model-identity-and-context",
+   "decision": "Model gemma4:12b, Ollama manifest digest e11a9fdb65ad54e33d9a5e329f5153d55683b4c23392577d30ee2a11ec34779f, served context at least 64000 (65536 configured)",
+   "approver": "Yash",
+   "role": "researcher",
+   "date": "2026-12-17",
+   "evidence": "reports/U-D.txt sha256 a196855b4855cc6a14338c0c17b7b1c2db8d9924f12d2c27976486775a399c02; reports/U2-verification.txt sha256 056c57f98d26eca3fffba4f4054b7cb415d31c9e26edc9695f0c316b9ae59340; reports/rq2-preflight-1d.json sha256 065867b8f57363448d663912e110eb332f57c6ef1a20386fce110bd185bd06d3"
+  },
+  {
+   "id": "APPROVAL-20261217-4",
+   "area": "rq1-safe-isolation",
+   "decision": "RQ2 GPUs: g0 GPU-abcef0b3-26d3-76e3-803d-3b02f302378f, model store /home/researcher/rq2-staging/models/g0, RQ2 Ollama http://127.0.0.1:11601/v1; g1 GPU-001d5ed1-f005-1dcc-4b7a-da592a4f6739, model store /home/researcher/rq2-staging/models/g1, RQ2 Ollama http://127.0.0.1:11602/v1; g2 GPU-0a794a6f-f689-5523-376f-5c9fe552d1df, model store /home/researcher/rq2-staging/models/g2, RQ2 Ollama http://127.0.0.1:11603/v1; g3 GPU-92ff4f48-1718-ebfd-6c66-5bf5c9e90bde, model store /home/researcher/rq2-staging/models/g3, RQ2 Ollama http://127.0.0.1:11604/v1; reservation: Yash machine-owner written authorisation, 2026-12-17; prohibited RQ1 GPUs: none (RQ1 released all four GPUs in writing, 2026-12-17); prohibited RQ1 endpoints: http://127.0.0.1:11434/v1; prohibited RQ1 model stores: /usr/share/ollama/.ollama/models; placement mode binding-and-delta (WSL nvidia-smi compute-apps corrected by documented wrapper /home/researcher/rq2-staging/bin/nvidia-smi; GPU memory measured by real nvidia-smi)",
+   "approver": "Yash",
+   "role": "researcher",
+   "date": "2026-12-17",
+   "evidence": "results/pilot/isolation-evidence-g0.json sha256 7d8a39817f4fbe9ea073dbb0a094d098fc795c8671f36287c1e601cbd106040d; results/pilot/isolation-evidence-g1.json sha256 211ef03603e248742233b45bce5389ede02879a5341c07afd56ff8b4fb219cce; results/pilot/isolation-evidence-g2.json sha256 215b7fbc6dd3e33ad2b5c20e95ecfa339ed725f00cb495031dee711358364708; results/pilot/isolation-evidence-g3.json sha256 5661532f4bb6042925fb57c7744b4a9f0cde58069454a1abc59e24173e6befe3; reports/U2-verification.txt sha256 056c57f98d26eca3fffba4f4054b7cb415d31c9e26edc9695f0c316b9ae59340; reports/WSL_PLACEMENT_DECISION_2026-12-17.txt sha256 eb700bf2ca1ebff4365d0891278a48603218eedb7e97d2825a441dd29117f5e3"
+  },
+  {
+   "id": "APPROVAL-20261217-5-g0",
+   "area": "gpu-allocation",
+   "decision": "Worker g0 on GPU-abcef0b3-26d3-76e3-803d-3b02f302378f at http://127.0.0.1:11601/v1",
+   "approver": "Yash",
+   "role": "researcher",
+   "date": "2026-12-17",
+   "evidence": "workers.json sha256 630779c9ee9ce4d3c8841c277bf7c866a6e8b88d305f359dd90f72c2d0b194bb; reservation Yash machine-owner written authorisation 2026-12-17"
+  },
+  {
+   "id": "APPROVAL-20261217-5-g1",
+   "area": "gpu-allocation",
+   "decision": "Worker g1 on GPU-001d5ed1-f005-1dcc-4b7a-da592a4f6739 at http://127.0.0.1:11602/v1",
+   "approver": "Yash",
+   "role": "researcher",
+   "date": "2026-12-17",
+   "evidence": "workers.json sha256 630779c9ee9ce4d3c8841c277bf7c866a6e8b88d305f359dd90f72c2d0b194bb; reservation Yash machine-owner written authorisation 2026-12-17"
+  },
+  {
+   "id": "APPROVAL-20261217-5-g2",
+   "area": "gpu-allocation",
+   "decision": "Worker g2 on GPU-0a794a6f-f689-5523-376f-5c9fe552d1df at http://127.0.0.1:11603/v1",
+   "approver": "Yash",
+   "role": "researcher",
+   "date": "2026-12-17",
+   "evidence": "workers.json sha256 630779c9ee9ce4d3c8841c277bf7c866a6e8b88d305f359dd90f72c2d0b194bb; reservation Yash machine-owner written authorisation 2026-12-17"
+  },
+  {
+   "id": "APPROVAL-20261217-5-g3",
+   "area": "gpu-allocation",
+   "decision": "Worker g3 on GPU-92ff4f48-1718-ebfd-6c66-5bf5c9e90bde at http://127.0.0.1:11604/v1",
+   "approver": "Yash",
+   "role": "researcher",
+   "date": "2026-12-17",
+   "evidence": "workers.json sha256 630779c9ee9ce4d3c8841c277bf7c866a6e8b88d305f359dd90f72c2d0b194bb; reservation Yash machine-owner written authorisation 2026-12-17"
+  },
+  {
+   "id": "APPROVAL-20261217-7",
+   "area": "pilot-positive-control-diagnostic",
+   "decision": "Pilot positive-control diagnostic D2 (PRE_M6_DECISION_RULES ?5): at most 6 episodes, one per family, FULL library, same model gemma4:12b digest e11a9fdb65ad54e33d9a5e329f5153d55683b4c23392577d30ee2a11ec34779f, thinking mode reasoning_effort=none, iteration cap 100 and action limit 50 as the pilot, on worker g1 / GPU-001d5ed1-f005-1dcc-4b7a-da592a4f6739 / endpoint http://127.0.0.1:11602/v1, separate DIAGNOSTIC run_id d2-20261217-1; the only change is the user-message instruction: Before acting, use skills_list to find the best-matching skill for this task, then call skill_view on that skill by its exact name.",
+   "approver": "Yash",
+   "role": "researcher",
+   "date": "2026-12-17",
+   "evidence": "reports/D2_POSITIVE_CONTROL_INSTRUCTION_2026-12-17.txt sha256 25ac4e759ac0508a8810c13fa5386844eb140ca8c6054ecaa15a756b115196cf; design-v3/PRE_M6_DECISION_RULES.md sha256 0eb77b3d06c97c3fcbd30cf6ae56ec532d9ec25a05aa4d89aeca639d007a19d1"
+  },
+  {
+   "id": "APPROVAL-20261217-8",
+   "area": "prompt-amendment",
+   "decision": "Prompt amendment under PRE_M6_DECISION_RULES ?5(5)(ii): append exactly to the pilot and confirmatory episode user message: Before acting, use skills_list to find the best-matching skill for this task, then call skill_view on that skill by its exact name. Changes src/pilot/driver.py and src/m4b/episode_driver.py; new M7C pilot package identity 0185b650aa59b3b122dd4265bcec819681a43db678f7614f3f2b8e9a957dbd9a; deploy archive rq2-deploy-8c06f78d72cc.zip sha256 089e75a3f83613784a657783d61b97527dcc066a1c8fd8fed8e9c6ef9bc93795; new run_id pilot-2.",
+   "approver": "Yash",
+   "role": "researcher",
+   "date": "2026-12-17",
+   "evidence": "reports/PROMPT_AMENDMENT_2026-12-17.txt sha256 431cb04ce5574a3c99466fa743d6bd9daaba92eb451eae1019124627b210b9cb; src/pilot/driver.py sha256 f81abe5c8e36408a70caded424196572cc4b19a149b37f016e54e8c0a3a618fb; src/m4b/episode_driver.py sha256 f98f65b07981e7def96098906504650ae43a95baab673d2c9745d3419747e929"
+  },
+  {
+   "id": "APPROVAL-20261218-1",
+   "area": "experiment-config",
+   "decision": "Approved experimental experiment configuration rq2-confirmatory-1 (Program A / Program M, 1,558 episodes, R=3, lambda=1, D=1, s=1, 4 usable GPUs, concurrency off, protocol_freeze required) sha256 2e5d3474d22620b1215ee57e767ff56da5456b2902763a007b2440c27d7da3f1.",
+   "approver": "Yash",
+   "role": "researcher",
+   "date": "2026-12-18",
+   "evidence": "runtime/approved-configs/experiment.json sha256 9239cb7285239bcf45df57481df1b3700786d942987d7112d8b0b5750342adb8; protocol/RQ2_PRESPECIFIED_RULES.md sha256 18c41f7161bb9a6d036052ab9885800fb49cf58b72dbab8c996311fe0f294654; pilot-2 G0-G8 PASS and t_plan 64.1153 s x 1.5 uplift = 96.173 s"
+  },
+  {
+   "id": "APPROVAL-20261218-2",
+   "area": "evaluation-config",
+   "decision": "Approved experimental valuation configuration runtime/approved-configs/valuation.json sha256 d9223300ffff5ded8bbe2a0639f2e1918de0f205c7a1da32b1597c3076ce26c5 for pool V (134 tasks, arms FULL, EMPTY, BLANKED, FAMILY_REMOVED), model gemma4:12b digest e11a9fdb65ad54e33d9a5e329f5153d55683b4c23392577d30ee2a11ec34779f, valid_seen, action_limit 50, max_iterations 100, seeds [0]",
+   "approver": "Yash",
+   "role": "researcher",
+   "date": "2026-12-18",
+   "evidence": "runtime/approved-configs/valuation.json sha256 92c2a2a3f297012cc00968edfa3d1d2fae6d3699f13ccb0cf6e4ed001bf00043; protocol/RQ2_PRESPECIFIED_RULES.md sha256 18c41f7161bb9a6d036052ab9885800fb49cf58b72dbab8c996311fe0f294654"
+  },
+  {
+   "id": "APPROVAL-20261218-3",
+   "area": "evaluation-config",
+   "decision": "Approved experimental held-out configuration runtime/approved-configs/heldout.json sha256 e068d8cce78c085a08251de398b3762c3e99006c32980466df551e4af67c5918 for pool H (94 tasks; FULL, EMPTY, NATIVE x3, RANDOM x3), model gemma4:12b digest e11a9fdb65ad54e33d9a5e329f5153d55683b4c23392577d30ee2a11ec34779f, valid_unseen only after A9, action_limit 50, max_iterations 100, seeds [0]",
+   "approver": "Yash",
+   "role": "researcher",
+   "date": "2026-12-18",
+   "evidence": "runtime/approved-configs/heldout.json sha256 a239af31b4e6b85cd6745e33b7584e483c4636c20bcd92becde7d1f8f33325aa; protocol/RQ2_PRESPECIFIED_RULES.md sha256 18c41f7161bb9a6d036052ab9885800fb49cf58b72dbab8c996311fe0f294654"
+  },
+  {
+   "id": "APPROVAL-20261218-4",
+   "area": "stream-config",
+   "decision": "Approved experimental stream configuration runtime/approved-configs/stream.json sha256 74058baf7964deafdd9e49941250933bdd6589eeb008e47a47dfa0a90a55d754: R=3, lambda=1.0 per day, 90-day horizon, curator pass every 7 days, base_seed 20261128, task pool tasks/streams-S.json, live agent-scripted episodes",
+   "approver": "Yash",
+   "role": "researcher",
+   "date": "2026-12-18",
+   "evidence": "runtime/approved-configs/stream.json sha256 35e69e243ae76dc80f5fa0f2b796e1711c2713721feafc002872d40dd5177855; protocol/RQ2_PRESPECIFIED_RULES.md sha256 18c41f7161bb9a6d036052ab9885800fb49cf58b72dbab8c996311fe0f294654"
+  },
+  {
+   "id": "APPROVAL-20261218-5",
+   "area": "library-state-config",
+   "decision": "Approved experimental library-state configuration runtime/approved-configs/library-state.json sha256 10fdbd215dcd67880e4c10112c39749e1b19fdfbb00d0cb88cf158a288404908: no protected skills, archive_virtual_day 0, random_base_seed 20261127",
+   "approver": "Yash",
+   "role": "researcher",
+   "date": "2026-12-18",
+   "evidence": "runtime/approved-configs/library-state.json sha256 75b6e2e2f101910a08ff4c4d0def27826ef06efe8ee3d7ff3549509ce09f5f5f; protocol/RQ2_PRESPECIFIED_RULES.md sha256 18c41f7161bb9a6d036052ab9885800fb49cf58b72dbab8c996311fe0f294654"
+  },
+  {
+   "id": "APPROVAL-20261218-6",
+   "area": "analysis-config",
+   "decision": "Approved experimental analysis configuration runtime/approved-configs/analysis.json sha256 49fb5368724f3ee37cbfb6d631ce99b73b315a50ca26cd15485d7ea586a231c7: alpha 0.05, task weighting, replicate completeness all, differential threshold 0.02, equivalence off; confirmatory decisions from analysis v3 hierarchy_v3.py sha256 be7e94c51ff48965fa559be9173d053d3ea158a5583ed72609a00b9469cdfb8e, run_v3.py sha256 4b061c4ffab63e9870fc33b7d150b9c65ac118a1780a5f94cf138b36ef22165b, device_balance_v3.py sha256 af3cd6c8ac4a76c1e31c191e8681225f6d5858da6b856b039065144d56c20b75",
+   "approver": "Yash",
+   "role": "researcher",
+   "date": "2026-12-18",
+   "evidence": "runtime/approved-configs/analysis.json sha256 e0c6e7572b0d9a529d9cbd2ce06c67c58cf5ca715a8c5f45ce726d8114c8a23c; protocol/RQ2_PRESPECIFIED_RULES.md sha256 18c41f7161bb9a6d036052ab9885800fb49cf58b72dbab8c996311fe0f294654"
+  },
+  {
+   "id": "APPROVAL-20261218-7",
+   "area": "protocol-freeze",
+   "decision": "Protocol freeze for experiment rq2-confirmatory-1: freeze_sha256 d47d8e8961fc7d1a09222c8abc1a345a32c733d5556cc255f04537a901372991, recorded 2026-12-18 (UTC 2026-12-17T22:10Z). Freezes protocol/RQ2_PRESPECIFIED_RULES.md sha256 18c41f7161bb9a6d036052ab9885800fb49cf58b72dbab8c996311fe0f294654, experiment config sha256 2e5d3474d22620b1215ee57e767ff56da5456b2902763a007b2440c27d7da3f1, valuation config sha256 d9223300ffff5ded8bbe2a0639f2e1918de0f205c7a1da32b1597c3076ce26c5, heldout config sha256 e068d8cce78c085a08251de398b3762c3e99006c32980466df551e4af67c5918, stream config sha256 74058baf7964deafdd9e49941250933bdd6589eeb008e47a47dfa0a90a55d754, library-state config sha256 10fdbd215dcd67880e4c10112c39749e1b19fdfbb00d0cb88cf158a288404908, analysis config sha256 49fb5368724f3ee37cbfb6d631ce99b73b315a50ca26cd15485d7ea586a231c7, pilot run_id pilot-2 config sha256 921bc3fc121ad2f2e9078e3f38d11e43dbc60cc8b19fd44c3c399cb604683e6d.",
+   "approver": "Yash",
+   "role": "researcher",
+   "date": "2026-12-18",
+   "evidence": "runtime/exp/experiments/rq2-confirmatory-1/FREEZE_CANDIDATE.json sha256 5ce88a3c49a6d0edb2d5f2737878395e496c4f5026e017b00fe59c7ef67f7ef2; runtime/exp/experiments/rq2-confirmatory-1/EXPERIMENT_BINDING.json sha256 62d548f9f155d0880c7e635aa068abff55e8f74d1f48d6496a3582126a1caf66; tasks heldout-H.json sha256 22a90910bae544ad213ef2d945e1ab7cde6d8bfe2ba6ae3f186493b71dcbe2f4"
+  },
+  {
+   "id": "APPROVAL-20261218-8",
+   "area": "deviation-rerun-second-root",
+   "decision": "I approve RQ2_DEVIATION_RERUN_SECOND_ROOT_2026-12-18.md, sha256 6c9d7c306da938558f2bf88108da57ec99bf2b8b65840c5d4a2240df914938c5: rerun all confirmatory stages of rq2-confirmatory-1 in the new run root runtime/exp-r2 with the same approved configs and the same freeze hash d47d8e8961fc7d1a09222c8abc1a345a32c733d5556cc255f04537a901372991. The first root runtime/exp is kept unchanged as a superseded attempt.",
+   "approver": "Yash",
+   "role": "researcher",
+   "date": "2026-12-18",
+   "evidence": "RQ2_DEVIATION_RERUN_SECOND_ROOT_2026-12-18.md sha256 6c9d7c306da938558f2bf88108da57ec99bf2b8b65840c5d4a2240df914938c5"
+  },
+  {
+   "id": "APPROVAL-20261218-9",
+   "area": "operational-launcher",
+   "decision": "I approve the out-of-archive launcher run_stage_supervised.sh, sha256 007d08c4ffbd8582c258db6b81d5877185b1aa4c45a057f987866c115f79570f, for valuation and held-out worker loops only. It changes no frozen file and no guard.",
+   "approver": "Yash",
+   "role": "researcher",
+   "date": "2026-12-18",
+   "evidence": "run_stage_supervised.sh sha256 007d08c4ffbd8582c258db6b81d5877185b1aa4c45a057f987866c115f79570f"
+  },
+  {
+   "id": "APPROVAL-20261218-10",
+   "area": "deviation-rerun-second-root",
+   "decision": "I, Hani, approve RQ2_DEVIATION_RERUN_SECOND_ROOT_2026-12-18.md, sha256 6c9d7c306da938558f2bf88108da57ec99bf2b8b65840c5d4a2240df914938c5. Record caveat: Hani's line arrived through Yash's account; Yash stated in words on 2026-12-18 that Hani typed it himself.",
+   "approver": "Hani",
+   "role": "coauthor",
+   "date": "2026-12-18",
+   "evidence": "RQ2_DEVIATION_RERUN_SECOND_ROOT_2026-12-18.md sha256 6c9d7c306da938558f2bf88108da57ec99bf2b8b65840c5d4a2240df914938c5"
+  },
+  {
+   "id": "APPROVAL-20261218-11",
+   "area": "operational-launcher",
+   "decision": "I, Hani, approve run_stage_supervised.sh, sha256 007d08c4ffbd8582c258db6b81d5877185b1aa4c45a057f987866c115f79570f. Record caveat: Hani's line arrived through Yash's account; Yash stated in words on 2026-12-18 that Hani typed it himself.",
+   "approver": "Hani",
+   "role": "coauthor",
+   "date": "2026-12-18",
+   "evidence": "run_stage_supervised.sh sha256 007d08c4ffbd8582c258db6b81d5877185b1aa4c45a057f987866c115f79570f"
+  },
+  {
+   "id": "APPROVAL-20261218-12",
+   "area": "a9-valid-unseen-access",
+   "decision": "I, Yash, approve a9-valid-unseen-access for RQ2 root runtime/exp-r2: opening valid_unseen for the held-out stage only, under plan fb5974469e25a0d201210c1eccf8bf8527640e7893f8838fa77016c81f0cbca4, task file 22a90910bae544ad213ef2d945e1ab7cde6d8bfe2ba6ae3f186493b71dcbe2f4 and held-out index identity 1fed84c7154bb095232fc1bb7ff98872e8c35866c34a129a59782d9a980f517e, with freeze d47d8e8961fc7d1a09222c8abc1a345a32c733d5556cc255f04537a901372991. I have read the held-out plan and the disclosure list.",
+   "approver": "Yash",
+   "role": "researcher",
+   "date": "2026-12-18",
+   "evidence": "recorded by Haiku from the thread text, typed by Yash in the thread at 2026-12-18 17:40 UTC"
+  },
+  {
+   "id": "APPROVAL-20261218-13",
+   "area": "a9-valid-unseen-access",
+   "decision": "I, Hani, approve a9-valid-unseen-access for RQ2 root runtime/exp-r2: opening valid_unseen for the held-out stage only, under plan fb5974469e25a0d201210c1eccf8bf8527640e7893f8838fa77016c81f0cbca4, task file 22a90910bae544ad213ef2d945e1ab7cde6d8bfe2ba6ae3f186493b71dcbe2f4 and held-out index identity 1fed84c7154bb095232fc1bb7ff98872e8c35866c34a129a59782d9a980f517e, with freeze d47d8e8961fc7d1a09222c8abc1a345a32c733d5556cc255f04537a901372991. I have read the held-out plan and the disclosure list. Record caveat: Hani's line arrived through Yash's account; Yash stated in words that Hani typed it himself, not independently verifiable.",
+   "approver": "Hani",
+   "role": "coauthor",
+   "date": "2026-12-18",
+   "evidence": "recorded by Haiku from the thread text, typed by Hani in the thread at 2026-12-18 17:40 UTC (relayed via Yash's account)"
+  },
+  {
+   "id": "APPROVAL-20261218-14",
+   "area": "deviation-refreeze-exp-r3",
+   "decision": "I, Yash, approve RQ2_DEVIATION_REFREEZE_EXP_R3_2026-12-18.md with sha256 65db3f58852fbcc279907a8500f45ee71a7ac46a954680c494c25b9f65467844: rerun of all stages in runtime/exp-r3 with held-out index identity 21c10d201721a6f0b1509f1bf2693f99b3a63befb88c468fb1e6f0b778619567. I have read it.",
+   "approver": "Yash",
+   "role": "researcher",
+   "date": "2026-12-18",
+   "evidence": "recorded by Haiku from the thread text, typed by Yash in the thread at 2026-12-18 18:36 UTC"
+  },
+  {
+   "id": "APPROVAL-20261218-15",
+   "area": "protocol-freeze",
+   "decision": "I, Yash, approve protocol freeze for experiment rq2-confirmatory-1: freeze_sha256 75ab4f32170101aaf8a11961968bd848f104dee9bbaa82b77db82eaa07a48966. This supersedes APPROVAL-20261218-7. The only frozen input that differs from that freeze is alfworld.expected_heldout_index_identity, changed from 1fed84c7154bb095232fc1bb7ff98872e8c35866c34a129a59782d9a980f517e to 21c10d201721a6f0b1509f1bf2693f99b3a63befb88c468fb1e6f0b778619567.",
+   "approver": "Yash",
+   "role": "researcher",
+   "date": "2026-12-18",
+   "evidence": "recorded by Haiku from the thread text, typed by Yash in the thread at 2026-12-18 18:36 UTC"
+  },
+  {
+   "id": "APPROVAL-20261218-16",
+   "area": "deviation-refreeze-exp-r3",
+   "decision": "I, Hani, approve RQ2_DEVIATION_REFREEZE_EXP_R3_2026-12-18.md with sha256 65db3f58852fbcc279907a8500f45ee71a7ac46a954680c494c25b9f65467844: rerun of all stages in runtime/exp-r3 with held-out index identity 21c10d201721a6f0b1509f1bf2693f99b3a63befb88c468fb1e6f0b778619567. I have read it. Record caveat: Hani's line arrived through Yash's account; Yash stated in words that Hani typed it himself, not independently verifiable.",
+   "approver": "Hani",
+   "role": "coauthor",
+   "date": "2026-12-18",
+   "evidence": "recorded by Haiku from the thread text, typed by Hani in the thread at 2026-12-18 18:36 UTC (relayed via Yash's account)"
+  },
+  {
+   "id": "APPROVAL-20261218-17",
+   "area": "protocol-freeze",
+   "decision": "I, Hani, approve protocol freeze for experiment rq2-confirmatory-1: freeze_sha256 75ab4f32170101aaf8a11961968bd848f104dee9bbaa82b77db82eaa07a48966. This supersedes APPROVAL-20261218-7. The only frozen input that differs from that freeze is alfworld.expected_heldout_index_identity, changed from 1fed84c7154bb095232fc1bb7ff98872e8c35866c34a129a59782d9a980f517e to 21c10d201721a6f0b1509f1bf2693f99b3a63befb88c468fb1e6f0b778619567. Record caveat: Hani's line arrived through Yash's account; Yash stated in words that Hani typed it himself, not independently verifiable.",
+   "approver": "Hani",
+   "role": "coauthor",
+   "date": "2026-12-18",
+   "evidence": "recorded by Haiku from the thread text, typed by Hani in the thread at 2026-12-18 18:36 UTC (relayed via Yash's account)"
+  },
+  {
+   "id": "APPROVAL-20261218-18",
+   "area": "a9-valid-unseen-access",
+   "decision": "I, Yash, approve a9-valid-unseen-access for RQ2 root runtime/exp-r3: opening valid_unseen for the held-out stage only, under plan 5f7a6d9860cf3cf038ab261b8710dc0a90a256b89b2acca626a7b791aef6e527, task file 22a90910bae544ad213ef2d945e1ab7cde6d8bfe2ba6ae3f186493b71dcbe2f4 and held-out index identity 21c10d201721a6f0b1509f1bf2693f99b3a63befb88c468fb1e6f0b778619567, with freeze 75ab4f32170101aaf8a11961968bd848f104dee9bbaa82b77db82eaa07a48966. I have read the held-out plan and the disclosure list.",
+   "approver": "Yash",
+   "role": "researcher",
+   "date": "2026-12-19",
+   "evidence": "recorded by Haiku from the thread text, typed by Yash in the thread at 2026-12-19 11:41 UTC"
+  },
+  {
+   "id": "APPROVAL-20261218-19",
+   "area": "a9-valid-unseen-access",
+   "decision": "I, hani, approve a9-valid-unseen-access for RQ2 root runtime/exp-r3: opening valid_unseen for the held-out stage only, under plan 5f7a6d9860cf3cf038ab261b8710dc0a90a256b89b2acca626a7b791aef6e527, task file 22a90910bae544ad213ef2d945e1ab7cde6d8bfe2ba6ae3f186493b71dcbe2f4 and held-out index identity 21c10d201721a6f0b1509f1bf2693f99b3a63befb88c468fb1e6f0b778619567, with freeze 75ab4f32170101aaf8a11961968bd848f104dee9bbaa82b77db82eaa07a48966. I have read the held-out plan and the disclosure list. Record caveat: Hani's line arrived through Yash's account; Yash stated in words that Hani typed it himself, not independently verifiable.",
+   "approver": "Hani",
+   "role": "coauthor",
+   "date": "2026-12-19",
+   "evidence": "recorded by Haiku from the thread text, typed by Hani in the thread at 2026-12-19 11:41 UTC (relayed via Yash's account)"
+  },
+  {
+   "id": "APPROVAL-20261218-20",
+   "area": "deviation-analysis-driver-exp-r3",
+   "decision": "I, Yash, approve RQ2_DEVIATION_ANALYSIS_DRIVER_2026-12-19.md with sha256 c2f0bda8d04adb3cff9a5ca877426b306cfea1e66bbac5b7c98a78c56b7c9a2b: running analysis_driver_r3.py with sha256 112859ac0f6589082015ebad4c2a832447a7bacd12ac4e2ec5e9a992113aaa35 on runtime/exp-r3, outputs to ~/rq2-staging/analysis-r3-driver-out/. I have read it.",
+   "approver": "Yash",
+   "role": "researcher",
+   "date": "2026-12-19",
+   "evidence": "recorded by Haiku from the thread text, typed by Yash in the thread at 2026-12-19 19:05 UTC"
+  },
+  {
+   "id": "APPROVAL-20261218-21",
+   "area": "deviation-analysis-driver-exp-r3",
+   "decision": "I, Hani, approve RQ2_DEVIATION_ANALYSIS_DRIVER_2026-12-19.md with sha256 c2f0bda8d04adb3cff9a5ca877426b306cfea1e66bbac5b7c98a78c56b7c9a2b: running analysis_driver_r3.py with sha256 112859ac0f6589082015ebad4c2a832447a7bacd12ac4e2ec5e9a992113aaa35 on runtime/exp-r3, outputs to ~/rq2-staging/analysis-r3-driver-out/. I have read it. Record caveat: Hani's line arrived through Yash's account; Yash stated in words that Hani typed it himself, not independently verifiable.",
+   "approver": "Hani",
+   "role": "coauthor",
+   "date": "2026-12-19",
+   "evidence": "recorded by Haiku from the thread text, typed by Hani in the thread at 2026-12-19 19:05 UTC (relayed via Yash's account)"
+  },
+  {
+   "id": "APPROVAL-20261218-22",
+   "area": "deviation-analysis-driver-exp-r3",
+   "decision": "I, Yash, approve RQ2_DEVIATION_ANALYSIS_DRIVER_2026-12-19_v2.md with sha256 371ff41302fefbf1ec8d34a12b48b0ca698f7d14a08dfa92c8e8cf7952b00449: running analysis_driver_r3b.py with sha256 78ebe87c8b25bc1422c155a101f3a10e82f9b7ad1c84e6d25024a2fcb9b4639c on runtime/exp-r3, outputs to ~/rq2-staging/analysis-r3b-driver-out/. I have read it.",
+   "approver": "Yash",
+   "role": "researcher",
+   "date": "2026-12-19",
+   "evidence": "recorded by Haiku from the thread text, typed by Yash in the thread at 2026-12-19 21:22 UTC"
+  },
+  {
+   "id": "APPROVAL-20261218-23",
+   "area": "deviation-analysis-driver-exp-r3",
+   "decision": "I, Hani, approve RQ2_DEVIATION_ANALYSIS_DRIVER_2026-12-19_v2.md with sha256 371ff41302fefbf1ec8d34a12b48b0ca698f7d14a08dfa92c8e8cf7952b00449: running analysis_driver_r3b.py with sha256 78ebe87c8b25bc1422c155a101f3a10e82f9b7ad1c84e6d25024a2fcb9b4639c on runtime/exp-r3, outputs to ~/rq2-staging/analysis-r3b-driver-out/. I have read it. Record caveat: Hani's line arrived through Yash's account; Yash stated in words that Hani typed it himself, not independently verifiable.",
+   "approver": "Hani",
+   "role": "coauthor",
+   "date": "2026-12-19",
+   "evidence": "recorded by Haiku from the thread text, typed by Hani in the thread at 2026-12-19 21:22 UTC (relayed via Yash's account)"
+  },
+  {
+   "id": "APPROVAL-20261218-24",
+   "area": "deviation-analysis-driver-exp-r3",
+   "decision": "I, Yash, approve RQ2_DEVIATION_ANALYSIS_DRIVER_2026-12-19_v3.md with sha256 3a18f8532d33681476b4a85ccd81bc636ba0db3352e8647de9b8a213adfdd91e: running analysis_driver_r3c.py with sha256 7cd5e158e33f2bb6c69ce8df62f55dc8cd4e74c2f487179af481872a439998da on runtime/exp-r3, outputs to ~/rq2-staging/analysis-r3c-driver-out/. I have read it.",
+   "approver": "Yash",
+   "role": "researcher",
+   "date": "2026-12-20",
+   "evidence": "recorded by Haiku from the thread text, typed by Yash in the thread at 2026-12-20 07:45 UTC"
+  },
+  {
+   "id": "APPROVAL-20261218-25",
+   "area": "deviation-analysis-driver-exp-r3",
+   "decision": "I, Hani, approve RQ2_DEVIATION_ANALYSIS_DRIVER_2026-12-19_v3.md with sha256 3a18f8532d33681476b4a85ccd81bc636ba0db3352e8647de9b8a213adfdd91e: running analysis_driver_r3c.py with sha256 7cd5e158e33f2bb6c69ce8df62f55dc8cd4e74c2f487179af481872a439998da on runtime/exp-r3, outputs to ~/rq2-staging/analysis-r3c-driver-out/. I have read it. Record caveat: Hani's line arrived through Yash's account; Yash stated in words that Hani typed it himself, not independently verifiable.",
+   "approver": "Hani",
+   "role": "coauthor",
+   "date": "2026-12-20",
+   "evidence": "recorded by Haiku from the thread text, typed by Hani in the thread at 2026-12-20 07:45 UTC (relayed via Yash's account)"
+  }
+ ]
+}

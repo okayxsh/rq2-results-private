@@ -1,0 +1,12 @@
+RQ2 environment amendment, 2026-12-17 (Yash, researcher).
+
+The deployed archive and deploy/requirements-rq2-py314.txt are unchanged.
+
+Two missing Hermes 0.22.5 runtime dependencies were added to ~/rq2-staging/rq2-venv-uv at exact versions from the Hermes 0.22.5 zip (pyproject.toml / uv.lock):
+- python-dotenv==1.2.2
+- psutil==7.2.2
+See reports/hermes-extra-pins.txt.
+
+Accepted known warnings:
+- pip check reports "textworld 1.7.0 is not supported on this platform": wheel-metadata quirk; alfworld/textworld import probe prints "alfworld ok 1.7.0".
+- rq2ctl deps reports ruamel-yaml installed:null: name-normalisation bug in cmd_deps (dots not normalised); ruamel.yaml 0.18.16 is installed as pinned; src/pilot/identity.py handles it correctly.

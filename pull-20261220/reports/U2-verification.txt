@@ -1,0 +1,68 @@
+== date -u
+Thu Dec 17 11:54:41 UTC 2026
+
+== HTTP GETs (exact output)
+-- 11601 /api/version
+{"version":"0.40.13"}
+-- 11601 /api/tags
+{"models":[{"name":"gemma4:12b","model":"gemma4:12b","modified_at":"2026-10-30T12:32:30.983399561+04:00","size":8021620710,"digest":"e11a9fdb65ad54e33d9a5e329f5153d55683b4c23392577d30ee2a11ec34779f","details":{"parent_model":"imatrix-20260927-12b/model-q4_K_M.gguf","format":"gguf","family":"gemma4","families":["gemma4"],"parameter_size":"11.9B","quantization_level":"Q4_K_M","context_length":262144,"embedding_length":3840,"runner":"llamacpp"},"capabilities":["completion","vision","audio","tools","thinking"]}]}
+-- 11601 /api/ps
+{"models":[]}
+-- 11602 /api/version
+{"version":"0.40.13"}
+-- 11602 /api/tags
+{"models":[{"name":"gemma4:12b","model":"gemma4:12b","modified_at":"2026-10-30T12:32:30.983399561+04:00","size":8021620710,"digest":"e11a9fdb65ad54e33d9a5e329f5153d55683b4c23392577d30ee2a11ec34779f","details":{"parent_model":"imatrix-20260927-12b/model-q4_K_M.gguf","format":"gguf","family":"gemma4","families":["gemma4"],"parameter_size":"11.9B","quantization_level":"Q4_K_M","context_length":262144,"embedding_length":3840,"runner":"llamacpp"},"capabilities":["completion","vision","audio","tools","thinking"]}]}
+-- 11602 /api/ps
+{"models":[]}
+-- 11603 /api/version
+{"version":"0.40.13"}
+-- 11603 /api/tags
+{"models":[{"name":"gemma4:12b","model":"gemma4:12b","modified_at":"2026-10-30T12:32:30.983399561+04:00","size":8021620710,"digest":"e11a9fdb65ad54e33d9a5e329f5153d55683b4c23392577d30ee2a11ec34779f","details":{"parent_model":"imatrix-20260927-12b/model-q4_K_M.gguf","format":"gguf","family":"gemma4","families":["gemma4"],"parameter_size":"11.9B","quantization_level":"Q4_K_M","context_length":262144,"embedding_length":3840,"runner":"llamacpp"},"capabilities":["completion","vision","audio","tools","thinking"]}]}
+-- 11603 /api/ps
+{"models":[]}
+-- 11604 /api/version
+{"version":"0.40.13"}
+-- 11604 /api/tags
+{"models":[{"name":"gemma4:12b","model":"gemma4:12b","modified_at":"2026-10-30T12:32:30.983399561+04:00","size":8021620710,"digest":"e11a9fdb65ad54e33d9a5e329f5153d55683b4c23392577d30ee2a11ec34779f","details":{"parent_model":"imatrix-20260927-12b/model-q4_K_M.gguf","format":"gguf","family":"gemma4","families":["gemma4"],"parameter_size":"11.9B","quantization_level":"Q4_K_M","context_length":262144,"embedding_length":3840,"runner":"llamacpp"},"capabilities":["completion","vision","audio","tools","thinking"]}]}
+-- 11604 /api/ps
+{"models":[]}
+== per-server environ
+-- port 11601 pid=3753326
+OLLAMA_NUM_PARALLEL=1
+OLLAMA_HOST=127.0.0.1:11601
+OLLAMA_MODELS=/home/researcher/rq2-staging/models/g0
+OLLAMA_MAX_LOADED_MODELS=1
+OLLAMA_CONTEXT_LENGTH=65536
+CUDA_VISIBLE_DEVICES=GPU-abcef0b3-26d3-76e3-803d-3b02f302378f
+-- port 11602 pid=3753333
+OLLAMA_NUM_PARALLEL=1
+OLLAMA_HOST=127.0.0.1:11602
+OLLAMA_MODELS=/home/researcher/rq2-staging/models/g1
+OLLAMA_MAX_LOADED_MODELS=1
+OLLAMA_CONTEXT_LENGTH=65536
+CUDA_VISIBLE_DEVICES=GPU-001d5ed1-f005-1dcc-4b7a-da592a4f6739
+-- port 11603 pid=3753334
+OLLAMA_NUM_PARALLEL=1
+OLLAMA_HOST=127.0.0.1:11603
+OLLAMA_MODELS=/home/researcher/rq2-staging/models/g2
+OLLAMA_MAX_LOADED_MODELS=1
+OLLAMA_CONTEXT_LENGTH=65536
+CUDA_VISIBLE_DEVICES=GPU-0a794a6f-f689-5523-376f-5c9fe552d1df
+-- port 11604 pid=3753327
+OLLAMA_NUM_PARALLEL=1
+OLLAMA_HOST=127.0.0.1:11604
+OLLAMA_MODELS=/home/researcher/rq2-staging/models/g3
+OLLAMA_MAX_LOADED_MODELS=1
+OLLAMA_CONTEXT_LENGTH=65536
+CUDA_VISIBLE_DEVICES=GPU-92ff4f48-1718-ebfd-6c66-5bf5c9e90bde
+== ss
+LISTEN 0      4096       127.0.0.1:11604      0.0.0.0:*    users:(("ollama",pid=3753327,fd=3))
+LISTEN 0      4096       127.0.0.1:11601      0.0.0.0:*    users:(("ollama",pid=3753326,fd=3))
+LISTEN 0      4096       127.0.0.1:11602      0.0.0.0:*    users:(("ollama",pid=3753333,fd=3))
+LISTEN 0      4096       127.0.0.1:11603      0.0.0.0:*    users:(("ollama",pid=3753334,fd=3))
+== nvidia-smi
+index, uuid, memory.used [MiB], utilization.gpu [%]
+0, GPU-abcef0b3-26d3-76e3-803d-3b02f302378f, 24 MiB, 0 %
+1, GPU-001d5ed1-f005-1dcc-4b7a-da592a4f6739, 0 MiB, 0 %
+2, GPU-0a794a6f-f689-5523-376f-5c9fe552d1df, 191 MiB, 0 %
+3, GPU-92ff4f48-1718-ebfd-6c66-5bf5c9e90bde, 54 MiB, 0 %

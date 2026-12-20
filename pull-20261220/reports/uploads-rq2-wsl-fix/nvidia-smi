@@ -1,0 +1,114 @@
+#!/usr/bin/env python3
+"""RQ2 WSL compatibility wrapper for nvidia-smi (documented in reports/WSL_PLACEMENT_DECISION_2026-12-17.txt).
+
+Passes every invocation to /usr/lib/wsl/lib/nvidia-smi unchanged, except
+--query-compute-apps: under WSL the driver lists every CUDA process against
+every GPU UUID with used_memory [N/A]. For a process whose /proc/<pid>/environ
+declares a single CUDA_VISIBLE_DEVICES GPU UUID (or numeric index), report that
+PID against the declared GPU only. Processes whose binding cannot be read are
+passed through unchanged. GPU/memory queries and every other command are never
+altered.
+"""
+import os
+import re
+import subprocess
+import sys
+
+REAL = "/usr/lib/wsl/lib/nvidia-smi"
+UUID_RE = re.compile(r"^GPU-[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$")
+
+
+def _env_cvd(pid):
+    try:
+        raw = open(f"/proc/{pid}/environ", "rb").read().split(b"\0")
+    except OSError:
+        return None
+    for item in raw:
+        if item.startswith(b"CUDA_VISIBLE_DEVICES="):
+            return item.split(b"=", 1)[1].decode("utf-8", "replace").strip()
+    return None
+
+
+def main():
+    args = sys.argv[1:]
+    query = None
+    for a in args:
+        if a.startswith("--query-compute-apps="):
+            query = a.split("=", 1)[1]
+    if query is None:
+        return subprocess.call([REAL] + args)
+    p = subprocess.run([REAL] + args, capture_output=True, text=True)
+    if p.returncode != 0:
+        sys.stdout.write(p.stdout)
+        sys.stderr.write(p.stderr)
+        return p.returncode
+    fields = [f.strip() for f in query.split(",") if f.strip()]
+    if "pid" not in fields or "gpu_uuid" not in fields:
+        sys.stdout.write(p.stdout)
+        sys.stderr.write(p.stderr)
+        return p.returncode
+    lines = p.stdout.splitlines()
+    header = None
+    data = lines
+    if lines and "pid" in lines[0].lower() and "gpu_uuid" in lines[0].lower():
+        header, data = lines[0], lines[1:]
+    g = subprocess.run([REAL, "--query-gpu=index,uuid", "--format=csv,noheader"], capture_output=True, text=True)
+    index_to_uuid, uuids = {}, set()
+    if g.returncode == 0:
+        for ln in g.stdout.splitlines():
+            parts = [x.strip() for x in ln.split(",")]
+            if len(parts) >= 2:
+                index_to_uuid[parts[0]] = parts[1]
+                uuids.add(parts[1])
+    bound = {}
+    for ln in data:
+        parts = [x.strip() for x in ln.split(",")]
+        if len(parts) < len(fields):
+            continue
+        try:
+            row = dict(zip(fields, parts))
+            pid = int(row["pid"])
+        except ValueError:
+            continue
+        if pid in bound:
+            continue
+        cvd = _env_cvd(pid)
+        target = None
+        if cvd:
+            if UUID_RE.match(cvd) and cvd in uuids:
+                target = cvd
+            elif cvd in index_to_uuid:
+                target = index_to_uuid[cvd]
+        bound[pid] = target
+    out_lines = []
+    if header:
+        out_lines.append(header)
+    emitted = set()
+    for ln in data:
+        parts = [x.strip() for x in ln.split(",")]
+        if len(parts) < len(fields):
+            out_lines.append(ln)
+            continue
+        try:
+            row = dict(zip(fields, parts))
+            pid = int(row["pid"])
+        except ValueError:
+            out_lines.append(ln)
+            continue
+        target = bound.get(pid)
+        if target:
+            if pid in emitted:
+                continue
+            emitted.add(pid)
+            row["gpu_uuid"] = target
+            out_lines.append(", ".join(row[f] for f in fields))
+        else:
+            out_lines.append(ln)
+    sys.stdout.write("\n".join(out_lines) + ("\n" if out_lines else ""))
+    if p.stderr:
+        sys.stderr.write(p.stderr)
+    return p.returncode
+
+
+if __name__ == "__main__":
+    sys.exit(main())

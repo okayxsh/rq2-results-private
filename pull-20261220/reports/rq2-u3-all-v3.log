@@ -1,0 +1,118 @@
+=== resetting servers before stage 1 ===
+server g0 up on 11601; no model loaded
+server g1 up on 11602; no model loaded
+server g2 up on 11603; no model loaded
+server g3 up on 11604; no model loaded
+=== running stage 1 (conc-20261217-v3-t1) ===
+stage 1 exit 0
+{
+ "problems": {
+  "P1_placement": [],
+  "P2_context_crosstalk": [],
+  "P2_state_crosstalk": [],
+  "P3_foreign_processes": [],
+  "P4_infrastructure": []
+ },
+ "pass": true,
+ "manual": [
+  "server-side request count per Ollama log equals the worker's recorder count (tolerate the guard reload)",
+  "kernel log shows no NVIDIA Xid / ECC error (dmesg)",
+  "RQ1's own job rate unchanged (ask the RQ1 owner)",
+  "T5 determinism (warm vs cold server, g0 vs g1) is not automated: see the plan, section 2g"
+ ]
+}
+=== resetting servers before stage 2 ===
+server g0 up on 11601; no model loaded
+server g1 up on 11602; no model loaded
+server g2 up on 11603; no model loaded
+server g3 up on 11604; no model loaded
+=== running stage 2 (conc-20261217-v3-t2) ===
+stage 2 exit 0
+{
+ "problems": {
+  "P1_placement": [],
+  "P2_context_crosstalk": [],
+  "P2_state_crosstalk": [],
+  "P3_foreign_processes": [],
+  "P4_infrastructure": []
+ },
+ "pass": true,
+ "manual": [
+  "server-side request count per Ollama log equals the worker's recorder count (tolerate the guard reload)",
+  "kernel log shows no NVIDIA Xid / ECC error (dmesg)",
+  "RQ1's own job rate unchanged (ask the RQ1 owner)",
+  "T5 determinism (warm vs cold server, g0 vs g1) is not automated: see the plan, section 2g"
+ ]
+}
+=== resetting servers before stage 4 ===
+server g0 up on 11601; no model loaded
+server g1 up on 11602; no model loaded
+server g2 up on 11603; no model loaded
+server g3 up on 11604; no model loaded
+=== running stage 4 (conc-20261217-v3-t4) ===
+stage 4 exit 0
+{
+ "problems": {
+  "P1_placement": [],
+  "P2_context_crosstalk": [],
+  "P2_state_crosstalk": [],
+  "P3_foreign_processes": [],
+  "P4_infrastructure": []
+ },
+ "pass": true,
+ "manual": [
+  "server-side request count per Ollama log equals the worker's recorder count (tolerate the guard reload)",
+  "kernel log shows no NVIDIA Xid / ECC error (dmesg)",
+  "RQ1's own job rate unchanged (ask the RQ1 owner)",
+  "T5 determinism (warm vs cold server, g0 vs g1) is not automated: see the plan, section 2g"
+ ]
+}
+{
+ "seconds_per_task": {
+  "1": {
+   "valid_seen:look_at_obj_in_light-Bowl-None-DeskLamp-316/trial_T20190908_230702_962704": 21.54384708404541,
+   "valid_seen:pick_and_place_simple-Pencil-None-Desk-310/trial_T20190909_113054_894334": 11.236028909683228,
+   "valid_seen:pick_clean_then_place_in_recep-ButterKnife-None-Drawer-30/trial_T20190908_052007_212776": 65.34163022041321,
+   "valid_seen:pick_cool_then_place_in_recep-Cup-None-SideTable-21/trial_T20190906_192823_237997": 29.504873752593994,
+   "valid_seen:pick_heat_then_place_in_recep-Tomato-None-Fridge-23/trial_T20190909_082320_103350": 60.258227586746216,
+   "valid_seen:pick_two_obj_and_place-Book-None-Desk-302/trial_T20190906_181233_363875": 63.97952437400818
+  },
+  "2": {
+   "valid_seen:look_at_obj_in_light-Bowl-None-DeskLamp-316/trial_T20190908_230702_962704": 14.674047946929932,
+   "valid_seen:pick_and_place_simple-Pencil-None-Desk-310/trial_T20190909_113054_894334": 11.740381002426147,
+   "valid_seen:pick_clean_then_place_in_recep-ButterKnife-None-Drawer-30/trial_T20190908_052007_212776": 70.33348500728607,
+   "valid_seen:pick_cool_then_place_in_recep-Cup-None-SideTable-21/trial_T20190906_192823_237997": 31.045150876045227,
+   "valid_seen:pick_heat_then_place_in_recep-Tomato-None-Fridge-23/trial_T20190909_082320_103350": 58.295573472976685,
+   "valid_seen:pick_two_obj_and_place-Book-None-Desk-302/trial_T20190906_181233_363875": 67.50657200813293
+  },
+  "4": {
+   "valid_seen:look_at_obj_in_light-Bowl-None-DeskLamp-316/trial_T20190908_230702_962704": 14.982362389564514,
+   "valid_seen:pick_and_place_simple-Pencil-None-Desk-310/trial_T20190909_113054_894334": 10.542862236499786,
+   "valid_seen:pick_clean_then_place_in_recep-ButterKnife-None-Drawer-30/trial_T20190908_052007_212776": 77.90544652938843,
+   "valid_seen:pick_cool_then_place_in_recep-Cup-None-SideTable-21/trial_T20190906_192823_237997": 32.95760416984558,
+   "valid_seen:pick_heat_then_place_in_recep-Tomato-None-Fridge-23/trial_T20190909_082320_103350": 67.02411323785782,
+   "valid_seen:pick_two_obj_and_place-Book-None-Desk-302/trial_T20190906_181233_363875": 68.68186837434769
+  }
+ },
+ "contention": {
+  "2": {
+   "n": 2,
+   "c": 1.0068730643504455,
+   "ci95": [
+    0.9041699205226461,
+    1.0651141622771807
+   ],
+   "tasks": 6
+  },
+  "4": {
+   "n": 4,
+   "c": 1.0803215799534238,
+   "ci95": [
+    0.9461653594872165,
+    1.1504210840988516
+   ],
+   "tasks": 6
+  }
+ }
+}
+U3_ALL_DONE

@@ -1,0 +1,24 @@
+RQ2 protocol amendment ? prompt amendment (option ii), 2026-12-17 (Yash, primary author).
+
+Authority: PRE_M6_DECISION_RULES ?5(5)(ii); pilot-1 G5 PARTIAL (0/6 skill views), D1 showed all 50 rq1-* skills visible and skill tools offered (model behaviour), D2 positive-control PASS (6/6 episodes listed and successfully viewed a skill with the approved explicit instruction). Hani informed/agrees as relayed by Yash 2026-12-17; caveat: relayed through Yash's chat, not independently verified as typed by Hani; no Hani register entry.
+
+Amendment: append exactly this sentence to the episode user message (after the existing sentence 'You may consult the skill library.'), in both pilot and confirmatory code paths:
+Before acting, use skills_list to find the best-matching skill for this task, then call skill_view on that skill by its exact name.
+
+Files changed (in patched source used to build the new deploy archive):
+- src/pilot/driver.py new sha256 f81abe5c8e36408a70caded424196572cc4b19a149b37f016e54e8c0a3a618fb (old M5S driver archived byte-exact at archive/m5s-pilot-package/src/pilot/driver.py sha256 a7f71c6aae59f2d49db3b1832d01d654d6c751917a5023abeb8135d578cd87ec)
+- src/m4b/episode_driver.py new sha256 f98f65b07981e7def96098906504650ae43a95baab673d2c9745d3419747e929
+
+New package identities / manifests:
+- M7C_PILOT_PACKAGE identity 0185b650aa59b3b122dd4265bcec819681a43db678f7614f3f2b8e9a957dbd9a
+- M7B identity 66d32a75403b5e91105aa98d8a5b871c706a19cdfceb834c253198d7ce2cfff7
+- M7C identity e42cf7c83a6786d44b1484ceb4687b4a1387895d09818efa35d0d21e4238576f
+- M7D identity c699ed4b3f4f0d44205f52bca4011a426a1b561b8f953cc97f6ff78046ade9a8
+- M7E identity a17276f63d5111dd30d81f324781cd5fb8a60c5245713b66d61e2dce03f17021
+- manifest file sha256: M7C_PILOT_PACKAGE 325f929215bdd71663fb2b164e41aae25e0f3b59d14e5d2f5020b2e3d4399564; M7B c36ea3f6fe52005a642f34f22c9ae18333407f7a87cb3ef9741806488f03d841; M7C 26c834b0970270e957d83c3796f2e85270e24a3f7f4a18d3d9238b93d96945a4; M7D f87b0627b7378acbfa721a58e69247b1803f7441a4a423d391303896dde0f4cc; M7E fa609911f178d950970b83d99f824b1b49e928cedad112ae80bb2f83391c9928
+
+New deploy archive: rq2-deploy-8c06f78d72cc.zip, 101670994 bytes, sha256 089e75a3f83613784a657783d61b97527dcc066a1c8fd8fed8e9c6ef9bc93795; DEPLOY_FILES.json sha256 8c06f78d72cc10c188f22be2e19cf362fc4cdefffa6dd094ee2a672c82aeef70; 404 files; verify_deploy_archive PASS on laptop (M7A-E/pilot/hermes_zip ok, mismatched_or_missing [], extra_code_files []). Archive source sidecar records PRE-COMMIT CANDIDATE/content differs from base commit (source patch not committed/pushed).
+
+New run config: runtime/pilot-configs/university-pilot.json sha256 921bc3fc121ad2f2e9078e3f38d11e43dbc60cc8b19fd44c3c399cb604683e6d (run_id pilot-2); deploy.json sha256 ae83a46f69ab399ffc1e30dd92d013afff87413882766ee74b531d9d2a99a07e (pilot.run_dir results/pilot/pilot-2). Approval entry 3 evidence rebound to this deployed config hash (old laptop scripts/pilot/configs/university-pilot.json d69c7eb6 is not in deploy archive).
+
+Disclose in paper/limitations: prompt amendment wording, D2 diagnostic, Hani-approval caveat, environment amendments (python-dotenv, psutil, TextWorld patch), placement wrapper/binding-and-delta, data identity difference, sentinel diagnostic, D1/D2 concurrency events.

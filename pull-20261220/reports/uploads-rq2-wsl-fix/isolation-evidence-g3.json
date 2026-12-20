@@ -1,0 +1,23 @@
+{
+ "schema": "rq2-isolation-evidence-v1",
+ "placement_mode": "binding-and-delta",
+ "rq2_gpu": {
+  "uuid": "GPU-92ff4f48-1718-ebfd-6c66-5bf5c9e90bde",
+  "index": "3",
+  "reservation_reference": "Yash machine-owner written authorisation, 2026-12-17"
+ },
+ "rq1_gpus": [],
+ "rq2_ollama": {
+  "port": 11604,
+  "models_dir": "/home/researcher/rq2-staging/models/g3",
+  "num_parallel": 1
+ },
+ "rq1_ollama": [
+  {
+   "port": 11434,
+   "models_dir": "/usr/share/ollama/.ollama/models"
+  }
+ ],
+ "recorded_by": "Yash",
+ "recorded_utc": "2026-12-17T11:43:17Z"
+}

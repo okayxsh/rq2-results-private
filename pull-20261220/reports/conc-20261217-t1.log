@@ -1,0 +1,31 @@
+Initializing AlfredTWEnv...
+  0%|          | 0/494 [00:00<?, ?it/s] 29%|██▉       | 145/494 [00:00<00:00, 1444.66it/s] 91%|█████████ | 450/494 [00:00<00:00, 2382.52it/s]100%|██████████| 494/494 [00:00<00:00, 2301.65it/s]
+Overall we have 140 games in split=eval_in_distribution
+Evaluating with 140 games
+Initializing AlfredTWEnv...
+  0%|          | 0/494 [00:00<?, ?it/s] 62%|██████▏   | 308/494 [00:00<00:00, 3076.30it/s]100%|██████████| 494/494 [00:00<00:00, 3334.10it/s]
+Overall we have 140 games in split=eval_in_distribution
+Evaluating with 140 games
+Initializing AlfredTWEnv...
+  0%|          | 0/494 [00:00<?, ?it/s] 55%|█████▌    | 272/494 [00:00<00:00, 2699.60it/s]100%|██████████| 494/494 [00:00<00:00, 2948.15it/s]
+Overall we have 140 games in split=eval_in_distribution
+Evaluating with 140 games
+Initializing AlfredTWEnv...
+  0%|          | 0/494 [00:00<?, ?it/s] 68%|██████▊   | 338/494 [00:00<00:00, 3363.93it/s]100%|██████████| 494/494 [00:00<00:00, 3644.34it/s]
+Overall we have 140 games in split=eval_in_distribution
+Evaluating with 140 games
+Initializing AlfredTWEnv...
+  0%|          | 0/494 [00:00<?, ?it/s] 70%|███████   | 346/494 [00:00<00:00, 3441.49it/s]100%|██████████| 494/494 [00:00<00:00, 3630.85it/s]
+Overall we have 140 games in split=eval_in_distribution
+Evaluating with 140 games
+Initializing AlfredTWEnv...
+  0%|          | 0/494 [00:00<?, ?it/s] 49%|████▉     | 243/494 [00:00<00:00, 2078.31it/s]100%|██████████| 494/494 [00:00<00:00, 2915.65it/s]
+{
+ "run_id": "conc-20261217-t1",
+ "stage_pass": {
+  "1": null
+ },
+ "contention": {}
+}
+/usr/lib/python3.14/multiprocessing/resource_tracker.py:396: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/mp-7a1mrq11'}
+  warnings.warn(

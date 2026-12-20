@@ -1,0 +1,54 @@
+{
+ "schema": "rq2-workers-config-v1",
+ "status": "PROPOSED",
+ "workers": [
+  {
+   "worker_id": "g0",
+   "gpu_uuid": "GPU-abcef0b3-26d3-76e3-803d-3b02f302378f",
+   "endpoint": "http://127.0.0.1:11601/v1",
+   "models_dir": "/home/researcher/rq2-staging/models/g0",
+   "runtime_root": "runtime/workers/g0",
+   "isolation_evidence": "results/pilot/isolation-evidence-g0.json"
+  },
+  {
+   "worker_id": "g1",
+   "gpu_uuid": "GPU-001d5ed1-f005-1dcc-4b7a-da592a4f6739",
+   "endpoint": "http://127.0.0.1:11602/v1",
+   "models_dir": "/home/researcher/rq2-staging/models/g1",
+   "runtime_root": "runtime/workers/g1",
+   "isolation_evidence": "results/pilot/isolation-evidence-g1.json"
+  },
+  {
+   "worker_id": "g2",
+   "gpu_uuid": "GPU-0a794a6f-f689-5523-376f-5c9fe552d1df",
+   "endpoint": "http://127.0.0.1:11603/v1",
+   "models_dir": "/home/researcher/rq2-staging/models/g2",
+   "runtime_root": "runtime/workers/g2",
+   "isolation_evidence": "results/pilot/isolation-evidence-g2.json"
+  },
+  {
+   "worker_id": "g3",
+   "gpu_uuid": "GPU-92ff4f48-1718-ebfd-6c66-5bf5c9e90bde",
+   "endpoint": "http://127.0.0.1:11604/v1",
+   "models_dir": "/home/researcher/rq2-staging/models/g3",
+   "runtime_root": "runtime/workers/g3",
+   "isolation_evidence": "results/pilot/isolation-evidence-g3.json"
+  }
+ ],
+ "rq1": {
+  "gpu_uuids": [
+   "RQ1 uses no GPU on this machine (released to RQ2 in writing, 2026-12-17)"
+  ],
+  "endpoints": [
+   "http://127.0.0.1:11434/v1"
+  ],
+  "models_dirs": [
+   "/usr/share/ollama/.ollama/models"
+  ]
+ },
+ "_notes": [
+  "Filled on the laptop for RQ2 from U-D output (2026-12-17): 4 workers g0-g3 on the 4 RTX 5000 Ada GPU UUIDs, ports 11601-11604, separate model-store paths under /home/researcher/rq2-staging/models/.",
+  "RQ1 released all four GPUs in writing by the machine owner (Yash), 2026-12-17; rq1.gpu_uuids carries that statement because workers.py refuses an empty list.",
+  "Port 11434 and /usr/share/ollama/.ollama/models are RQ1's (idle system service); never used by RQ2."
+ ]
+}

@@ -1,0 +1,219 @@
+{
+ "schema": "rq2-preflight-v1",
+ "generated_utc": "2026-12-17T11:39:18+00:00",
+ "read_only": true,
+ "counts": {
+  "PASS": 19,
+  "FAIL": 2,
+  "UNVERIFIED": 4
+ },
+ "items": [
+  {
+   "id": "A1.commit",
+   "status": "PASS",
+   "detail": "HEAD a30063cf2f83a2150e90283d77c3d8b7cedcad61 vs expected a30063cf2f83a2150e90283d77c3d8b7cedcad61"
+  },
+  {
+   "id": "A2.clean_tree",
+   "status": "PASS",
+   "detail": "working tree clean"
+  },
+  {
+   "id": "A3.remote_no_credentials",
+   "status": "PASS",
+   "detail": "origin URL checked for embedded credentials (value not printed)"
+  },
+  {
+   "id": "B1.archive_sha",
+   "status": "PASS",
+   "detail": "sha256 48cff5963b5660c5b9ae7edd16420bbf0267f7b8d6c45e8d49c97d540c0ae9e4; expected 48cff5963b5660c5b9ae7edd16420bbf0267f7b8d6c45e8d49c97d540c0ae9e4",
+   "evidence": {
+    "size": 101663798
+   }
+  },
+  {
+   "id": "B2.extracted_files",
+   "status": "PASS",
+   "detail": "403 listed files; 0 missing or changed",
+   "evidence": {
+    "examples": []
+   }
+  },
+  {
+   "id": "B3.hermes_zip",
+   "status": "PASS",
+   "detail": "Hermes zip sha256 vs recorded 1577fbf3..."
+  },
+  {
+   "id": "B4.clone_vs_archive",
+   "status": "FAIL",
+   "detail": "93 listed files differ in the clone; expected only the 4 known line-ending files and .gitignore; unexpected: 88",
+   "evidence": {
+    "known_eol_only_present": [
+     "results/m2/run-A-1/home/skills/.usage.json",
+     "results/m5a/task-pool-analysis.json",
+     "results/m5a/toolcall-gate-tests.log",
+     "results/m5p/design-review-numbers.json"
+    ],
+    "unexpected": [
+     ".gitattributes",
+     "archive/m5p-pilot-package/scripts/pilot/configs/university-pilot.TEMPLATE.json",
+     "archive/m5p-pilot-package/scripts/pilot/run_gate.py",
+     "archive/m5p-pilot-package/src/pilot/driver.py",
+     "archive/m5p-pilot-package/src/pilot/gates.py",
+     "archive/m5p-pilot-package/src/pilot/mock_endpoint.py",
+     "archive/m5p-pilot-package/src/pilot/model_adapter.py",
+     "archive/m5p-pilot-package/src/pilot/session.py",
+     "archive/m5r-pilot-package/scripts/pilot/run_gate.py",
+     "archive/m5r-pilot-package/src/pilot/code_identity.py"
+    ]
+   }
+  },
+  {
+   "id": "B5.corpus_hash_recorded",
+   "status": "PASS",
+   "detail": "manifest pool_hash vs recorded 7fb4b72d..."
+  },
+  {
+   "id": "B6.skill_text_hashes",
+   "status": "PASS",
+   "detail": "50 of 50 skills: sha256(text) == text_sha256; pool file's own pool_hash equals the recorded value: True (partial check)"
+  },
+  {
+   "id": "B7.corpus_hash_recomputed",
+   "status": "UNVERIFIED",
+   "detail": "the pool hash is a canonical-JSON hash of PoolSkill.identity(); recomputed by the G0 data-identity check, not here"
+  },
+  {
+   "id": "E1.approvals_register",
+   "status": "FAIL",
+   "detail": "2 entries; missing areas: ['model-identity-and-context', 'rq1-safe-isolation']. Read-only; a human adds entries."
+  },
+  {
+   "id": "C1.python314",
+   "status": "PASS",
+   "detail": "Python 3.14.4"
+  },
+  {
+   "id": "C2.openai_pinned",
+   "status": "UNVERIFIED",
+   "detail": "no --rq2-python venv given; `rq2ctl deps` must print verdict OK after the approved install"
+  },
+  {
+   "id": "C3.gcc",
+   "status": "PASS",
+   "detail": "needed to build fast-downward-textworld and jericho from source"
+  },
+  {
+   "id": "C3.g++",
+   "status": "PASS",
+   "detail": "needed to build fast-downward-textworld and jericho from source"
+  },
+  {
+   "id": "C3.cmake",
+   "status": "PASS",
+   "detail": "needed to build fast-downward-textworld and jericho from source"
+  },
+  {
+   "id": "C3.make",
+   "status": "PASS",
+   "detail": "needed to build fast-downward-textworld and jericho from source"
+  },
+  {
+   "id": "D0.platform",
+   "status": "PASS",
+   "detail": "Linux-6.18.33.1-microsoft-standard-WSL2-x86_64-with-glibc2.43; WSL=yes"
+  },
+  {
+   "id": "D1.disk",
+   "status": "PASS",
+   "detail": "910.6 GiB free (heuristic minimum 10 GiB for the workspace; the model store needs its own check)"
+  },
+  {
+   "id": "D2.gpus",
+   "status": "PASS",
+   "detail": "4 GPUs; 4 with <= 1024 MiB in use (candidate RQ2 GPUs; reservation still needs the university's written OK)",
+   "evidence": {
+    "gpus": [
+     {
+      "index": "0",
+      "uuid": "GPU-abcef0b3-26d3-76e3-803d-3b02f302378f",
+      "pci_bus": "00000000:16:00.0",
+      "name": "NVIDIA RTX 5000 Ada Generation",
+      "used_mib": "24",
+      "total_mib": "32760",
+      "util_pct": "0"
+     },
+     {
+      "index": "1",
+      "uuid": "GPU-001d5ed1-f005-1dcc-4b7a-da592a4f6739",
+      "pci_bus": "00000000:34:00.0",
+      "name": "NVIDIA RTX 5000 Ada Generation",
+      "used_mib": "0",
+      "total_mib": "32760",
+      "util_pct": "0"
+     },
+     {
+      "index": "2",
+      "uuid": "GPU-0a794a6f-f689-5523-376f-5c9fe552d1df",
+      "pci_bus": "00000000:AC:00.0",
+      "name": "NVIDIA RTX 5000 Ada Generation",
+      "used_mib": "191",
+      "total_mib": "32760",
+      "util_pct": "0"
+     },
+     {
+      "index": "3",
+      "uuid": "GPU-92ff4f48-1718-ebfd-6c66-5bf5c9e90bde",
+      "pci_bus": "00000000:CA:00.0",
+      "name": "NVIDIA RTX 5000 Ada Generation",
+      "used_mib": "54",
+      "total_mib": "32760",
+      "util_pct": "0"
+     }
+    ]
+   }
+  },
+  {
+   "id": "D3.gpu_processes",
+   "status": "PASS",
+   "detail": "compute processes per GPU (pid, uuid, MiB); PIDs from other namespaces may be invisible",
+   "evidence": {
+    "processes": []
+   }
+  },
+  {
+   "id": "D4.ollama_processes",
+   "status": "PASS",
+   "detail": "1 ollama-related processes (read-only listing)",
+   "evidence": {
+    "processes": [
+     "    133 ollama   28-01:14:20 /usr/local/bin/ollama serve"
+    ],
+    "env": {
+     "133": "unreadable (not your process)"
+    }
+   }
+  },
+  {
+   "id": "D5.listening_ports",
+   "status": "PASS",
+   "detail": "listening sockets; RQ1's Ollama port must not be used by RQ2",
+   "evidence": {
+    "ollama_like": [
+     "LISTEN 0      4096       127.0.0.1:11434      0.0.0.0:*"
+    ]
+   }
+  },
+  {
+   "id": "F0.rq2_endpoint",
+   "status": "UNVERIFIED",
+   "detail": "no --rq2-endpoint; start the dedicated RQ2 server first (runbook step 4)"
+  },
+  {
+   "id": "G1.alfworld_data",
+   "status": "UNVERIFIED",
+   "detail": "no --alfworld-data / ALFWORLD_DATA"
+  }
+ ]
+}

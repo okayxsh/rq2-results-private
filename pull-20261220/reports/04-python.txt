@@ -1,0 +1,9 @@
+== python3
+Python 3.14.4
+== py
+py: not present
+== python3.14
+/usr/bin/python3.14
+== uv
+/home/researcher/.local/bin/uv
+uv 0.13.6 (x86_64-unknown-linux-gnu)

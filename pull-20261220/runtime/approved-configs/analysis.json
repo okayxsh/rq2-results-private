@@ -1,0 +1,41 @@
+{
+ "schema": "rq2-analysis-config-v1",
+ "status": "APPROVED",
+ "designation": "experimental",
+ "alpha": 0.05,
+ "weighting": "task",
+ "replicate_completeness": "all",
+ "hierarchy": {
+  "option": "A"
+ },
+ "sign_flip": {
+  "n_mc": 100000,
+  "seed": 20261215,
+  "exact_max_clusters": 16
+ },
+ "bootstrap": {
+  "B": 10000,
+  "seed": 20261215
+ },
+ "missing": {
+  "differential_threshold": 0.02
+ },
+ "sensitivities": {
+  "exclude_families": [
+   "pick_two_and_place"
+  ],
+  "equal_family_exclude": [
+   "pick_two_and_place"
+  ],
+  "exclude_floorplans": []
+ },
+ "equivalence": {
+  "enabled": false
+ },
+ "approvals": [
+  "APPROVAL-20261218-6"
+ ],
+ "_notes": [
+  "Experimental analysis configuration for RQ2 Program A, approved 2026-12-18. Confirmatory decisions come from analysis v3: hierarchy_v3.py sha256 be7e94c51ff48965fa559be9173d053d3ea158a5583ed72609a00b9469cdfb8e; run_v3.py sha256 4b061c4ffab63e9870fc33b7d150b9c65ac118a1780a5f94cf138b36ef22165b; device_balance_v3.py sha256 af3cd6c8ac4a76c1e31c191e8681225f6d5858da6b856b039065144d56c20b75. Released report hierarchy block is superseded."
+ ]
+}

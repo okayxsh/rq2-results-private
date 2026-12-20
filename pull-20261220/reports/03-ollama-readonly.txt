@@ -1,0 +1,6 @@
+== ollama --version
+ollama version is 0.40.13
+
+== candidate model dirs
+/home/researcher/.ollama/models: EXISTS
+/usr/share/ollama/.ollama/models: EXISTS
